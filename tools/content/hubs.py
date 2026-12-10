@@ -419,6 +419,8 @@ HUBS = [
     },
     {
         "slug": "industrie",
+        "photo": "/assets/img/industrie-atelier.jpg",
+        "photo_alt": "Un technicien en gilet haute visibilité règle une ligne de production industrielle",
         "group": "secteurs",
         "nav_label": "Industrie",
         "nav_desc": "Ordonnancement d'atelier, planning, replanification",
