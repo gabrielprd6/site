@@ -46,9 +46,9 @@ JOIN = [
     {"title": "Vous dirigez une PME ?",
      "text": "Dites-nous quelle tâche vous coûte le plus de temps. En 30 minutes de visio, on repère ce qui peut être automatisé, sans engagement.",
      "buttons": [("Demander mon audit gratuit", "/audit-gratuit/", True), ("Nous écrire", "mailto:contact@croisia.com", False)]},
-    {"title": "Vous êtes dans le recrutement, l'automobile ou l'immobilier ?",
-     "text": "Nous connaissons les outils et les tâches répétitives de ces trois métiers. Découvrez ce qu'on met en place pour le vôtre.",
-     "buttons": [("Cabinets de recrutement", "/recrutement/", True), ("Concessions auto", "/concessions-automobiles/", False), ("Immobilier", "/immobilier/", False)]},
+    {"title": "Vous êtes dans le recrutement, l'automobile ou l'industrie ?",
+     "text": "Nous connaissons bien les tâches répétitives du recrutement et de l'automobile, et développons une offre pour les ateliers. Découvrez ce qu'on met en place pour le vôtre.",
+     "buttons": [("Cabinets de recrutement", "/recrutement/", True), ("Concessions auto", "/concessions-automobiles/", False), ("Industrie", "/industrie/", False)]},
 ]
 
 EXPERTISES = [

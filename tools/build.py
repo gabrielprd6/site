@@ -36,7 +36,7 @@ SEGMENTS = {
     "pme": {"label": "PME", "full": "Automatisation et IA pour PME", "hub": "/automatisation-pme/"},
     "recrutement": {"label": "Recrutement", "full": "Cabinets de recrutement", "hub": "/recrutement/"},
     "auto": {"label": "Concessions auto", "full": "Concessions automobiles", "hub": "/concessions-automobiles/"},
-    "immo": {"label": "Immobilier", "full": "Agences immobilières", "hub": "/immobilier/"},
+    "immo": {"label": "Immobilier", "full": "Agences immobilières", "hub": None},  # niche retirée : articles conservés
 }
 
 LOGO_SVG = (
@@ -737,10 +737,12 @@ def render_blog_index():
         if not arts:
             continue
         chips.append(f'<li><a href="#{key}">{seg["label"]} <span>{len(arts)}</span></a></li>')
+        hub_lede = (f'<p class="sec-lede"><a class="link-u" href="{seg["hub"]}">Voir la page {inline(HUB_BY_PATH[seg["hub"]]["nav_label"])} →</a></p>'
+                    if seg["hub"] else "")
         sections.append(f"""<section class="section blog-seg" id="{key}">
   <div class="shell">
     <header class="sec-head sec-head--flat"><h2 class="sec-title">{inline(seg["full"])}</h2>
-    <p class="sec-lede"><a class="link-u" href="{seg["hub"]}">Voir la page {inline(HUB_BY_PATH[seg["hub"]]["nav_label"])} →</a></p></header>
+    {hub_lede}</header>
     {article_cards(arts, with_segment=False)}
   </div>
 </section>""")
@@ -811,6 +813,16 @@ def render_404():
 </div></section></main>
 """ + footer() + scripts()
     return page
+
+
+def redirect_page(target):
+    """Ancienne URL conservée : redirection HTML (GitHub Pages ne fait pas de 301)."""
+    return ('<!DOCTYPE html>\n<html lang="fr"><head><meta charset="utf-8">\n'
+            '<meta name="robots" content="noindex">\n'
+            f'<link rel="canonical" href="{SITE}{target}">\n'
+            f'<meta http-equiv="refresh" content="0; url={target}">\n'
+            '<title>Page déplacée | Croisia</title></head>\n'
+            f'<body><p>Cette page a été remplacée. <a href="{target}">Voir la page Industrie</a>.</p></body></html>\n')
 
 
 def write(path, content):
@@ -955,6 +967,7 @@ def main():
     for path, content in pages.items():
         write("/index.html" if path == "/" else path, content)
     write("/404.html", render_404())
+    write("/immobilier/", redirect_page("/industrie/"))
 
     urls = [("/", "monthly", "1.0")]
     prio = {"audit-gratuit": "0.8"}

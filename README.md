@@ -25,7 +25,8 @@ de chaque requête figurent bien dans sa page.
 ├─ /visibilite-web/            Pilier : site vitrine, SEO, fiche Google
 ├─ /recrutement/               Secteur : cabinets de recrutement
 ├─ /concessions-automobiles/   Secteur : concessions auto
-├─ /immobilier/                Secteur : agences, agents, chasseurs
+├─ /industrie/                 Secteur : ateliers, ordonnancement (en développement)
+├─ /immobilier/                Redirection vers /industrie/ (ancienne niche)
 ├─ /a-propos/notre-equipe/     Notre équipe (tools/content/team.py)
 ├─ /audit-gratuit/             Conversion : audit + formulaire
 ├─ /automatisation-pme-<ville>/ 10 villes (Toulouse, Paris, Lyon…) : sections Automatisation, IA, Agent IA

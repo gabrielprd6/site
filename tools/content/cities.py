@@ -309,11 +309,11 @@ def _city_hub(c):
             {"type": "prose", "tint": True, "eyebrow": "Cas concret", "title": x["scenario_title"], "md": x["scenario"]},
             {"type": "split", "id": "agents-ia", "eyebrow": "Agent IA", "title": x["h_agents"],
              "md": ag_text, "bullets": ag_bullets},
-            {"type": "cards", "tint": True, "eyebrow": "Secteurs", "title": f"Recrutement, automobile, immobilier à {name}",
+            {"type": "cards", "tint": True, "eyebrow": "Secteurs", "title": f"Recrutement, automobile, industrie à {name}",
              "items": [
                  {"title": "Cabinets de recrutement", "text": sectors["recrutement"], "href": "/recrutement/"},
                  {"title": "Concessions automobiles", "text": sectors["auto"], "href": "/concessions-automobiles/"},
-                 {"title": "Agences immobilières", "text": sectors["immo"], "href": "/immobilier/"},
+                 {"title": "Ateliers industriels", "text": sectors["ind"], "href": "/industrie/"},
              ]},
             {"type": "faq", "title": f"Questions sur l'automatisation à {name}"},
             {"type": "links", "tint": True, "eyebrow": "Autres villes", "title": "Nous accompagnons aussi les PME de",

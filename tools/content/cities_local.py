@@ -37,7 +37,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "De nombreux cabinets toulousains recrutent des ingénieurs et des techniciens pour l'aéronautique, le spatial et le numérique. Les relances candidats, la base de profils interrogeable et les comptes rendus d'entretien y font gagner un temps précieux.",
             "auto": "Dans l'agglomération, les concessions et les marchands de véhicules d'occasion gagnent du temps sur le sourcing d'annonces et sur la qualification des demandes reçues par le site, le téléphone et les plateformes.",
-            "immo": "Toulouse attire de nouveaux habitants et son marché immobilier est actif : veille d'annonces, qualification des acquéreurs et relances aident les agences à répondre vite.",
+            "ind": "Les sous-traitants de l'aéronautique et du spatial de l'agglomération travaillent sur des séries et des cadences qui changent vite : un planning recalculé après chaque aléa y gagne en fiabilité.",
         },
         "faq": [
             ("Un consultant en automatisation peut-il se déplacer à Toulouse ?", "L'audit se fait en visio, ce qui suffit dans la plupart des cas. Comme notre école, l'ENAC, est à Toulouse, un rendez-vous sur place dans l'agglomération peut être étudié selon le projet."),
@@ -71,7 +71,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "Paris concentre un grand nombre de cabinets de recrutement. Entre la double saisie dans l'ATS, les relances candidats et la prospection de clients, l'automatisation rend du temps de conversation avec les candidats.",
             "auto": "Pour les concessions et les marchands d'Île-de-France, où le stock se renouvelle vite, la veille d'annonces, la qualification des leads et les relances après essai font la différence.",
-            "immo": "Dans un marché très concurrentiel, répondre en quelques minutes à un contact change l'issue. Veille d'annonces, qualification et suivi des mandats se prêtent bien à l'automatisation.",
+            "ind": "Ateliers et sous-traitants de l'Île-de-France : des commandes urgentes et des matières en retard au quotidien. Un planning qui se recalcule donne au commercial une date fiable.",
         },
         "faq": [
             ("Un consultant en automatisation peut-il intervenir chez nous à Paris ?", "L'audit et le suivi se font en visio, ce qui est la norme à Paris. Une rencontre sur place peut être étudiée selon le projet."),
@@ -106,7 +106,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "Les cabinets lyonnais sont souvent spécialisés par filière (industrie, santé, tech). Une base de candidats interrogeable en langage naturel retrouve les bons profils parmi les anciens contacts.",
             "auto": "Pour les concessions de la métropole, un agent IA qualifie les demandes reçues par le site et les plateformes, et les relances après essai partent au bon moment.",
-            "immo": "Agences et chasseurs lyonnais : une veille d'annonces par mandat, une qualification des contacts et une aide à l'estimation, reliées à votre CRM.",
+            "ind": "Ateliers et sous-traitants de l'agglomération lyonnaise : planning d'atelier, explication des retards et simulation d'une commande urgente avant de la lancer.",
         },
         "faq": [
             ("Nos outils sont très variés, est-ce un problème ?", "C'est même la situation la plus courante. On relie vos outils par leurs API ou des échanges de fichiers, sans les remplacer ni migrer vos données."),
@@ -140,7 +140,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "À Marseille, cabinets et intermédiaires de recrutement gagnent du temps sur les relances candidats, la planification des entretiens et la facturation des placements.",
             "auto": "Concessions et marchands de la région : veille d'annonces d'occasion, qualification des demandes et relances clients, pour répondre vite dans un marché très actif.",
-            "immo": "Marseille a un marché immobilier animé, avec beaucoup de contacts à traiter : veille d'annonces, qualification des acquéreurs et vendeurs, relances au bon moment.",
+            "ind": "Ateliers et PME industrielles marseillaises : un planning qui tient compte des pannes et des matières manquantes, et qui explique chaque retard.",
         },
         "faq": [
             ("Un consultant en automatisation accompagne-t-il les petites structures à Marseille ?", "Oui. Une seule automatisation bien choisie suffit souvent pour démarrer, et on la chiffre avant tout engagement."),
@@ -174,7 +174,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "Les cabinets de la métropole bordelaise gagnent du temps sur les relances candidats, la base de profils interrogeable et la planification des entretiens.",
             "auto": "Concessions et marchands de Gironde : qualification des leads, relances après essai et sourcing d'occasion, le tout relié à votre CRM.",
-            "immo": "Bordeaux attire de nouveaux habitants et les contacts affluent : veille d'annonces, qualification et relances aident les agences à répondre au bon moment.",
+            "ind": "Ateliers industriels et sous-traitants de l'agglomération bordelaise : une date de livraison fondée sur la charge réelle des machines, plutôt qu'une estimation.",
         },
         "faq": [
             ("Pouvez-vous intervenir pour une entreprise de négoce ou de services à Bordeaux ?", "Oui. Devis, relances, suivi de commandes et reporting se retrouvent dans la plupart des secteurs ; l'audit gratuit sert à repérer les tâches les plus rentables."),
@@ -208,7 +208,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "Les cabinets nantais, souvent spécialisés en tech et en industrie, gagnent du temps sur la double saisie dans l'ATS, les relances candidats et les comptes rendus d'entretien.",
             "auto": "Pour les concessions de l'agglomération, le suivi des leads, les relances clients et un CRM tenu à jour se font sans saisie supplémentaire pour les vendeurs.",
-            "immo": "Agences et chasseurs nantais : veille d'annonces, qualification des contacts et rédaction d'annonces assistée, relue par l'agent.",
+            "ind": "Dans l'agglomération nantaise, les ateliers et les sous-traitants gagnent à voir un planning recalculé après chaque panne, avec une liste de travail claire machine par machine.",
         },
         "faq": [
             ("Notre équipe utilise déjà beaucoup d'outils en ligne : est-ce un avantage ?", "Oui. Plus vos outils proposent d'API et d'intégrations, plus on peut les relier simplement avec Make ou n8n, sans développement lourd."),
@@ -242,7 +242,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "Les cabinets de la métropole lilloise gagnent du temps sur les relances candidats, la planification des entretiens et la facturation des placements.",
             "auto": "Dans une région de forte circulation et de nombreux échanges, concessions et marchands automatisent la veille d'annonces d'occasion, la qualification des leads et les relances.",
-            "immo": "Agences lilloises : veille d'annonces, qualification des acquéreurs, suivi des vendeurs et rédaction assistée, reliés à votre CRM.",
+            "ind": "Ateliers et sous-traitants du Nord : un planning qui s'adapte aux pannes, aux absences et aux arrivées de matière, et que le planificateur valide avant publication.",
         },
         "faq": [
             ("Pouvez-vous gérer un gros volume de demandes ou de commandes ?", "Oui, c'est là que l'automatisation rapporte le plus. On dimensionne les scénarios selon le volume et on prévoit des alertes en cas d'anomalie."),
@@ -276,7 +276,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "Les cabinets de la Côte d'Azur gagnent du temps sur les relances candidats, la planification des entretiens et la prospection de nouveaux clients entreprises.",
             "auto": "Concessions et marchands de la région : qualification des leads, relances après essai et veille d'annonces d'occasion, reliées à votre CRM.",
-            "immo": "Sur la Côte d'Azur, la clientèle est souvent internationale et attend des réponses rapides. Qualification des contacts, relances et rédaction d'annonces assistée y gagnent en réactivité.",
+            "ind": "Ateliers et fabrications sur mesure de la région niçoise : un planning qui se recalcule après chaque aléa, sans le refaire à la main chaque matin.",
         },
         "faq": [
             ("L'IA peut-elle répondre à des clients étrangers ?", "Elle prépare des premières réponses dans plusieurs langues. Votre équipe relit ce qui engage l'entreprise avant l'envoi, notamment pour les tarifs et les conditions."),
@@ -310,7 +310,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "Les cabinets montpelliérains, souvent en croissance, gagnent du temps sur la double saisie dans l'ATS, les relances candidats et les comptes rendus d'entretien.",
             "auto": "Pour les concessions et marchands de la métropole, le suivi des leads, les relances et un CRM automatisé évitent de perdre des demandes en période d'affluence.",
-            "immo": "Montpellier est une ville dynamique et le nombre de contacts augmente : veille d'annonces, qualification et aide à l'estimation, reliées à votre CRM.",
+            "ind": "Ateliers et sous-traitants de l'agglomération montpelliéraine : un planning réaliste, des délais suivis pour la direction, et une liste de travail par machine.",
         },
         "faq": [
             ("À partir de quand automatiser, pour une entreprise qui grandit vite ?", "Dès que les mêmes tâches reviennent chaque semaine. Automatiser tôt évite de recruter pour de l'administratif et garde vos processus propres."),
@@ -344,7 +344,7 @@ EXTRA = {
         "sectors": {
             "recrutement": "Les cabinets de la région, souvent à l'interface de plusieurs langues, gagnent du temps sur les relances candidats, la base de profils interrogeable et la planification d'entretiens.",
             "auto": "Concessions et marchands strasbourgeois : sourcing d'occasion, qualification des leads et relances clients, y compris pour des clients venus d'outre-Rhin.",
-            "immo": "Agences et chasseurs de l'agglomération : veille d'annonces, qualification des contacts et suivi des mandats, reliés à votre CRM.",
+            "ind": "Ateliers industriels et sous-traitants de l'Eurométropole : simuler une commande urgente avant de décider, sans toucher au planning en cours.",
         },
         "faq": [
             ("L'IA sait-elle traiter des documents en allemand ?", "Les modèles actuels lisent et résument bien plusieurs langues. On teste sur vos documents réels avant toute mise en service, et un humain valide ce qui compte."),
