@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ordonnancement ou planification : quelle différence ?</title>
+<meta name="description" content="Planification de production et ordonnancement d’atelier ne répondent pas à la même question. Horizon, maille, décisions : la différence, exemples à l’appui.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://croisia.com/blog/ordonnancement-ou-planification/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Croisia">
+<meta property="og:url" content="https://croisia.com/blog/ordonnancement-ou-planification/">
+<meta property="og:title" content="Ordonnancement ou planification : quelle différence ?">
+<meta property="og:description" content="Planification de production et ordonnancement d’atelier ne répondent pas à la même question. Horizon, maille, décisions : la différence, exemples à l’appui.">
+<meta property="og:image" content="https://croisia.com/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ordonnancement ou planification : quelle différence ?">
+<meta name="twitter:description" content="Planification de production et ordonnancement d’atelier ne répondent pas à la même question. Horizon, maille, décisions : la différence, exemples à l’appui.">
+<meta name="twitter:image" content="https://croisia.com/assets/img/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Ordonnancement ou planification : quelle différence ?","description":"Planification de production et ordonnancement d'atelier ne répondent pas à la même question. Horizon, maille, décisions : la différence, exemples à l'appui.","datePublished":"2026-12-18","dateModified":"2026-12-18","mainEntityOfPage":"https://croisia.com/blog/ordonnancement-ou-planification/","inLanguage":"fr","image":"https://croisia.com/assets/img/og-image.png","author":{"@type":"Organization","name":"Croisia","url":"https://croisia.com/"},"publisher":{"@type":"Organization","name":"Croisia","url":"https://croisia.com/","logo":{"@type":"ImageObject","url":"https://croisia.com/icon-192.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://croisia.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://croisia.com/blog/"},{"@type":"ListItem","position":3,"name":"Ordonnancement ou planification : quelle différence ?","item":"https://croisia.com/blog/ordonnancement-ou-planification/"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css?v=65">
+<link rel="stylesheet" href="/assets/css/pages.css?v=65">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>
+  // Avant le premier rendu : évite le flash de contenu masqué.
+  (function () {
+    var el = document.documentElement;
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      el.classList.add('js-anim');
+      window.setTimeout(function () {
+        if (!el.classList.contains('anim-ready')) el.classList.remove('js-anim');
+      }, 2500);
+    }
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu principal</a>
+<header class="header" id="header">
+  <div class="shell header__inner">
+    <a class="logo" href="/" aria-label="Croisia, accueil">
+      <svg class="logo__mark" viewBox="-6 10 112 70" aria-hidden="true" focusable="false"><g opacity="0.1"><polygon points="8,54 20,66 8,78 -4,66"/><polygon points="36,54 48,66 36,78 24,66"/><polygon points="64,54 76,66 64,78 52,66"/><polygon points="92,54 104,66 92,78 80,66"/></g><g opacity="0.26"><polygon points="22,40 34,52 22,64 10,52"/><polygon points="50,40 62,52 50,64 38,52"/><polygon points="78,40 90,52 78,64 66,52"/></g><g opacity="0.58"><polygon points="36,26 48,38 36,50 24,38"/><polygon points="64,26 76,38 64,50 52,38"/></g><polygon points="50,12 62,24 50,36 38,24"/></svg>
+      <span class="logo__word">CROISIA</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul class="nav__list">
+        <li class="nav__item has-sub"><button type="button" class="nav__btn" aria-expanded="false" aria-controls="sub-solutions">Solutions<svg class="icon nav__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button><ul class="nav__sub" id="sub-solutions"><li><a href="/automatisation-pme/"><b>Automatisation PME</b><span>Fini la double saisie et les tâches répétitives</span></a></li><li><a href="/ia-pour-pme/"><b>IA pour PME</b><span>Des cas d’usage concrets, sans jargon</span></a></li><li><a href="/agents-ia/"><b>Agents IA</b><span>Des assistants qui répondent et qualifient</span></a></li><li><a href="/automatisation-make-n8n/"><b>Make &amp; n8n</b><span>Experts des plateformes d’automatisation</span></a></li><li><a href="/visibilite-web/"><b>Visibilité web</b><span>Site vitrine, SEO, fiche Google</span></a></li></ul></li>
+        <li class="nav__item has-sub"><button type="button" class="nav__btn" aria-expanded="false" aria-controls="sub-secteurs">Secteurs<svg class="icon nav__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button><ul class="nav__sub" id="sub-secteurs"><li><a href="/recrutement/"><b>Cabinets de recrutement</b><span>ATS, relances candidats, CV, entretiens</span></a></li><li><a href="/concessions-automobiles/"><b>Concessions automobiles</b><span>Sourcing VO, leads, relances, CRM</span></a></li><li><a href="/industrie/"><b>Industrie</b><span>Planificateur-optimisateur d’atelier</span></a></li></ul></li>
+        <li><a href="/blog/" aria-current="page">Blog</a></li>
+        <li><a href="/a-propos/notre-equipe/">À propos</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <a class="btn btn--ink btn--sm header__cta" href="/audit-gratuit/">Audit gratuit</a>
+      <button class="icon-btn nav-toggle" id="nav-toggle" type="button"
+              aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg class="icon icon--menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16"/><path d="M4 16h16"/></svg>
+        <svg class="icon icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="header__progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav" hidden>
+  <nav aria-label="Navigation mobile"><p class="mobile-nav__h">Solutions</p><ul><li><a href="/automatisation-pme/">Automatisation PME</a></li><li><a href="/ia-pour-pme/">IA pour PME</a></li><li><a href="/agents-ia/">Agents IA</a></li><li><a href="/automatisation-make-n8n/">Make &amp; n8n</a></li><li><a href="/visibilite-web/">Visibilité web</a></li></ul><p class="mobile-nav__h">Secteurs</p><ul><li><a href="/recrutement/">Cabinets de recrutement</a></li><li><a href="/concessions-automobiles/">Concessions automobiles</a></li><li><a href="/industrie/">Industrie</a></li></ul><p class="mobile-nav__h">Croisia</p><ul><li><a href="/blog/">Blog</a></li><li><a href="/a-propos/notre-equipe/">À propos · Notre équipe</a></li></ul></nav>
+  <a class="btn btn--ink btn--block" href="/audit-gratuit/">Demander mon audit gratuit</a>
+</div>
+<main id="contenu">
+<article class="article">
+  <header class="article__head shell shell--prose">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Ordonnancement ou planification : quelle différence ?</li></ol></nav>
+    <p class="card__tag"><a href="/blog/#industrie">Industrie</a></p>
+    <h1 class="article__title">Ordonnancement ou planification : quelle différence ?</h1>
+    <p class="article__lede">Planification de production et ordonnancement d’atelier ne répondent pas à la même question. Horizon, maille, décisions : la différence, exemples à l’appui.</p>
+    <p class="article__meta">Par l'équipe Croisia · 5 min de lecture · mis à jour le 18 décembre 2026</p>
+  </header>
+  <div class="shell shell--prose">
+    <nav class="toc" aria-label="Sommaire"><p class="toc__h">Dans cet article</p><ol><li><a href="#la-planification-quoi-et-combien-sur-plusieurs-semaines">La planification : quoi et combien, sur plusieurs semaines</a></li><li><a href="#l-ordonnancement-qui-ou-dans-quel-ordre-a-quelle-heure">L’ordonnancement : qui, où, dans quel ordre, à quelle heure</a></li><li><a href="#les-differences-en-un-tableau">Les différences, en un tableau</a></li><li><a href="#pourquoi-un-bon-plan-ne-suffit-pas">Pourquoi un bon plan ne suffit pas</a></li><li><a href="#qui-fait-quoi-dans-une-pme-industrielle">Qui fait quoi dans une PME industrielle</a></li><li><a href="#comment-savoir-de-quoi-vous-avez-besoin">Comment savoir de quoi vous avez besoin</a></li><li><a href="#ce-que-fait-un-outil-d-ordonnancement">Ce que fait un outil d’ordonnancement</a></li></ol></nav>
+    <div class="prose"><p>Dans beaucoup d’ateliers, on dit « le planning » pour parler de deux choses très différentes. L’une décide <strong>combien</strong> produire et <strong>quand</strong>, à l’échelle des semaines. L’autre décide <strong>qui fait quoi, sur quelle machine, dans quel ordre</strong>, à l’échelle de la journée. La première, c’est la planification de production. La seconde, c’est l’ordonnancement d’atelier.</p>
+<p>Les confondre n’est pas grave en réunion. Ça le devient quand on choisit un outil, ou quand on cherche pourquoi les dates promises ne sont jamais tenues.</p>
+<h2 id="la-planification-quoi-et-combien-sur-plusieurs-semaines">La planification : quoi et combien, sur plusieurs semaines</h2>
+<p>La planification de production part de la demande : les commandes fermes, les prévisions, les stocks. Elle répond à des questions comme :</p>
+<ul><li>combien de pièces de chaque référence faut-il sortir ce mois-ci ?</li><li>quelles matières commander, et pour quand ?</li><li>l’atelier a-t-il assez de capacité, en heures, pour absorber la charge ?</li></ul>
+<p>Elle raisonne en <strong>volumes et en capacités globales</strong>. Une semaine où l’atelier dispose de 600 heures machine et où la charge en demande 650 est une semaine surchargée, et la planification le voit. En revanche, elle ne dit pas dans quel ordre passer les OF sur le tour 2 mardi matin.</p>
+<p>C’est souvent ce que fait le module de planification d’un ERP ou d’une GPAO : un calcul des besoins, des dates au plus tôt, une charge par semaine.</p>
+<h2 id="l-ordonnancement-qui-ou-dans-quel-ordre-a-quelle-heure">L’ordonnancement : qui, où, dans quel ordre, à quelle heure</h2>
+<p>L’ordonnancement d’atelier prend le plan comme point de départ et le transforme en séquence d’opérations concrètes. Il répond à d’autres questions :</p>
+<ul><li>sur quelle machine passe l’opération 20 de l’OF 2241 ?</li><li>avant ou après l’OF 2246, sachant que le changement de série coûte un réglage ?</li><li>l’opérateur qui sait régler cette machine est-il présent jeudi ?</li><li>la matière sera-t-elle là au moment où la machine se libère ?</li></ul>
+<p>Il raisonne <strong>opération par opération</strong>, avec toutes les contraintes du terrain : les gammes, les temps de réglage, les compétences, les équipes, les arrivées de matière, le passage au contrôle qualité. C’est là que se décide si une commande part à l’heure.</p>
+<h2 id="les-differences-en-un-tableau">Les différences, en un tableau</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col"></th><th scope="col">Planification de production</th><th scope="col">Ordonnancement d’atelier</th></tr></thead><tbody><tr><th scope="row">Question</th><td>Quoi et combien ?</td><td>Qui, où, dans quel ordre ?</td></tr><tr><th scope="row">Horizon</th><td>Semaines, mois</td><td>Jour, semaine</td></tr><tr><th scope="row">Maille</th><td>Référence, famille, volume</td><td>OF, opération, machine</td></tr><tr><th scope="row">Contraintes</th><td>Capacité globale, stocks</td><td>Gammes, réglages, compétences, matières, qualité</td></tr><tr><th scope="row">Sortie</th><td>Un plan de charge, des besoins</td><td>Une séquence par machine et par poste</td></tr><tr><th scope="row">Fréquence</th><td>Hebdomadaire ou mensuelle</td><td>Quotidienne, et après chaque aléa</td></tr></tbody></table></div>
+<h2 id="pourquoi-un-bon-plan-ne-suffit-pas">Pourquoi un bon plan ne suffit pas</h2>
+<p>Un plan de charge peut être parfaitement équilibré sur la semaine et donner un atelier impossible à faire tourner le mardi. Trois raisons reviennent souvent.</p>
+<p><strong>Les réglages.</strong> Le plan compte les heures de production. Il compte rarement le coût de passer d’une série à l’autre. Or l’ordre des OF change le nombre de réglages, donc le temps réellement disponible.</p>
+<p><strong>Les ressources partagées.</strong> Deux machines libres ne servent à rien si une seule personne sait les régler et qu’elle ne peut pas être aux deux endroits. La capacité réelle dépend des compétences présentes, pas seulement des machines.</p>
+<p><strong>Les dépendances.</strong> Une opération ne démarre pas avant la fin de la précédente, ni avant l’arrivée de sa matière, ni avant la levée d’un blocage qualité. Un plan qui raisonne en volumes ignore ces enchaînements.</p>
+<p>C’est pour ça qu’on voit des ateliers « à 90 % de charge » où les retards s’accumulent : la charge globale est bonne, l’ordonnancement ne l’est pas.</p>
+<h2 id="qui-fait-quoi-dans-une-pme-industrielle">Qui fait quoi dans une PME industrielle</h2>
+<p>Dans une grande usine, la planification et l’ordonnancement sont souvent deux métiers. Dans une PME de 20 à 500 salariés, c’est fréquemment la même personne, ou le chef d’atelier avec le responsable de production. La planification se fait dans l’ERP. L’ordonnancement se fait ailleurs : dans un fichier Excel, au tableau blanc, ou dans la tête de quelqu’un.</p>
+<p>Ce n’est pas un défaut d’organisation. C’est que l’ordonnancement est un problème difficile à faire à la main : le nombre d’ordres possibles explose dès qu’on a quelques machines et quelques dizaines d’OF. On s’en sort avec de l’expérience et des règles simples, jusqu’au jour où une panne oblige à tout refaire. Nous détaillons ce point dans <a href="/blog/planifier-atelier-excel/">planifier un atelier sur Excel : jusqu’où ça tient</a>.</p>
+<h2 id="comment-savoir-de-quoi-vous-avez-besoin">Comment savoir de quoi vous avez besoin</h2>
+<p>Quelques questions simples pour faire le tri :</p>
+<ul><li><strong>Vos problèmes sont-ils de volume ou d’ordre ?</strong> Si vous manquez de capacité sur le mois, c’est un sujet de planification. Si la capacité existe mais que les commandes sortent en retard quand même, c’est un sujet d’ordonnancement.</li><li><strong>Combien de temps vous faut-il pour refaire le planning après une panne ?</strong> Si la réponse se compte en heures, l’ordonnancement est votre point faible. Voir <a href="/blog/replanifier-apres-panne/">replanifier après une panne</a>.</li><li><strong>Savez-vous expliquer un retard ?</strong> La planification dit qu’on est en retard. L’ordonnancement dit pourquoi : quelle machine, quelle matière, quel contrôle.</li></ul>
+<h2 id="ce-que-fait-un-outil-d-ordonnancement">Ce que fait un outil d’ordonnancement</h2>
+<p>Un logiciel d’ordonnancement prend vos OF, vos gammes, vos machines, vos équipes et vos contraintes, et calcule une séquence réaliste. Les meilleurs permettent aussi de recalculer vite quand la réalité change, et d’expliquer leurs choix au planificateur, qui garde la décision.</p>
+<p>C’est l’approche de notre <a href="/industrie/">planificateur-optimisateur pour l’industrie</a> : il se branche en lecture seule sur l’ERP, qui garde la planification, et prend en charge l’ordonnancement. Un algorithme calcule le planning ; l’IA met les données en forme et explique les choix.</p></div>
+    <aside class="callout callout--hub"><p><strong>Industrie.</strong> Un agent IA met vos données en forme. Un algorithme calcule le planning. L’IA explique, vous ajustez, il recalcule. <a href="/industrie/">Voir la page →</a></p></aside>
+    <aside class="article__cta" aria-label="Parlons de votre atelier">
+      <h2>Parlons de votre atelier</h2>
+      <p>30 minutes en visio, sans engagement : on regarde comment vous planifiez aujourd’hui et ce qu’un moteur d’ordonnancement changerait chez vous.</p>
+      <a class="btn btn--ink btn--lg" href="/audit-gratuit/?secteur=industrie#contact">Parlons de votre atelier<svg class="icon btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </aside>
+  </div>
+</article>
+<section class="section section--tint"><div class="shell"><header class="sec-head sec-head--flat"><p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>À lire aussi</p><h2 class="sec-title">Dans la même série</h2></header><ul class="cards cards--3"><li class="card card--article" data-reveal="up"><a class="card__link" href="/blog/planifier-atelier-excel/"><span class="card__tag">Industrie</span><h3>Planifier un atelier sur Excel : jusqu’où ça tient</h3><p>Excel reste l’outil de planification de nombreux ateliers. Ce qu’il fait bien, les signes qu’il ne suffit plus, et comment en sortir sans tout jeter.</p><span class="card__meta">5 min de lecture</span></a></li><li class="card card--article" data-reveal="up"><a class="card__link" href="/blog/planning-atelier-faux/"><span class="card__tag">Industrie</span><h3>Pourquoi un planning d’atelier devient faux en 48 h</h3><p>Pannes, matières en retard, absences, urgences, données floues : pourquoi un planning d’atelier devient faux en deux jours, et comment le garder juste.</p><span class="card__meta">5 min de lecture</span></a></li><li class="card card--article" data-reveal="up"><a class="card__link" href="/blog/replanifier-apres-panne/"><span class="card__tag">Industrie</span><h3>Replanifier après une panne : ce qu’il faut recalculer</h3><p>Une machine s’arrête : quelles opérations déplacer, que figer, qui prévenir. La méthode pour replanifier un atelier après une panne, sans tout reconstruire.</p><span class="card__meta">4 min de lecture</span></a></li></ul></div></section></main>
+<footer class="footer">
+  <div class="shell">
+    <div class="footer__inner footer__inner--wide">
+      <div class="footer__brand">
+        <p class="footer__baseline">Faites monter votre entreprise d'un cran.</p>
+        <a class="btn btn--ink btn--sm" href="/audit-gratuit/">Audit gratuit</a>
+      </div>
+      <nav class="footer__nav" aria-label="Solutions"><h2 class="footer__h">Solutions</h2><ul><li><a href="/automatisation-pme/">Automatisation PME</a></li><li><a href="/ia-pour-pme/">IA pour PME</a></li><li><a href="/agents-ia/">Agents IA</a></li><li><a href="/automatisation-make-n8n/">Make &amp; n8n</a></li><li><a href="/visibilite-web/">Visibilité web</a></li></ul></nav>
+      <nav class="footer__nav" aria-label="Secteurs"><h2 class="footer__h">Secteurs</h2><ul><li><a href="/recrutement/">Cabinets de recrutement</a></li><li><a href="/concessions-automobiles/">Concessions automobiles</a></li><li><a href="/industrie/">Industrie</a></li></ul></nav>
+      <nav class="footer__nav" aria-label="Ressources"><h2 class="footer__h">Ressources</h2><ul>
+        <li><a href="/blog/">Tous les guides</a></li><li><a href="/blog/comment-automatiser-une-pme/">Comment automatiser une PME, étape par étape</a></li><li><a href="/blog/exemples-automatisation-pme/">Exemples d’automatisation en PME</a></li><li><a href="/blog/make-vs-n8n-vs-zapier/">Make vs n8n vs Zapier : lequel choisir ?</a></li><li><a href="/blog/prix-automatisation/">Prix d’une automatisation en entreprise</a></li></ul></nav>
+      <div class="footer__contact">
+        <h2 class="footer__h">Contact</h2>
+        <ul>
+          <li><a href="mailto:contact@croisia.com">contact@croisia.com</a></li>
+          <li><a href="/audit-gratuit/">Audit gratuit</a></li>
+          <li><a href="/a-propos/notre-equipe/">Notre équipe</a></li>
+        </ul>
+      </div>
+    </div>
+    <nav class="footer__zones" aria-label="Automatisation et IA par ville"><h2 class="footer__h">Automatisation et IA à</h2><ul><li><a href="/automatisation-toulouse/">Toulouse</a></li><li><a href="/automatisation-pme-paris/">Paris</a></li><li><a href="/automatisation-pme-lyon/">Lyon</a></li><li><a href="/automatisation-pme-marseille/">Marseille</a></li><li><a href="/automatisation-pme-bordeaux/">Bordeaux</a></li><li><a href="/automatisation-pme-nantes/">Nantes</a></li><li><a href="/automatisation-pme-lille/">Lille</a></li><li><a href="/automatisation-pme-nice/">Nice</a></li><li><a href="/automatisation-pme-montpellier/">Montpellier</a></li><li><a href="/automatisation-pme-strasbourg/">Strasbourg</a></li></ul></nav>
+    <a class="footer__word" href="/" aria-label="Croisia, accueil"><span aria-hidden="true">CROISIA</span></a>
+    <div class="footer__legal">
+      <p>© <span id="year">2026</span> Croisia. Tous droits réservés.</p>
+      <ul>
+        <li><a href="/mentions-legales.html">Mentions légales</a></li>
+        <li><a href="/confidentialite.html">Politique de confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js?v=65" defer></script>
+</body>
+</html>

@@ -59,6 +59,7 @@
           </a>
           <a class="link-u link-play" href="#video"><span aria-hidden="true">▶</span> Voir la vidéo (45&nbsp;s)</a>
         </div>
+        <p class="hero__industry"><a class="link-u" href="/industrie/">Industriel&nbsp;? Le planificateur-optimisateur d'atelier&nbsp;→</a></p>
 
         <p class="hero__note">Sans engagement · Réponse sous 24&nbsp;h · 30&nbsp;min de votre temps</p>
       </div>
@@ -196,9 +197,18 @@
     <header class="sec-head sec-head--flat" data-reveal="up">
       <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>Votre métier</p>
       <h2 class="sec-title">Des automatisations pensées pour votre secteur.</h2>
-      <p class="sec-lede">Chaque métier a ses outils et ses tâches répétitives. Nous avons une expérience particulière auprès de deux de ces métiers, et développons une offre pour l'industrie.</p>
+      <p class="sec-lede">Chaque métier a ses outils et ses tâches répétitives. Nous avons une expérience particulière auprès de deux de ces métiers, et développons un planificateur-optimisateur pour l'industrie.</p>
     </header>
-    <ul class="cards cards--3">{{SECTEURS}}</ul>
+    <ul class="cards cards--2">{{SECTEURS}}</ul>
+    <article class="ind-band" data-reveal="up">
+      <div class="ind-band__text">
+        <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>Industrie</p>
+        <h3 class="ind-band__title">Le planificateur-optimisateur pour l'industrie</h3>
+        <p>Un agent IA met vos données en forme. Un algorithme calcule le planning. L'IA explique, vous ajustez, il recalcule.</p>
+        <a class="link-u" href="/industrie/">Voir comment ça marche&nbsp;→</a>
+      </div>
+      <div class="ind-band__media">{{INDUSTRIE_MEDIA}}</div>
+    </article>
   </div>
 </section>
 
@@ -282,32 +292,26 @@
       <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>Résultats</p>
       <h2 class="sec-title" data-split>Ce que ça change concrètement.</h2>
       <p class="sec-lede">
-        Ordres de grandeur observés sur des automatisations de PME. Vos chiffres
-        réels sont estimés pendant l'audit.
+        Ce que nos automatisations changent au quotidien. Le gain réel est estimé
+        pendant l'audit, tâche par tâche, avant tout engagement.
       </p>
     </header>
 
     <div class="stats">
-      <div class="stat" data-reveal="up">
-        <p class="stat__value">
-          <span class="stat__prefix">~</span><span class="counter" data-to="10">0</span><span class="stat__suffix">h</span>
-        </p>
-        <p class="stat__label">gagnées par semaine</p>
-        <p class="stat__hint">Soit plus d'une journée de travail rendue à votre équipe.</p>
+      <div class="stat stat--text" data-reveal="up">
+        <p class="stat__value">Des heures rendues</p>
+        <p class="stat__label">chaque semaine</p>
+        <p class="stat__hint">Le temps passé à ressaisir, relancer et compiler revient à votre équipe.</p>
       </div>
-      <div class="stat" data-reveal="up">
-        <p class="stat__value">
-          <span class="stat__prefix">−</span><span class="counter" data-to="70">0</span><span class="stat__suffix">%</span>
-        </p>
-        <p class="stat__label">de tâches manuelles</p>
-        <p class="stat__hint">Sur les process ciblés : saisie, relances, reporting.</p>
+      <div class="stat stat--text" data-reveal="up">
+        <p class="stat__value">Moins de gestes manuels</p>
+        <p class="stat__label">sur les tâches ciblées</p>
+        <p class="stat__hint">Saisie, relances, reporting : ce qui suit une règle tourne seul.</p>
       </div>
-      <div class="stat" data-reveal="up">
-        <p class="stat__value">
-          <span class="stat__prefix">&lt;</span><span class="counter" data-to="3">0</span><span class="stat__suffix">mois</span>
-        </p>
-        <p class="stat__label">pour rentabiliser</p>
-        <p class="stat__hint">Le temps gagné couvre l'investissement de départ.</p>
+      <div class="stat stat--text" data-reveal="up">
+        <p class="stat__value">Un gain estimé d'abord</p>
+        <p class="stat__label">avant de lancer quoi que ce soit</p>
+        <p class="stat__hint">Chaque automatisation proposée vient avec le temps qu'elle doit vous rendre.</p>
       </div>
     </div>
   </div>
@@ -541,9 +545,11 @@
             action="https://formsubmit.co/contact@croisia.com" method="POST"
             data-endpoint="https://formsubmit.co/ajax/contact@croisia.com"
             aria-describedby="form-intro">
-        <p class="form__intro" id="form-intro">Audit gratuit — réponse sous 24&nbsp;h</p>
+        <p class="form__intro" id="form-intro"><span data-secteur-hide="industrie">Audit gratuit — réponse sous 24&nbsp;h</span><span data-secteur-show="industrie" hidden>Diagnostic de planification d'atelier — réponse sous 24&nbsp;h</span></p>
         <!-- Réglages de l'envoi (FormSubmit → contact@croisia.com) -->
-        <input type="hidden" name="_subject" value="Nouvelle demande d'audit — croisia.com">
+        <input type="hidden" name="_subject" value="Nouvelle demande d'audit — croisia.com"
+               data-subject-industrie="Diagnostic de planification d'atelier — croisia.com">
+        <input type="hidden" name="secteur" value="">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
 
@@ -576,7 +582,55 @@
           </div>
         </div>
 
-        <div class="field">
+        <!-- Variante industrie : affichée avec ?secteur=industrie (aucun nom de client demandé) -->
+        <fieldset class="form__group" data-secteur-show="industrie" hidden disabled>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-effectif">Effectif du site <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-effectif" name="effectif" required aria-describedby="e-effectif">
+                <option value="">Choisir</option><option>Moins de 20</option><option>20 à 50</option>
+                <option>50 à 200</option><option>200 à 500</option><option>Plus de 500</option>
+              </select>
+              <p class="field__error" id="e-effectif" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-machines">Nombre de machines <span class="opt">(environ)</span></label>
+              <select id="f-machines" name="machines">
+                <option value="">Choisir</option><option>Moins de 10</option><option>10 à 30</option>
+                <option>30 à 100</option><option>Plus de 100</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-outil">Outil de planification actuel <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-outil" name="outil_planification" required aria-describedby="e-outil">
+                <option value="">Choisir</option><option>Excel</option><option>Planning de l'ERP</option>
+                <option>Tableau blanc ou papier</option><option>Autre</option>
+              </select>
+              <p class="field__error" id="e-outil" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-erp">ERP ou GPAO <span class="opt">(optionnel)</span></label>
+              <input id="f-erp" name="erp" type="text" placeholder="Son nom, ou « aucun »">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-qui">Qui fait le planning&nbsp;? <span class="opt">(optionnel)</span></label>
+              <input id="f-qui" name="qui_planifie" type="text" placeholder="Ex. : le chef d'atelier">
+            </div>
+            <div class="field">
+              <label for="f-delai">Temps pour le refaire après un aléa <span class="opt">(optionnel)</span></label>
+              <select id="f-delai" name="delai_replanification">
+                <option value="">Choisir</option><option>Moins d'une heure</option><option>Une demi-journée</option>
+                <option>Une journée ou plus</option><option>Ça dépend</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="field" data-secteur-hide="industrie">
           <label for="f-tache">Quelle tâche vous fait perdre le plus de temps&nbsp;? <span class="req" aria-hidden="true">*</span></label>
           <textarea id="f-tache" name="tache" rows="4" required aria-describedby="e-tache f-tache-help"
                     placeholder="Ex. : ressaisir chaque devis dans le CRM, relancer les impayés, répondre aux mêmes questions clients…"></textarea>
@@ -591,7 +645,7 @@
         </div>
 
         <button class="btn btn--ink btn--lg btn--block" type="submit" id="submit-btn">
-          <span class="btn__label">Demander mon audit gratuit</span>
+          <span class="btn__label"><span data-secteur-hide="industrie">Demander mon audit gratuit</span><span data-secteur-show="industrie" hidden>Parlons de votre atelier</span></span>
           <svg class="icon btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           <span class="btn__spinner" aria-hidden="true"></span>
         </button>

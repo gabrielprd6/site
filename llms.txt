@@ -1,0 +1,10 @@
+# Croisia
+
+> Croisia automatise les tâches répétitives des PME (Make, n8n, agents IA) et développe un planificateur-optimisateur d'atelier pour l'industrie : un agent IA met les données en forme, un algorithme calcule le planning, l'IA explique et le planificateur décide. Basée à Toulouse, intervient partout en France, en visio.
+
+- [Planificateur-optimisateur pour l'industrie](https://croisia.com/industrie/) : ordonnancement d'atelier, replanification après une panne, ERP en lecture seule, validation humaine
+- [Automatisation pour PME](https://croisia.com/automatisation-pme/) : devis, relances, reporting, CRM, sans changer d'outils
+- [Agents IA](https://croisia.com/agents-ia/) et [IA pour PME](https://croisia.com/ia-pour-pme/) : cas d'usage concrets, garde-fous
+- [Secteurs](https://croisia.com/recrutement/) : cabinets de recrutement, [concessions automobiles](https://croisia.com/concessions-automobiles/)
+- [Blog](https://croisia.com/blog/) : guides pratiques, dont l'ordonnancement d'atelier
+- [Audit gratuit](https://croisia.com/audit-gratuit/) : 30 minutes en visio, sans engagement ; contact@croisia.com

@@ -317,17 +317,13 @@ def _city_hub(c):
              ]},
             {"type": "faq", "title": f"Questions sur l'automatisation à {name}"},
             {"type": "links", "tint": True, "eyebrow": "Autres villes", "title": "Nous accompagnons aussi les PME de",
-             "slugs": [f"automatisation-pme-{s}" for s in c["nearby"]]},
+             "slugs": [CITY_SLUG.get(s, f"automatisation-pme-{s}") for s in c["nearby"]]},
         ],
         "faq": x["faq"],
     }
 
 
-CITY_HUBS = [_city_hub(c) for c in CITIES]
-
-# Toulouse : renvoi vers le guide généraliste (même ville, requêtes générales).
-for _h in CITY_HUBS:
-    if _h["city"] == "toulouse":
-        _h["blocks"].insert(1, {"type": "links", "tint": True, "eyebrow": "Guide complet",
-                                "title": "Tout savoir sur l'automatisation à Toulouse",
-                                "slugs": ["automatisation-toulouse"]})
+# Toulouse : la page de la ville est le guide /automatisation-toulouse/ (défini dans hubs.py) ;
+# /automatisation-pme-toulouse/ n'est plus qu'une redirection.
+CITY_SLUG = {"toulouse": "automatisation-toulouse"}
+CITY_HUBS = [_city_hub(c) for c in CITIES if c["slug"] not in CITY_SLUG]

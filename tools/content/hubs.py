@@ -14,7 +14,7 @@ HOME_LD = (
     '"description":"Agence et consultants en automatisation et en IA pour PME : audit gratuit, automatisations Make et n8n, '
     'agents IA, création de sites web.","email":"contact@croisia.com","areaServed":{"@type":"Country","name":"France"},'
     '"knowsLanguage":"fr","founder":[{"@type":"Person","name":"Gabriel Praud"},{"@type":"Person","name":"Oscar Javelle"}],'
-    '"serviceType":["Automatisation des processus","Agents IA","Création de sites web"]}'
+    '"serviceType":["Automatisation des processus","Agents IA","Création de sites web","Ordonnancement et planification d’atelier"]}'
 )
 HOME_HEAD_EXTRA = ""
 
@@ -132,7 +132,8 @@ HUBS = [
                    "- **Les réponses s'appuient sur vos documents**, avec la source indiquée, plutôt que sur la mémoire du modèle.\n"
                    "- **Les données personnelles sont minimisées** et les accès documentés. Voir notre guide sur [l'IA conforme au RGPD en entreprise](/blog/ia-rgpd-entreprise/).\n"
                    "- **Chaque automatisation est journalisée**, avec une alerte quand quelque chose sort de l'ordinaire.\n\n"
-                   "Pour aller plus loin sur les assistants qui répondent et qualifient à votre place, voir nos [agents IA](/agents-ia/)."},
+                   "Pour aller plus loin sur les assistants qui répondent et qualifient à votre place, voir nos [agents IA](/agents-ia/). "
+                   "Et pour un exemple où l'IA explique sans décider, voir notre [planificateur d'atelier pour l'industrie](/industrie/) : un algorithme calcule le planning, l'IA l'explique."},
             {"type": "steps", "tint": True},
             {"type": "links", "slugs": ["agents-ia", "automatisation-pme", "automatisation-make-n8n"]},
             {"type": "cities", "service": "ia"},
@@ -181,7 +182,8 @@ HUBS = [
                    "| Principe | Exécute des règles fixes | Répond à des questions | Comprend, décide, agit |\n"
                    "| Bon pour | Tâches prévisibles | FAQ, premier contact | Demandes variées, multi-étapes |\n"
                    "| Exemple | Facture envoyée à la validation | « Quels sont vos horaires ? » | Qualifier un lead puis créer sa fiche |\n"
-                   "| Risque | Faible, très prévisible | Moyen | À encadrer avec des garde-fous |"},
+                   "| Risque | Faible, très prévisible | Moyen | À encadrer avec des garde-fous |\n\n"
+                   "Un agent peut aussi préparer le travail d'un calcul plus lourd : dans notre [planificateur d'atelier](/industrie/), un agent IA met les données en forme et un algorithme calcule le planning."},
             {"type": "steps", "eyebrow": "Déploiement IA en entreprise", "title": "Comment on déploie un agent, sans mauvaise surprise",
              "lede": "Un déploiement IA en entreprise réussi tient plus à son cadrage qu'à la technologie.",
              "items": [
@@ -238,7 +240,8 @@ HUBS = [
                    "Le détail, avec Zapier en prime, est dans notre [comparatif Make, n8n et Zapier](/blog/make-vs-n8n-vs-zapier/). "
                    "Et si vous hésitez entre plusieurs plateformes, voir nos [outils d'automatisation pour PME](/blog/outils-automatisation-pme/)."},
             {"type": "split", "eyebrow": "Exemples", "title": "Ce que nous construisons avec Make et n8n",
-             "md": "Chaque scénario part d'un déclencheur (un email reçu, une ligne ajoutée, un formulaire envoyé) et enchaîne les actions utiles, sans que personne n'ait à y penser.",
+             "md": "Chaque scénario part d'un déclencheur (un email reçu, une ligne ajoutée, un formulaire envoyé) et enchaîne les actions utiles, sans que personne n'ait à y penser.\n\n"
+                   "Certains besoins dépassent un scénario : l'ordonnancement d'un atelier demande un vrai calcul. C'est l'objet de notre [planificateur-optimisateur pour l'industrie](/industrie/).",
              "bullets": ["Devis → CRM → facture, sans ressaisie", "Formulaire web → qualification → fiche CRM + notification", "Relances automatiques, avec arrêt dès la réponse", "Rapports hebdomadaires envoyés par email", "Synchronisation entre deux logiciels qui n'ont pas d'intégration native"]},
             {"type": "steps", "tint": True},
             {"type": "links", "slugs": ["automatisation-pme", "agents-ia", "ia-pour-pme"]},
@@ -421,64 +424,206 @@ HUBS = [
         "slug": "industrie",
         "photo": "/assets/img/industrie-atelier.jpg",
         "photo_alt": "Un technicien en gilet haute visibilité règle une ligne de production industrielle",
+        "og_image": "/assets/img/og-industrie.png",
         "group": "secteurs",
         "nav_label": "Industrie",
-        "nav_desc": "Ordonnancement d'atelier, planning, replanification",
+        "nav_desc": "Planificateur-optimisateur d'atelier",
         "card_title": "Industrie",
-        "card_text": "Ordonnancement d'atelier : un planning réaliste, recalculé après chaque panne, avec l'explication des retards.",
+        "card_text": "Un agent IA met vos données en forme. Un algorithme calcule le planning. L'IA explique, vous ajustez, il recalcule.",
         "breadcrumb": "Industrie",
-        "title": "Ordonnancement d'atelier et IA pour industriels | Croisia",
-        "description": "Moteur d'ordonnancement pour ateliers industriels : planning réaliste, replanification après une panne, explication des retards. Branché à votre ERP.",
-        "eyebrow": "Pour les ateliers et les industriels",
-        "h1": "Ordonnancement d'atelier et IA pour industriels",
-        "lede": "Un planning qui tient jusqu'à la première panne ne sert à rien. Croisia développe un moteur d'ordonnancement pour les ateliers : "
-                "un planning réaliste, recalculé quand la réalité change, que le planificateur peut expliquer et valider.",
-        "service_type": "Ordonnancement d'atelier et planification industrielle",
-        "points": ["Replanification après chaque aléa", "Lecture seule sur votre ERP", "Rien ne part à l'atelier sans validation"],
+        "title": "Planificateur d'atelier avec IA pour PME industrielles",
+        "description": "Un agent IA structure vos données, un algorithme calcule le planning, l'IA explique et vous ajustez. Planning d'atelier réaliste, branché à votre ERP.",
+        "eyebrow": "Pour les ateliers de production",
+        "h1": "Le planificateur-optimisateur pour votre atelier",
+        "lede": "Un agent IA met vos données en forme. Un algorithme calcule le planning en respectant vos contraintes. "
+                "L'IA vous explique ses choix, vous ajustez, le calcul est refait. Pour les ateliers de production de 20 à 500 salariés.",
+        "service_type": "Ordonnancement et planification d'atelier",
+        "cta": "Parlons de votre atelier",
+        "cta_href": "/audit-gratuit/?secteur=industrie#contact",
+        "secondary": ("Votre planning est-il fragile ? Faites le test", "#auto-test"),
+        "note": "30 minutes en visio, sans engagement",
+        "points": ["Branché en lecture seule sur votre ERP", "Rien ne part à l'atelier sans validation",
+                   "Vous gardez votre planning actuel tant que vous n'êtes pas convaincu"],
+        "home_video": {
+            "file": "croisia-planificateur-30s", "label": "Lire la vidéo du planificateur-optimisateur (30 secondes)",
+            "caption": "Le planificateur-optimisateur en 30 secondes. Chiffres illustratifs."},
+        "cta_title": "Parlons de votre atelier",
+        "cta_text": "En 30 minutes, on regarde comment vous planifiez aujourd'hui et on vous dit ce qu'un moteur d'ordonnancement changerait chez vous.",
+        "band": {"label": "Parlons de votre atelier", "href": "/audit-gratuit/?secteur=industrie#contact",
+                 "note": "30 minutes en visio, sans engagement"},
         "blocks": [
+            {"type": "video", "file": "croisia-planificateur-30s", "eyebrow": "En 30 secondes",
+             "title": "Le planificateur-optimisateur, en une boucle",
+             "label": "Lire la vidéo du planificateur-optimisateur (30 secondes)",
+             "caption": "Le planificateur-optimisateur en 30 secondes. Chiffres illustratifs.",
+             "description": "Un agent IA met les données de l'atelier en forme, un algorithme calcule le planning, l'IA explique et le planificateur ajuste.",
+             "date": "2026-12-15", "duration": "PT30S"},
             {"type": "pains", "eyebrow": "Le quotidien", "title": "Planifier un atelier : où part le temps ?",
+             "lede": "Le planning de production est juste le lundi matin. Le mardi, une machine s'arrête, une matière arrive en retard, un client appelle.",
              "items": [
-                 ("Un planning qui casse à la première panne", "Construit dans Excel ou dans l'ERP, il devient faux dès qu'une machine tombe en panne ou qu'une matière arrive en retard."),
-                 ("Des heures pour le refaire", "Chaque urgence et chaque absence oblige à tout reprendre à la main."),
-                 ("Des délais promis à l'aveugle", "Répondre « quand peut-on livrer ? » suppose de reconstruire le planning : on répond vite, et on se trompe parfois."),
-                 ("Des retards difficiles à expliquer", "On sait qu'une commande est en retard, rarement pourquoi, ni ce qu'il faudrait décaler pour la rattraper."),
+                 ("Un planning qui casse à la première panne", "Une machine s'arrête, une matière manque, un opérateur est absent : tout ce qui suit est à revoir."),
+                 ("Des heures pour le refaire", "Le planning d'atelier se reconstruit à la main, dans Excel ou au tableau, pendant que la production attend."),
+                 ("Des délais promis à l'aveugle", "« Quand pouvez-vous livrer ? » La réponse dépend de l'expérience de quelqu'un, pas de la charge réelle de l'atelier."),
+                 ("Des retards difficiles à expliquer", "On sait qu'une commande est en retard, rarement pourquoi : machine saturée, matière attendue, contrôle en attente."),
              ]},
-            {"type": "cards", "tint": True, "eyebrow": "Ce qu'on met en place", "title": "Un moteur d'ordonnancement pour votre atelier, branché à votre ERP",
-             "lede": "Il ne remplace pas votre ERP : il lit vos données et propose un planning que votre équipe valide.",
+            {"type": "steps", "tint": True, "eyebrow": "Comment ça marche", "title": "Trois temps, puis la boucle recommence",
+             "lede": "Le planning n'est pas généré par l'IA. Chacun fait ce qu'il sait faire.",
              "items": [
-                 {"title": "Planning réaliste", "text": "Un ordre de passage par machine qui tient compte des réglages, des calendriers d'équipes et des dates de matière."},
-                 {"title": "Replanification après un aléa", "text": "Panne, absence, matière en retard : le planning se recalcule, en limitant les changements sur ce qui est déjà lancé."},
-                 {"title": "Explication des retards", "text": "Pour chaque commande en retard : la cause, la machine ou la ressource concernée, et ce qu'il faudrait décaler pour tenir la date."},
-                 {"title": "Simulation « et si »", "text": "Tester une commande urgente ou une panne avant de décider. Le planning en cours ne bouge pas tant que vous ne le validez pas."},
-                 {"title": "Liste de travail par machine", "text": "Chaque poste voit ses opérations du jour, dans l'ordre. Pannes et avancements remontent au planificateur."},
-                 {"title": "Dates de livraison et indicateurs", "text": "Une date fondée sur la charge réelle des ateliers, et un suivi des délais, des retards et des encours pour la direction."},
+                 ("Vos données, mises en forme", "Fichiers Excel, exports ERP, notes libres : un agent IA les transforme en machines, opérateurs, commandes, matières."),
+                 ("Un algorithme calcule", "Un algorithme d'optimisation calcule le planning en respectant vos contraintes. C'est un planning sous contraintes, pas une suggestion."),
+                 ("L'IA explique, vous ajustez", "Elle explique les choix et demande les contraintes oubliées. Vous ajustez, le calcul est refait."),
              ]},
+            {"type": "cards", "eyebrow": "Ce que vous obtenez", "title": "Un moteur d'ordonnancement d'atelier, branché à votre ERP",
+             "lede": "Machines, main-d'œuvre, livraisons, achats et approvisionnements, contrôle qualité : tout est pris en compte dans le même calcul.",
+             "items": [
+                 {"title": "Un planning d'atelier réaliste", "text": "Un planning qui respecte vos contraintes : capacités des machines, compétences, temps de réglage, matières disponibles."},
+                 {"title": "La replanification après une panne", "text": "Vous déclarez l'aléa, vous voyez l'impact, vous confirmez : le planning est recalculé. Ce qui est déjà en cours ou lancé reste figé."},
+                 {"title": "L'explication des retards", "text": "Chaque retard a sa cause affichée : machine saturée, matière attendue, contrôle en attente. Un clic sur « Pourquoi ? » suffit."},
+                 {"title": "Des simulations « et si »", "text": "Une urgence, une absence, une commande avancée : l'effet est calculé sur une copie, vous comparez avant de décider."},
+                 {"title": "La liste du jour à chaque poste", "text": "Chaque poste d'atelier affiche la liste du jour, lisible à un mètre, utilisable avec des gants, consultable même si le réseau tombe. "
+                                                                    "Le chef d'équipe déclare pannes et avancements en une phrase ; le planificateur voit l'impact avant de confirmer."},
+                 {"title": "Des dates et un suivi pour la direction", "text": "Une date calculée à partir de la charge prévue de l'atelier et de vos règles. Un suivi des délais et des retards pour la direction, avec un rapport hebdomadaire."},
+             ]},
+            {"type": "cards", "tint": True, "cols": 2, "eyebrow": "Une journée type", "title": "Ce que fait le planificateur, du matin au soir",
+             "items": [
+                 {"title": "7 h 30 · Le résumé du matin", "text": "Trois points au plus : ce qui a bougé depuis hier, ce qui menace une livraison, ce qui attend une décision."},
+                 {"title": "7 h 45 · Ajuster", "text": "Vous déplacez un OF, vous testez un « et si », vous comparez deux versions du planning."},
+                 {"title": "8 h · Publier", "text": "Une seule version publiée part vers les postes. Le brouillon reste chez vous jusqu'à ce que vous le validiez."},
+                 {"title": "Dans la journée · Déclarer", "text": "Les chefs d'équipe déclarent les aléas en une phrase ; l'atelier lit sa liste du jour, à jour."},
+             ]},
+            {"type": "split", "id": "panne", "eyebrow": "Une panne, racontée", "title": "10 h 05 : une machine s'arrête",
+             "md": "Le chef d'équipe écrit, comme il le dirait : **« Tour 2 en panne depuis 10 h, fin jeudi 14 h. »**\n\n"
+                   "L'impact s'affiche avant toute modification : 7 opérations à déplacer, 2 OF qui passeraient en retard. "
+                   "Le planificateur confirme. Le planning est recalculé ; l'avant et l'après s'affichent côte à côte, avec la cause de chaque retard. "
+                   "Il publie, et les postes concernés reçoivent leur nouvelle liste.\n\n"
+                   "C'est la replanification après une panne, sans repartir d'une feuille blanche.",
+             "bullets": ["La panne est déclarée en une phrase", "L'impact est visible avant de confirmer", "Avant et après comparés, causes affichées", "Ce qui est déjà lancé reste figé", "Publication vers les postes concernés"],
+             "meta": "Données illustratives."},
+            {"type": "gantt", "eyebrow": "Exemple", "title": "Le planning après la panne du Tour 2",
+             "lede": "Les opérations déplacées sont en bleu. La livraison en retard affiche sa cause : la machine arrêtée."},
+            {"type": "split", "tint": True, "reverse": True, "eyebrow": "Une urgence, racontée", "title": "Un client veut l'OF 2250 pour mardi",
+             "md": "Avant de dire oui, vous voulez savoir ce que ça coûte. L'urgence est calculée **sur une copie** du planning : "
+                   "quels OF glissent, de combien, lesquels passeraient en retard.\n\n"
+                   "Vous comparez les deux versions et vous décidez. Si vous acceptez, la copie devient le planning publié. "
+                   "Sinon, rien ne change. **Jamais d'insertion silencieuse.**",
+             "bullets": ["Calcul sur une copie, pas sur le planning publié", "Les OF qui glissent, et de combien", "Vous gardez la décision"],
+             "meta": "Données illustratives."},
+            {"type": "cards", "eyebrow": "Au quotidien", "title": "Ce que vous voyez, ce que vous gardez en main",
+             "items": [
+                 {"title": "Vos règles, en français", "text": "« Pas d'acier le vendredi sur cette machine », « ce poste n'est pas disponible la nuit », « cette commande passe en priorité ». "
+                                                             "Chaque règle est validée par le responsable concerné."},
+                 {"title": "Ce qu'on ne sait pas se voit", "text": "Un temps de réglage manquant, une gamme incomplète : la donnée absente est signalée, jamais remplacée par un zéro silencieux."},
+                 {"title": "Rien ne s'écrit sans aperçu", "text": "Chaque changement passe par un aperçu et une confirmation. Une seule version est publiée ; le brouillon et la version publiée affichent leur âge."},
+                 {"title": "« Pourquoi ? » à chaque décision", "text": "Un clic sur une opération explique sa place : contrainte, priorité, matière attendue, machine occupée."},
+                 {"title": "Le journal des modifications", "text": "Qui a changé quoi, quand, et pour quelle raison. Utile le lendemain, et le jour où un client pose la question."},
+                 {"title": "Blocages qualité", "text": "Un lot bloqué au contrôle qualité bloque la suite dans le planning, jusqu'à sa levée."},
+                 {"title": "Achats et matières", "text": "Une opération ne démarre pas avant l'arrivée de sa matière. Un retard fournisseur se répercute dans le calcul."},
+                 {"title": "Exports", "text": "Le planning en Excel, la liste du jour en PDF par machine, la comparaison avant et après une replanification."},
+                 {"title": "L'IA est une porte, pas un mur", "text": "Chaque action existe aussi en bouton. Si l'assistant ne répond pas, le planning publié reste consultable et exportable."},
+             ]},
+            {"type": "table", "tint": True, "eyebrow": "Qui voit quoi", "title": "Chacun son écran, selon son rôle",
+             "md": "| Rôle | Ce qu'il voit | Ce qu'il fait |\n|---|---|---|\n"
+                   "| Planificateur | Tout le planning, brouillon et version publiée | Prépare, simule, compare, publie |\n"
+                   "| Chef d'atelier ou d'équipe | Le planning de son secteur | Déclare pannes, aléas et avancements |\n"
+                   "| Poste de travail | La liste du jour, en lecture | Consulte, même hors réseau |\n"
+                   "| Qualité | Les lots en contrôle | Bloque et lève les blocages |\n"
+                   "| Direction | Délais, retards et causes | Lit le rapport hebdomadaire |\n\n"
+                   "Un même compte peut cumuler plusieurs rôles. **Pas de suivi individuel** : la charge se montre par compétence et par équipe."},
             {"type": "split", "eyebrow": "Vos données, votre contrôle", "title": "Le planning passe par vous, pas par la machine",
-             "md": "Croisia lit vos données dans votre ERP **sans jamais y écrire**. Le planning proposé ne part à l'atelier qu'après validation du planificateur : **rien ne se publie seul**.\n\n"
-                   "Avant tout passage par un outil d'IA, les noms de clients et d'opérateurs sont remplacés par des codes. Et l'interface classique permet de tout faire sans l'IA : elle aide, elle n'est jamais obligatoire.",
-             "bullets": ["Lecture seule sur votre ERP", "Validation humaine avant chaque publication", "Pas d'affectation nominative des salariés", "Noms clients et prix non transmis à l'IA"]},
-            {"type": "prose", "eyebrow": "Mise en place", "title": "On prouve sur vos données avant de basculer",
-             "md": "Un moteur d'ordonnancement ne s'installe pas d'un clic. On commence par **vos données réelles** : on compare le planning proposé à votre planning actuel, en parallèle, sur des situations que vous avez vécues. "
-                   "Ce n'est qu'une fois le moteur à la hauteur de vos attentes que vous lui confiez l'atelier.\n\n"
-                   "Chaque étape a un critère de passage clair, et l'installation se fait avec votre ERP, pas à côté."},
-            {"type": "steps", "tint": True, "items": SECTOR_STEPS},
-            {"type": "links", "tint": True, "eyebrow": "À lire aussi", "slugs": ["automatisation-pme", "recrutement", "concessions-automobiles"]},
+             "md": "Le planificateur-optimisateur se branche **en lecture seule** sur votre ERP : il lit, il n'écrit pas. "
+                   "Le retour vers l'ERP se fait uniquement par fichier, quand vous le décidez.\n\n"
+                   "Avant tout passage par l'IA, les noms des clients et des opérateurs sont remplacés par des codes, et l'IA ne reçoit que ce dont elle a besoin.",
+             "bullets": ["ERP en lecture seule, retour uniquement par fichier", "Validation humaine avant chaque publication",
+                         "Noms des clients et des opérateurs remplacés par des codes avant l'IA",
+                         "Vos données n'entraînent aucun modèle pour un autre client",
+                         "Accès de l'équipe Croisia limités, nominatifs et tracés",
+                         "Export complet de vos données à la fin du contrat",
+                         "Si un composant tombe, la dernière version publiée reste consultable"]},
+            {"type": "cards", "tint": True, "cols": 2, "eyebrow": "Installation", "title": "Chez vous ou hébergé",
+             "lede": "Mêmes fonctions et mêmes garde-fous dans les deux cas.",
+             "items": [
+                 {"title": "Installé chez vous", "text": "Sur un serveur de votre site, avec ou sans connexion à internet. Vos données ne quittent pas l'usine : "
+                                                         "une option pensée pour les ateliers aux exigences fortes, comme l'aéronautique ou la défense."},
+                 {"title": "Hébergé en France", "text": "Vous déposez vos fichiers, ou une petite passerelle lit vos données en lecture seule. Rien à installer sur vos postes."},
+             ]},
+            {"type": "cards", "eyebrow": "Ce que ça remplace", "title": "Sortir d'Excel, sans tout jeter",
+             "items": [
+                 {"title": "Le fichier Excel", "text": "Vos fichiers restent une source de données. Le calcul et la replanification, eux, ne se font plus à la main.",
+                  "href": "/blog/planifier-atelier-excel/", "more": "Planifier sur Excel : jusqu'où ça tient"},
+                 {"title": "Le tableau blanc", "text": "La vue d'ensemble reste, mais à jour : chaque poste voit sa liste, la direction voit les délais."},
+                 {"title": "Le planning de l'ERP", "text": "Votre ERP reste la référence pour les commandes et les stocks. Le planificateur en tire un planning réaliste et lui renvoie un fichier."},
+             ]},
+            {"type": "steps", "tint": True, "eyebrow": "Mise en place", "title": "Six étapes, sans bascule forcée",
+             "lede": "Vous gardez votre planning actuel tant que vous n'êtes pas convaincu.",
+             "items": [
+                 ("Échange", "Sur votre façon de planifier : qui décide, avec quels outils, quelles règles."),
+                 ("Branchement et rapport", "Lecture de vos données et rapport de qualité : on vous montre l'état réel de vos données dès le premier jour."),
+                 ("Vos règles", "Écrites avec vous, en français, et validées par leurs propriétaires."),
+                 ("Marche en parallèle", "Votre planning actuel continue. Chaque jour, on compare sur des situations vécues : panne, urgence, retard matière."),
+                 ("Bascule", "Décidée par votre planificateur, quand il est prêt. Formation courte, par rôle."),
+                 ("Suivi renforcé", "Les premières semaines, on ajuste les règles et l'affichage avec vos équipes."),
+             ]},
+            {"type": "split", "id": "diagnostic", "eyebrow": "Diagnostic gratuit", "title": "Diagnostic de planification d'atelier",
+             "md": "En 30 minutes, on regarde comment vous planifiez aujourd'hui et on vous dit ce qu'un moteur d'ordonnancement changerait chez vous, sans engagement.\n\n"
+                   "Vous recevez ensuite une page, que vous gardez même si on ne travaille pas ensemble.\n\n"
+                   "[Parlons de votre atelier →](/audit-gratuit/?secteur=industrie#contact)",
+             "bullets": ["La carte de votre façon de planifier", "Les données nécessaires et leur source : ERP, Excel ou à saisir",
+                         "Trois situations vécues (panne, urgence, retard matière) à rejouer en marche en parallèle", "Les questions encore ouvertes"],
+             "meta": "Une page de synthèse, sans chiffre de gain promis."},
+            {"type": "quiz", "id": "auto-test", "eyebrow": "Auto-test", "title": "Votre planning est-il fragile ?",
+             "lede": "Huit questions, une minute. Répondez honnêtement : personne d'autre que vous ne verra les réponses.",
+             "questions": [
+                 "Refaites-vous le planning à la main après chaque panne ?",
+                 "Pour répondre « quand peut-on livrer ? », devez-vous reconstruire le planning ?",
+                 "Le savoir-faire de planification est-il dans la tête d'une seule personne ?",
+                 "Planifiez-vous sur Excel ?",
+                 "Les retards sont-ils difficiles à expliquer au client ?",
+                 "Les temps de réglage pèsent-ils sur votre charge ?",
+                 "Une absence peut-elle casser la semaine ?",
+                 "Votre ERP vous donne-t-il des dates auxquelles personne ne croit ?",
+             ],
+             "results": [
+                 (0, "**Votre planning tient plutôt bien.** Le diagnostic peut confirmer où se trouvent vos marges, et ce qui casserait en premier.\n\n"
+                     "[Parlons de votre atelier →](/audit-gratuit/?secteur=industrie#contact)"),
+                 (3, "**Votre planning a des points fragiles.** Il tient tant que rien ne bouge, et vous coûte du temps dès qu'un aléa arrive. "
+                     "C'est exactement ce que le diagnostic regarde.\n\n[Parlons de votre atelier →](/audit-gratuit/?secteur=industrie#contact)"),
+                 (6, "**Votre planning repose sur des reconstructions à la main.** Chaque aléa se paie en heures et en délais incertains. "
+                     "Trente minutes suffisent pour voir ce qu'un moteur d'ordonnancement changerait chez vous.\n\n"
+                     "[Parlons de votre atelier →](/audit-gratuit/?secteur=industrie#contact)"),
+             ]},
+            {"type": "articles", "segment": "industrie", "max": 6, "title": "Guides sur l'ordonnancement d'atelier"},
             {"type": "faq"},
         ],
         "faq": [
-            ("Remplacez-vous notre ERP ou notre GPAO ?",
-             "Non. Croisia lit les données de votre ERP et propose un planning. Vos équipes continuent à saisir et à consulter leurs outils habituels."),
+            ("Quelle différence entre planification et ordonnancement ?",
+             "La planification de production décide quoi produire et en quelle quantité sur les semaines à venir. L'ordonnancement d'atelier décide qui fait quoi, sur quelle machine, dans quel ordre et à quelle heure. "
+             "Le planificateur-optimisateur travaille sur l'ordonnancement, à partir de votre plan. Voir [ordonnancement ou planification : quelle différence](/blog/ordonnancement-ou-planification/)."),
+            ("L'IA calcule-t-elle le planning ?",
+             "Non. Le planning est calculé par un algorithme, pas par l'IA. L'IA met vos données en forme, explique les choix et vous aide à formuler vos règles."),
+            ("L'IA va-t-elle décider à ma place ?",
+             "Non. Rien n'est publié sans votre validation. Vous voyez l'impact de chaque changement avant de confirmer, et vous pouvez toujours refuser."),
+            ("Faut-il changer d'ERP ?",
+             "Non. Le planificateur se branche en lecture seule sur votre ERP ou votre GPAO, qui reste la référence pour les commandes et les stocks."),
             ("Quels ERP peut-on connecter ?",
-             "Tout ERP capable d'exporter ses données, par fichier, vue ou API. La connexion se vérifie sur un export réel pendant la phase de test, avant tout engagement."),
-            ("Et si nos données sont incomplètes ?",
-             "C'est fréquent. Une information manquante ne bloque pas tout l'atelier : seules les commandes concernées sont signalées, et le planning indique ce qui n'a pas pu être vérifié."),
-            ("L'IA décide-t-elle du planning ?",
-             "Non. Le moteur calcule des propositions et explique ses choix. Le planificateur valide, ajuste ou refuse. L'IA sert à comprendre des demandes en français ; chaque action proposée doit être confirmée par une personne."),
+             "Tout ERP capable d'exporter ses données en fichier ou de donner une vue en lecture seule."),
+            ("Peut-on rester sur Excel ?",
+             "Oui. Vos fichiers Excel peuvent rester une source de données : l'agent IA les lit et les met en forme. Ce qui change, c'est que le calcul et la replanification ne se font plus à la main."),
+            ("Nos données sont incomplètes : est-ce bloquant ?",
+             "Non. On vous montre l'état réel de vos données dès le premier jour, dans un rapport de qualité. Ce qui manque est signalé, jamais remplacé en silence, et on complète ensemble ce qui compte."),
+            ("Mes données partent-elles chez un tiers ?",
+             "Installé chez vous, rien ne quitte l'usine. Hébergé, les données restent en France. Dans les deux cas, les noms des clients et des opérateurs sont remplacés par des codes avant tout passage par l'IA."),
+            ("Où est installé l'outil ?",
+             "Au choix : sur un serveur de votre site, avec ou sans connexion à internet, ou hébergé en France. Les fonctions et les garde-fous sont les mêmes."),
+            ("Et mon CSE ?",
+             "L'outil ne fait pas de suivi individuel : la charge se montre par compétence et par équipe. Nous pouvons présenter l'outil à vos représentants du personnel avec vous."),
+            ("Et si je ne veux pas de l'IA ?",
+             "Chaque action existe aussi en bouton. Vous pouvez travailler sans l'assistant, et si celui-ci ne répond pas, le planning publié reste consultable et exportable."),
+            ("Combien de temps pour un premier essai sur nos données ?",
+             "Quelques semaines, selon la qualité des données. Votre planning actuel continue pendant ce temps : on compare en parallèle, sur des situations vécues."),
             ("Faut-il un planificateur expert pour l'utiliser ?",
-             "L'outil doit rester simple : déclarer une panne, replanifier, comprendre un retard et publier. Nous le vérifions avec vos planificateurs pendant le pilote, avant toute généralisation."),
+             "Non. L'outil est pensé pour la personne qui fait le planning aujourd'hui, avec son vocabulaire : OF, gamme, réglage, poste. La formation est courte et se fait par rôle."),
         ],
     },
-    # ===================================================================== CONVERSION
     {
         "slug": "audit-gratuit",
         "group": "conversion",
@@ -508,7 +653,12 @@ HUBS = [
              "bullets": ["Les tâches à automatiser, classées par priorité", "Les outils concernés et ce qu'on peut brancher", "Le gain de temps estimé, tâche par tâche", "Une idée du coût et du délai avant tout devis"]},
             {"type": "form", "eyebrow": "Contact", "title": "Prêt à gagner du temps **dès ce mois-ci** ?",
              "lede": "Décrivez-nous la tâche qui vous coûte le plus d'heures. On vous répond sous 24 h avec une première piste, même si on ne travaille pas ensemble.",
-             "bullets": ["30 minutes en visio, sans préparation", "Une liste priorisée de ce qui peut être automatisé", "Aucun engagement, aucune relance commerciale"]},
+             "bullets": ["30 minutes en visio, sans préparation", "Une liste priorisée de ce qui peut être automatisé", "Aucun engagement, aucune relance commerciale"],
+             "variants": {"industrie": {
+                 "eyebrow": "Industrie", "title": "Diagnostic de planification d'atelier",
+                 "lede": "En 30 minutes, on regarde comment vous planifiez aujourd'hui et on vous dit ce qu'un moteur d'ordonnancement changerait chez vous, sans engagement.",
+                 "bullets": ["30 minutes en visio, sans préparation", "Une page de synthèse : votre façon de planifier, les données utiles, trois situations à rejouer",
+                             "Aucun nom de client demandé"]}}},
             {"type": "faq", "title": "Questions sur l'audit"},
         ],
         "faq": [
@@ -517,7 +667,7 @@ HUBS = [
             ("Que dois-je préparer ?",
              "Rien. Pensez simplement à la tâche qui vous fait perdre le plus de temps, et aux outils que vous utilisez. On construit le reste ensemble."),
             ("Quelles entreprises sont concernées ?",
-             "Les PME à partir du moment où au moins une personne répète les mêmes tâches chaque semaine. Nous avons une expérience particulière auprès des cabinets de recrutement et des concessions automobiles, et développons une offre pour les ateliers industriels."),
+             "Les PME à partir du moment où au moins une personne répète les mêmes tâches chaque semaine. Nous avons une expérience particulière auprès des cabinets de recrutement et des concessions automobiles, et développons un [planificateur-optimisateur pour l'industrie](/industrie/)."),
             ("Et après l'audit ?",
              "Vous recevez un devis sur mesure, chantier par chantier, si vous le souhaitez. Vous choisissez ce que vous lancez, et vous pouvez commencer par une seule automatisation."),
             ("Mes données restent-elles confidentielles ?",
@@ -527,13 +677,17 @@ HUBS = [
 ]
 
 
-# Guide généraliste « automatisation à Toulouse » : répond aux requêtes générales de la ville
-# (pas seulement à la marque). Groupe « local » : hors menu, relié par les pages piliers et la page ville.
+# Guide « automatisation à Toulouse » : page de la ville (groupe « villes »), qui répond aussi aux requêtes
+# générales. L'ancienne page /automatisation-pme-toulouse/ redirige ici (doublon retiré).
 TOULOUSE_GUIDE = {
     "slug": "automatisation-toulouse",
-    "group": "local",
+    "group": "villes",
+    "city": "toulouse",
+    "photo": "/assets/img/villes/toulouse.webp",
+    "photo_alt": "Vue de Toulouse",
     "area": "Toulouse",
-    "nav_label": "Automatisation à Toulouse",
+    "nav_label": "Toulouse",
+    "breadcrumb": "Automatisation à Toulouse",
     "card_title": "Automatisation à Toulouse : guide pour les PME",
     "card_text": "Ce qu'on peut automatiser, comment choisir les outils et par où commencer, avec le contexte toulousain.",
     "service_type": "Automatisation pour PME à Toulouse",
@@ -565,7 +719,7 @@ TOULOUSE_GUIDE = {
         {"type": "split", "eyebrow": "Le contexte toulousain", "title": "Une ville où les PME travaillent beaucoup avec des documents et des commandes",
          "md": "Toulouse concentre une forte activité aéronautique et spatiale, avec un tissu dense de sous-traitants, de bureaux d'études et de PME de services. "
                "Ces entreprises manipulent beaucoup de devis, de cahiers des charges, de commandes et de relances. C'est là que l'automatisation rend le plus de temps.\n\n"
-               "Le travail se fait à distance, en visio, pour l'audit comme pour la mise en place. Une agence d'automatisation peut vous accompagner de l'audit au suivi.",
+               "Le travail se fait à distance, en visio, pour l'audit comme pour la mise en place. Une agence d'automatisation, ou un consultant en automatisation qui connaît l'IA pour PME, peut vous accompagner de l'audit au suivi.",
          "bullets": ["Devis et suivi de commandes chez les sous-traitants", "Classement des documents techniques", "Relances et facturation dans les services", "Reporting d'activité sans ressaisie"]},
         {"type": "split", "tint": True, "reverse": True, "eyebrow": "Choisir ses outils", "title": "Quelle plateforme pour relier vos logiciels ?",
          "md": "Pour la plupart des PME, deux plateformes couvrent le besoin : **Make** pour une équipe qui veut suivre et modifier ses scénarios, "
@@ -577,7 +731,7 @@ TOULOUSE_GUIDE = {
          "bullets": ["Réponse aux questions fréquentes", "Qualification de la demande", "Passage de relais à un collaborateur"]},
         {"type": "steps"},
         {"type": "links", "tint": True, "eyebrow": "Pour aller plus loin", "title": "Nos pages sur l'automatisation",
-         "slugs": ["automatisation-pme", "ia-pour-pme", "agents-ia", "automatisation-make-n8n", "automatisation-pme-toulouse", "recrutement", "concessions-automobiles", "industrie"]},
+         "slugs": ["automatisation-pme", "ia-pour-pme", "agents-ia", "automatisation-make-n8n", "recrutement", "concessions-automobiles", "industrie"]},
         {"type": "articles", "segment": "pme", "max": 3, "title": "Guides pratiques pour les PME"},
         {"type": "faq", "title": "Questions fréquentes sur l'automatisation à Toulouse"},
     ],

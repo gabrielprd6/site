@@ -863,6 +863,17 @@
         el: $('#f-tache'), err: $('#e-tache'),
         test: function (v) { return v.trim().length >= 10; },
         message: 'Décrivez la tâche en quelques mots (10 caractères minimum).'
+      },
+      // Variante industrie (?secteur=industrie) : champs désactivés, donc ignorés, sinon.
+      effectif: {
+        el: $('#f-effectif'), err: $('#e-effectif'),
+        test: function (v) { return v !== ''; },
+        message: 'Merci d’indiquer l’effectif du site.'
+      },
+      outil: {
+        el: $('#f-outil'), err: $('#e-outil'),
+        test: function (v) { return v !== ''; },
+        message: 'Merci d’indiquer comment vous planifiez aujourd’hui.'
       }
     };
 
@@ -880,7 +891,7 @@
     }
 
     function validate(rule) {
-      if (!rule.el) return true;
+      if (!rule.el || rule.el.matches(':disabled')) return true;
       var ok = rule.test(rule.el.value);
       setError(rule, ok ? null : rule.message);
       return ok;
@@ -1008,8 +1019,7 @@
 
 /* ---------------------------------------------------- Vidéo : gros bouton lecture */
 (function () {
-  var frame = document.querySelector('[data-video]');
-  if (!frame) return;
+  Array.prototype.forEach.call(document.querySelectorAll('[data-video]'), function (frame) {
   var video = frame.querySelector('video');
   var btn = frame.querySelector('.video-play');
   if (!video || !btn) return;
@@ -1024,4 +1034,51 @@
   });
   video.addEventListener('play', function () { video.setAttribute('controls', ''); frame.classList.add('is-playing'); });
   video.addEventListener('ended', function () { frame.classList.remove('is-playing'); });
+  });
+})();
+
+
+/* ------------------------------------- Variante de page selon ?secteur= (ex. industrie) */
+(function () {
+  var m = /[?&]secteur=([a-z-]+)/.exec(window.location.search);
+  if (!m) return;
+  var s = m[1];
+  var fields = function (el) { return el.querySelectorAll('input, select, textarea'); };
+  Array.prototype.forEach.call(document.querySelectorAll('[data-secteur-show="' + s + '"]'), function (el) {
+    el.hidden = false;
+    if ('disabled' in el) el.disabled = false;
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-secteur-hide="' + s + '"]'), function (el) {
+    el.hidden = true;
+    Array.prototype.forEach.call(fields(el), function (f) { f.disabled = true; });
+  });
+  var sec = document.querySelector('#audit-form [name="secteur"]');
+  if (sec) sec.value = s;
+  var sub = document.querySelector('#audit-form [name="_subject"]');
+  var key = 'subject' + s.charAt(0).toUpperCase() + s.slice(1);
+  if (sub && sub.dataset[key]) sub.value = sub.dataset[key];
+})();
+
+
+/* -------------------------------------------- Auto-test (rien n'est enregistré ni envoyé) */
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('[data-quiz]'), function (form) {
+    var groups = form.querySelectorAll('fieldset');
+    var missing = form.querySelector('.quiz__missing');
+    var results = Array.prototype.slice.call(form.querySelectorAll('.quiz__res'));
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var yes = 0, answered = 0;
+      Array.prototype.forEach.call(groups, function (g) {
+        var c = g.querySelector('input:checked');
+        if (c) { answered++; yes += Number(c.value); }
+      });
+      results.forEach(function (r) { r.hidden = true; });
+      if (answered < groups.length) { missing.hidden = false; return; }
+      missing.hidden = true;
+      var pick = null;
+      results.forEach(function (r) { if (yes >= Number(r.dataset.min)) pick = r; });
+      if (pick) pick.hidden = false;
+    });
+  });
 })();

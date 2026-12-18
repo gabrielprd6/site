@@ -8,13 +8,14 @@ Pour ajouter quelqu'un : une entrée dans MEMBERS + sa photo (4:5, 800x1000) dan
 Pour ajouter un profil LinkedIn : champ "linkedin": "https://www.linkedin.com/in/…" (l'icône apparaît).
 """
 
-TITLE = "Notre équipe | Croisia"
+TITLE = "Notre équipe : ingénieurs en automatisation et IA | Croisia"
 DESCRIPTION = ("Rencontrez l'équipe Croisia : Gabriel et Oscar, ingénieurs de l'ENAC, spécialistes de l'automatisation et des agents IA pour PME.")
 
 HERO = {
     "image": "/assets/img/equipe-croisia.jpg",
     "alt": "Gabriel et Oscar, fondateurs de Croisia, en réunion de travail",
-    "tagline": "Deux ingénieurs qui connaissent votre quotidien d'entreprise avant de parler d'outils.",
+    "tagline": "Deux ingénieurs qui connaissent votre quotidien d'entreprise avant de parler d'outils. "
+               "Nous construisons un [planificateur-optimisateur pour l'industrie](/industrie/).",
 }
 
 STATS = [
@@ -47,7 +48,7 @@ JOIN = [
      "text": "Dites-nous quelle tâche vous coûte le plus de temps. En 30 minutes de visio, on repère ce qui peut être automatisé, sans engagement.",
      "buttons": [("Demander mon audit gratuit", "/audit-gratuit/", True), ("Nous écrire", "mailto:contact@croisia.com", False)]},
     {"title": "Vous êtes dans le recrutement, l'automobile ou l'industrie ?",
-     "text": "Nous connaissons bien les tâches répétitives du recrutement et de l'automobile, et développons une offre pour les ateliers. Découvrez ce qu'on met en place pour le vôtre.",
+     "text": "Nous connaissons bien les tâches répétitives du recrutement et de l'automobile, et construisons un planificateur-optimisateur pour les ateliers. Découvrez ce qu'on met en place pour le vôtre.",
      "buttons": [("Cabinets de recrutement", "/recrutement/", True), ("Concessions auto", "/concessions-automobiles/", False), ("Industrie", "/industrie/", False)]},
 ]
 

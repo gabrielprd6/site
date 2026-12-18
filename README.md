@@ -25,12 +25,13 @@ de chaque requête figurent bien dans sa page.
 ├─ /visibilite-web/            Pilier : site vitrine, SEO, fiche Google
 ├─ /recrutement/               Secteur : cabinets de recrutement
 ├─ /concessions-automobiles/   Secteur : concessions auto
-├─ /industrie/                 Secteur : ateliers, ordonnancement (en développement)
+├─ /industrie/                 Secteur : planificateur-optimisateur d'atelier (ordonnancement)
 ├─ /immobilier/                Redirection vers /industrie/ (ancienne niche)
 ├─ /a-propos/notre-equipe/     Notre équipe (tools/content/team.py)
 ├─ /audit-gratuit/             Conversion : audit + formulaire
-├─ /automatisation-pme-<ville>/ 10 villes (Toulouse, Paris, Lyon…) : sections Automatisation, IA, Agent IA
-└─ /blog/                      Index, puis /blog/<slug>/ (35 articles)
+├─ /automatisation-toulouse/   Toulouse : guide local (l'ancienne /automatisation-pme-toulouse/ redirige ici)
+├─ /automatisation-pme-<ville>/ 9 villes (Paris, Lyon…) : sections Automatisation, IA, Agent IA
+└─ /blog/                      Index, puis /blog/<slug>/ (40 articles)
 ```
 
 Maillage : chaque article remonte vers son pilier (encart + fil d'Ariane) ; chaque pilier liste

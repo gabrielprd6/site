@@ -14,6 +14,9 @@ Aucune dépendance : bibliothèque standard uniquement.
 """
 import csv
 import datetime
+import hashlib
+import json
+import os
 import html as htmllib
 import re
 import sys
@@ -29,13 +32,18 @@ import team as team_mod  # noqa: E402
 
 SITE = "https://croisia.com"
 TODAY = datetime.date.today().isoformat()
-ASSET_V = "63"
+ASSET_V = "65"
 EMAIL = "contact@croisia.com"
 
 SEGMENTS = {
     "pme": {"label": "PME", "full": "Automatisation et IA pour PME", "hub": "/automatisation-pme/"},
     "recrutement": {"label": "Recrutement", "full": "Cabinets de recrutement", "hub": "/recrutement/"},
     "auto": {"label": "Concessions auto", "full": "Concessions automobiles", "hub": "/concessions-automobiles/"},
+    "industrie": {"label": "Industrie", "full": "Industrie et planification d'atelier", "hub": "/industrie/",
+                  "cta": ("Parlons de votre atelier",
+                          "30 minutes en visio, sans engagement : on regarde comment vous planifiez aujourd'hui "
+                          "et ce qu'un moteur d'ordonnancement changerait chez vous.",
+                          "Parlons de votre atelier", "/audit-gratuit/?secteur=industrie#contact")},
     "immo": {"label": "Immobilier", "full": "Agences immobilières", "hub": None},  # niche retirée : articles conservés
 }
 
@@ -220,7 +228,8 @@ def abs_url(path):
     return SITE + path
 
 
-def head(title, description, path, *, jsonld=(), og_type="website", noindex=False, extra_head=""):
+def head(title, description, path, *, jsonld=(), og_type="website", noindex=False, extra_head="",
+         og_image="/assets/img/og-image.png"):
     ld = "".join(f'<script type="application/ld+json">{j}</script>\n' for j in jsonld)
     robots = "noindex,follow" if noindex else "index,follow,max-image-preview:large"
     t, d = plain(title), plain(description)
@@ -240,13 +249,13 @@ def head(title, description, path, *, jsonld=(), og_type="website", noindex=Fals
 <meta property="og:url" content="{abs_url(path)}">
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
-<meta property="og:image" content="{SITE}/assets/img/og-image.png">
+<meta property="og:image" content="{SITE}{og_image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{d}">
-<meta name="twitter:image" content="{SITE}/assets/img/og-image.png">
+<meta name="twitter:image" content="{SITE}{og_image}">
 {ld}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Hanken+Grotesk:wght@400;500;600&display=swap">
@@ -414,7 +423,8 @@ def breadcrumb_ld(trail):
     }, ensure_ascii=False, separators=(",", ":"))
 
 
-def cta_band(title="Prêt à gagner du temps ?", text=None, label="Demander mon audit gratuit"):
+def cta_band(title="Prêt à gagner du temps ?", text=None, label="Demander mon audit gratuit",
+             href="/audit-gratuit/", note="Sans engagement · Réponse sous 24 h"):
     text = text or ("30 minutes en visio, sans engagement. On identifie ensemble les tâches à automatiser en "
                     "priorité et on vous répond sous 24 h.")
     return f"""<section class="section cta-band" aria-labelledby="cta-title">
@@ -424,8 +434,8 @@ def cta_band(title="Prêt à gagner du temps ?", text=None, label="Demander mon 
       <p class="sec-lede">{inline(text)}</p>
     </div>
     <div class="cta-band__actions">
-      <a class="btn btn--ink btn--lg" href="/audit-gratuit/">{inline(label)}{ARROW}</a>
-      <p class="hero__note">Sans engagement · Réponse sous 24 h</p>
+      <a class="btn btn--ink btn--lg" href="{href}">{inline(label)}{ARROW}</a>
+      <p class="hero__note">{inline(note)}</p>
     </div>
   </div>
 </section>
@@ -472,6 +482,72 @@ def faq_html(items, uid):
   <div class="faq__a" id="{uid}-{i}" role="region" aria-labelledby="{uid}-{i}-btn"><div class="faq__a-inner">{md(a)}</div></div>
 </div>""")
     return '<div class="faq">' + "".join(out) + "</div>"
+
+
+def video_exists(name):
+    return (ROOT / "assets" / "video" / f"{name}.mp4").exists()
+
+
+def video_html(v):
+    """Vidéo sans lecture auto ; rien n'est affiché tant que le fichier n'est pas dans assets/video/."""
+    if not video_exists(v["file"]):
+        return ""
+    src, poster = f"/assets/video/{v['file']}.mp4", f"/assets/video/{v['file']}-poster.jpg"
+    transcript = ""
+    if v.get("transcript"):
+        transcript = ('<details class="video-transcript"><summary>Lire la transcription</summary><ol>'
+                      + "".join(f"<li>{inline(x)}</li>" for x in v["transcript"]) + "</ol></details>")
+    return f"""<figure class="video-frame" data-video>
+  <video controls playsinline preload="none" width="1920" height="1080" poster="{poster}">
+    <source src="{src}" type="video/mp4">
+    Votre navigateur ne lit pas la vidéo. <a href="{src}">Télécharger la vidéo (MP4)</a>.
+  </video>
+  <button class="video-play" type="button" aria-label="{plain(v['label'])}">
+    <span class="video-play__btn" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+  </button>
+</figure>
+<p class="video-note">{inline(v['caption'])}</p>{transcript}"""
+
+
+def video_ld(v, path):
+    return json.dumps({
+        "@context": "https://schema.org", "@type": "VideoObject", "name": v["title"], "description": v["description"],
+        "thumbnailUrl": f"{SITE}/assets/video/{v['file']}-poster.jpg", "uploadDate": v["date"],
+        "duration": v["duration"], "contentUrl": f"{SITE}/assets/video/{v['file']}.mp4", "embedUrl": abs_url(path),
+    }, ensure_ascii=False, separators=(",", ":"))
+
+
+# Planning illustratif (données fictives) : lignes → barres (début, fin, libellé, état) sur 10 demi-journées.
+GANTT_ROWS = [
+    ("Tour 1", [(1, 3, "OF 2241", ""), (3, 5, "OF 2246", "moved"), (6, 9, "OF 2239", "")]),
+    ("Tour 2", [(1, 2, "OF 2244", ""), (2, 8, "Panne", "down")]),
+    ("Centre d'usinage 3", [(1, 4, "OF 2237", ""), (4, 6, "OF 2244", "moved"), (7, 10, "OF 2250", "")]),
+    ("Équipe B · réglages", [(1, 3, "Réglages", ""), (4, 6, "Réglages", "moved")]),
+    ("Contrôle qualité", [(5, 7, "OF 2241", ""), (8, 10, "OF 2237", "")]),
+    ("Achats · matière", [(2, 4, "Acier", ""), (6, 8, "Alu", "")]),
+    ("Livraisons", [(6, 8, "Cmd 118", ""), (9, 11, "Cmd 121", "late")]),
+]
+GANTT_ALT = "Exemple de planning d'atelier par machine, opérateur, qualité, achats et livraisons (données illustratives)"
+
+
+def gantt_html(compact=False):
+    days = "".join(f'<span class="gantt__day">{d}</span>' for d in ("Lun", "Mar", "Mer", "Jeu", "Ven"))
+    rows = []
+    for label, bars in GANTT_ROWS:
+        cells = "".join(
+            f'<span class="gantt__bar{(" gantt__bar--" + k) if k else ""}" style="grid-column:{a} / {b}">{esc(t)}</span>'
+            for a, b, t, k in bars)
+        rows.append(f'<div class="gantt__row"><span class="gantt__label">{esc(label)}</span>'
+                    f'<div class="gantt__track">{cells}</div></div>')
+    cap = "Exemple de planning d’atelier" if compact else "Planning d’atelier après une panne"
+    legend = ('<ul class="gantt__legend" aria-hidden="true"><li><i class="gantt__key gantt__key--moved"></i>Déplacé après la panne</li>'
+              '<li><i class="gantt__key gantt__key--down"></i>Machine arrêtée</li>'
+              '<li><i class="gantt__key gantt__key--late"></i>Livraison en retard, cause affichée</li></ul>')
+    return (f'<figure class="gantt{" gantt--compact" if compact else ""}">'
+            f'<div class="gantt__scroll"><div class="gantt__grid" role="img" aria-label="{plain(GANTT_ALT)}">'
+            f'<div class="gantt__row gantt__row--head"><span class="gantt__label"></span><div class="gantt__track">{days}</div></div>'
+            f'{"".join(rows)}</div></div>{legend}'
+            f'<figcaption>{cap}. Données illustratives.</figcaption></figure>')
 
 
 def render_block(b, hub, n):
@@ -559,13 +635,38 @@ def render_block(b, hub, n):
         return (f'<section class="section{tint}"><div class="shell">{sec_head(head_b)}'
                 f'<ul class="city-tiles">{lis}</ul></div></section>')
     if t == "form":
-        bullets = "".join(f"<li>{inline(x)}</li>" for x in b.get("bullets", []))
+        def copy(c, attrs=""):
+            bullets = "".join(f"<li>{inline(x)}</li>" for x in c.get("bullets", []))
+            return (f'<div class="cta-final__copy"{attrs}><p class="eyebrow"><span class="eyebrow__rule" '
+                    f'aria-hidden="true"></span>{inline(c["eyebrow"])}</p>'
+                    f'<h2 class="cta-final__title">{inline(c["title"])}</h2>'
+                    f'<p class="cta-final__lede">{inline(c["lede"])}</p><ul class="cta-final__list">{bullets}</ul></div>')
+        variants = b.get("variants", {})
+        main = copy(b, "".join(f' data-secteur-hide="{k}"' for k in variants))
+        alts = "".join(copy(v, f' data-secteur-show="{k}" hidden') for k, v in variants.items())
         return (f'<section class="section section--tint" id="contact"><div class="shell cta-final__inner">'
-                f'<div class="cta-final__copy" data-reveal="up"><p class="eyebrow"><span class="eyebrow__rule" '
-                f'aria-hidden="true"></span>{inline(b["eyebrow"])}</p>'
-                f'<h2 class="cta-final__title">{inline(b["title"])}</h2>'
-                f'<p class="cta-final__lede">{inline(b["lede"])}</p><ul class="cta-final__list">{bullets}</ul></div>'
-                f'{b["html"]}</div></section>')
+                f'<div>{main}{alts}</div>{b["html"]}</div></section>')
+    if t == "video":
+        v = video_html(b)
+        if not v:
+            return ""
+        return f'<section class="section video-sec"><div class="shell">{sec_head(b, center=True)}{v}</div></section>'
+    if t == "gantt":
+        return (f'<section class="section{tint}"><div class="shell">{sec_head(b)}{gantt_html()}</div></section>')
+    if t == "quiz":
+        qs = "".join(
+            f'<li class="quiz__q"><fieldset><legend>{inline(q)}</legend>'
+            f'<label><input type="radio" name="q{i}" value="1"> Oui</label>'
+            f'<label><input type="radio" name="q{i}" value="0"> Non</label></fieldset></li>'
+            for i, q in enumerate(b["questions"], 1))
+        results = "".join(f'<div class="quiz__res" data-min="{m}" hidden>{md(txt)}</div>' for m, txt in b["results"])
+        return (f'<section class="section{tint}" id="{b.get("id", "auto-test")}"><div class="shell shell--prose">{sec_head(b)}'
+                f'<form class="quiz" data-quiz novalidate><ol class="quiz__list">{qs}</ol>'
+                f'<button class="btn btn--ink btn--lg" type="submit">Voir le résultat{ARROW}</button>'
+                f'<p class="quiz__missing" role="alert" hidden>Répondez aux {len(b["questions"])} questions pour voir le résultat.</p>'
+                f'<div class="quiz__out" role="status" aria-live="polite">{results}</div></form>'
+                '<p class="quiz__note">Rien n’est enregistré ni envoyé : le calcul se fait dans votre navigateur.</p>'
+                f'</div></section>')
     raise ValueError(f"bloc inconnu : {t}")
 
 
@@ -581,7 +682,7 @@ def page_hero(hub, trail):
     <h1 class="phero__title">{inline(hub["h1"])}</h1>
     <p class="phero__lede">{inline(hub["lede"])}</p>
     <div class="phero__actions">{actions}</div>
-    <p class="hero__note">Sans engagement · Réponse sous 24 h · 30 min de votre temps</p>
+    <p class="hero__note">{inline(hub.get("note", "Sans engagement · Réponse sous 24 h · 30 min de votre temps"))}</p>
     {points}"""
     if hub.get("photo"):
         return f"""<section class="phero phero--photo">
@@ -642,11 +743,16 @@ def render_hub(hub, form_html):
     jsonld = [service_ld(hub, path), breadcrumb_ld(trail)]
     if hub.get("faq"):
         jsonld.append(faq_ld(hub["faq"]))
-    page = head(hub["title"], hub["description"], path, jsonld=jsonld)
+    jsonld += [video_ld(b, path) for b in hub["blocks"] if b["type"] == "video" and video_exists(b["file"])]
+    page = head(hub["title"], hub["description"], path, jsonld=jsonld,
+                og_image=hub.get("og_image", "/assets/img/og-image.png"))
     page += header(path)
     page += f'<main id="contenu">\n{page_hero(hub, trail)}\n' + "\n".join(blocks)
     if not has_form:
-        page += "\n" + cta_band(hub.get("cta_title", "Prêt à gagner du temps ?"), hub.get("cta_text"))
+        band = hub.get("band", {})
+        page += "\n" + cta_band(hub.get("cta_title", "Prêt à gagner du temps ?"), hub.get("cta_text"),
+                                band.get("label", "Demander mon audit gratuit"), band.get("href", "/audit-gratuit/"),
+                                band.get("note", "Sans engagement · Réponse sous 24 h"))
     page += "</main>\n" + footer() + scripts()
     return page
 
@@ -673,6 +779,9 @@ def render_article(a):
     related = related[:3]
 
     seg = SEGMENTS[a["segment"]]
+    cta = seg.get("cta", ("Un cas concret à automatiser ?",
+                          "Décrivez-nous la tâche qui vous coûte le plus de temps. L'audit dure 30 minutes, il est gratuit et sans engagement.",
+                          "Demander mon audit gratuit", "/audit-gratuit/"))
     hub_box = ""
     if hub:
         hub_box = (f'<aside class="callout callout--hub"><p><strong>{inline(hub["card_title"])}.</strong> '
@@ -680,7 +789,7 @@ def render_article(a):
     import json
     ld = json.dumps({
         "@context": "https://schema.org", "@type": "BlogPosting", "headline": strip_tags(inline(a["h1"])),
-        "description": a["description"], "datePublished": a["date"], "dateModified": TODAY,
+        "description": a["description"], "datePublished": a["date"], "dateModified": "%%LASTMOD%%",
         "mainEntityOfPage": abs_url(a["path"]), "inLanguage": "fr",
         "image": SITE + "/assets/img/og-image.png",
         "author": {"@type": "Organization", "name": "Croisia", "url": SITE + "/"},
@@ -697,16 +806,16 @@ def render_article(a):
     <p class="card__tag"><a href="/blog/#{a["segment"]}">{seg["label"]}</a></p>
     <h1 class="article__title">{inline(a["h1"])}</h1>
     <p class="article__lede">{inline(a["description"])}</p>
-    <p class="article__meta">Par l'équipe Croisia · {a["minutes"]} min de lecture · mis à jour le {fr_date(TODAY)}</p>
+    <p class="article__meta">Par l'équipe Croisia · {a["minutes"]} min de lecture · mis à jour le %%LASTMOD_FR%%</p>
   </header>
   <div class="shell shell--prose">
     {toc}
     <div class="prose">{body}</div>
     {hub_box}
-    <aside class="article__cta" aria-label="Audit gratuit">
-      <h2>Un cas concret à automatiser ?</h2>
-      <p>Décrivez-nous la tâche qui vous coûte le plus de temps. L'audit dure 30 minutes, il est gratuit et sans engagement.</p>
-      <a class="btn btn--ink btn--lg" href="/audit-gratuit/">Demander mon audit gratuit{ARROW}</a>
+    <aside class="article__cta" aria-label="{plain(cta[0])}">
+      <h2>{inline(cta[0])}</h2>
+      <p>{inline(cta[1])}</p>
+      <a class="btn btn--ink btn--lg" href="{cta[3]}">{inline(cta[2])}{ARROW}</a>
     </aside>
   </div>
 </article>
@@ -748,7 +857,7 @@ def render_blog_index():
 </section>""")
     title = "Blog Croisia : guides d'automatisation et d'IA pour PME"
     desc = ("Guides pratiques pour automatiser votre PME : devis, relances, CRM, agents IA, Make et n8n, "
-            "avec des cas concrets en recrutement, auto et immobilier.")
+            "avec des cas concrets en recrutement, automobile et industrie.")
     page = head(title, desc, "/blog/", jsonld=[breadcrumb_ld(trail)])
     page += header("/blog/")
     page += f"""<main id="contenu">
@@ -772,14 +881,16 @@ def render_blog_index():
 def render_home(form_html):
     tpl = (TOOLS / "templates" / "home.html").read_text(encoding="utf-8")
     h = head(
-        "Croisia — Agence d'automatisation et d'IA pour PME",
-        "Croisia, agence et consultants en automatisation et en IA pour PME : automatisations Make et n8n, "
-        "agents IA sur mesure, audit gratuit et sans engagement.",
+        "Croisia : automatisation, IA et planification d'atelier",
+        "Croisia automatise les tâches des PME et développe un planificateur-optimisateur d'atelier : "
+        "planning calculé par algorithme, expliqué par l'IA. Audit gratuit.",
         "/", jsonld=[hubs_mod.HOME_LD], extra_head=hubs_mod.HOME_HEAD_EXTRA)
     sectors = "".join(
         f'<li class="card" data-reveal="up"><a class="card__link" href="/{x["slug"]}/"><h3>{inline(x["card_title"])}</h3>'
         f'<p>{inline(x["card_text"])}</p><span class="card__more">En savoir plus →</span></a></li>'
-        for x in nav_items("secteurs"))
+        for x in nav_items("secteurs") if x["slug"] != "industrie")
+    ind = HUB_BY_PATH["/industrie/"]
+    media = video_html(ind["home_video"]) or gantt_html(compact=True)
     solutions = "".join(
         f'<li class="card" data-reveal="up"><a class="card__link" href="/{x["slug"]}/"><h3>{inline(x["card_title"])}</h3>'
         f'<p>{inline(x["card_text"])}</p><span class="card__more">En savoir plus →</span></a></li>'
@@ -787,7 +898,7 @@ def render_home(form_html):
     picks = [ART_BY_PATH[p] for p in hubs_mod.HOME_ARTICLES if p in ART_BY_PATH]
     out = (tpl.replace("{{HEAD}}", h).replace("{{HEADER}}", header("/"))
            .replace("{{FOOTER}}", footer()).replace("{{SCRIPTS}}", scripts(home=True))
-           .replace("{{SOLUTIONS}}", solutions).replace("{{SECTEURS}}", sectors)
+           .replace("{{SOLUTIONS}}", solutions).replace("{{SECTEURS}}", sectors).replace("{{INDUSTRIE_MEDIA}}", media)
            .replace("{{ARTICLES}}", article_cards(picks)))
     return out
 
@@ -815,14 +926,14 @@ def render_404():
     return page
 
 
-def redirect_page(target):
+def redirect_page(target, label):
     """Ancienne URL conservée : redirection HTML (GitHub Pages ne fait pas de 301)."""
     return ('<!DOCTYPE html>\n<html lang="fr"><head><meta charset="utf-8">\n'
             '<meta name="robots" content="noindex">\n'
             f'<link rel="canonical" href="{SITE}{target}">\n'
             f'<meta http-equiv="refresh" content="0; url={target}">\n'
             '<title>Page déplacée | Croisia</title></head>\n'
-            f'<body><p>Cette page a été remplacée. <a href="{target}">Voir la page Industrie</a>.</p></body></html>\n')
+            f'<body><p>Cette page a été remplacée. <a href="{target}">{label}</a>.</p></body></html>\n')
 
 
 def write(path, content):
@@ -833,10 +944,28 @@ def write(path, content):
     p.write_text(content, encoding="utf-8", newline="\n")
 
 
-def sitemap(urls):
-    rows = "".join(
-        f"  <url><loc>{abs_url(p)}</loc><lastmod>{TODAY}</lastmod><changefreq>{cf}</changefreq>"
-        f"<priority>{pr}</priority></url>\n" for p, cf, pr in urls)
+LASTMOD_FILE = TOOLS / "data" / "lastmod.json"
+
+
+def stamp(pages):
+    """Date de dernière modification réelle de chaque page, d'après l'empreinte de son HTML.
+
+    tools/data/lastmod.json garde {chemin: {hash, date}} : une page dont le HTML n'a pas changé
+    garde sa date ; une page modifiée ou nouvelle prend la date du jour.
+    """
+    old = json.loads(LASTMOD_FILE.read_text(encoding="utf-8")) if LASTMOD_FILE.exists() else {}
+    seed = os.environ.get("LASTMOD_SEED")  # première initialisation uniquement
+    new = {}
+    for path, html in pages.items():
+        h = hashlib.sha1(re.sub(r"\?v=\d+", "", html).encode("utf-8")).hexdigest()[:16]
+        prev = old.get(path)
+        new[path] = {"hash": h, "date": prev["date"] if prev and prev["hash"] == h else (seed or TODAY)}
+    LASTMOD_FILE.write_text(json.dumps(new, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+    return {p: v["date"] for p, v in new.items()}
+
+
+def sitemap(urls, dates):
+    rows = "".join(f"  <url><loc>{abs_url(p)}</loc><lastmod>{dates[p]}</lastmod></url>\n" for p in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "</urlset>\n")
 
@@ -964,17 +1093,16 @@ def main():
     for a in ARTICLES:
         pages[a["path"]] = render_article(a)
 
+    dates = stamp(pages)
     for path, content in pages.items():
+        content = content.replace("%%LASTMOD_FR%%", fr_date(dates[path])).replace("%%LASTMOD%%", dates[path])
         write("/index.html" if path == "/" else path, content)
     write("/404.html", render_404())
-    write("/immobilier/", redirect_page("/industrie/"))
+    write("/immobilier/", redirect_page("/industrie/", "Voir la page Industrie"))
+    write("/automatisation-pme-toulouse/", redirect_page("/automatisation-toulouse/", "Voir le guide de l'automatisation à Toulouse"))
 
-    urls = [("/", "monthly", "1.0")]
-    prio = {"audit-gratuit": "0.8"}
-    urls += [(f"/{h['slug']}/", "monthly", prio.get(h["slug"], "0.7" if h.get("group") == "villes" else "0.9")) for h in HUBS]
-    urls += [("/a-propos/notre-equipe/", "monthly", "0.6")]
-    urls += [("/blog/", "weekly", "0.7")] + [(a["path"], "monthly", "0.6") for a in ARTICLES]
-    write("/sitemap.xml", sitemap(urls))
+    urls = ["/"] + [f"/{h['slug']}/" for h in HUBS] + ["/a-propos/notre-equipe/", "/blog/"] + [a["path"] for a in ARTICLES]
+    write("/sitemap.xml", sitemap(urls, dates))
 
     coverage(pages)
     print(f"\n{len(pages)} pages + 404 + sitemap ({len(urls)} URL).")
