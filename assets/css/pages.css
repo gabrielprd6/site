@@ -446,7 +446,7 @@
 .quiz__missing { margin-top: .75rem; color: var(--ink); font-weight: 500; }
 .quiz__res {
   margin-top: 1.5rem; padding: 1.25rem 1.5rem;
-  border-left: 3px solid var(--accent); background: var(--paper); border-radius: 0 var(--radius) var(--radius) 0;
+  border: 1px solid var(--line); background: var(--paper); border-radius: var(--radius);
 }
 .quiz__res p + p { margin-top: .6rem; }
 .quiz__note { margin-top: 1rem; font-size: .8125rem; color: var(--ink-3); }
