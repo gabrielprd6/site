@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\gabin\\Documents\\site_auto\\.archify\\workflow-offre-yachting-20261218-123336\\candidate.json",
+    "sha256": "93a36479769fa6ee49ef4df3af81493e528b6069a67b00a60fa7dc7a2bf2f9ff",
+    "bytes": 5968
+  },
+  "artifact": {
+    "path": "C:\\Users\\gabin\\Documents\\site_auto\\docs\\cadrage\\offre-yachting.html",
+    "sha256": "d5e549ae8a42efa5cee76743bece0a779324c58faad1e908862108869a8a8262",
+    "bytes": 862921
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [
+    {
+      "code": "i18n/locale-fallback",
+      "severity": "warning",
+      "message": "meta.locale \"fr\" has no bundled catalog and no usable meta.translations; the Viewer chrome and <html lang> fall back to English.",
+      "subject": {
+        "diagramType": "workflow",
+        "path": "/meta/locale"
+      },
+      "evidence": {
+        "locale": "fr",
+        "bundledLocales": [
+          "en",
+          "zh-CN",
+          "zh-TW",
+          "es",
+          "ko",
+          "ar"
+        ]
+      },
+      "supportedFixes": [
+        "Supply meta.translations for this locale.",
+        "Use a bundled locale: en, zh-CN, zh-TW, es, ko, ar."
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 1,
+    "shown": 1,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\gabin\\Documents\\site_auto\\docs\\cadrage\\offre-yachting.finalize.json",
+    "summaryReceipt": "C:\\Users\\gabin\\Documents\\site_auto\\docs\\cadrage\\offre-yachting.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\gabin\\Documents\\site_auto\\docs\\cadrage\\offre-yachting.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.5",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.5",
+    "severity": "normal",
+    "summary": "Fixes the macOS Chrome disk leak in visual-check, speeds up Architecture routing ~28%, adds Thai locale, and ships Light-DOM Explainer and layout updates.",
+    "checkedAt": "2026-12-18T11:33:38.621Z",
+    "source": "network",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.5. A newer release is available. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.5. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:9bd02384334090925b39bd08475b08853969c123bd8d120e85eefcc11c903277"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 14450,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

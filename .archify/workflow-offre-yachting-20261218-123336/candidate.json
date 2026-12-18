@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Offre yachting : gestion clients et scoring de priorité",
+    "locale": "fr",
+    "quality_profile": "showcase",
+    "output": "docs/cadrage/offre-yachting.html"
+  },
+  "lanes": [
+    { "id": "client", "label": "Client" },
+    { "id": "flux", "label": "Automatisation Croisia" },
+    { "id": "garde", "label": "Contrôles et erreurs", "variant": "exception" },
+    { "id": "equipe", "label": "Broker / équipe" },
+    { "id": "outils", "label": "Outils touchés" }
+  ],
+  "phases": [
+    { "id": "entree", "label": "Entrée", "fromCol": 0, "toCol": 1 },
+    { "id": "prepa", "label": "Travail en amont automatisé", "fromCol": 2, "toCol": 3, "variant": "emphasis" },
+    { "id": "humain", "label": "Temps humain", "fromCol": 4, "toCol": 5, "variant": "dashed" }
+  ],
+  "mainPath": ["demande", "fiche", "enrich", "score", "liste", "appel", "rdv"],
+  "nodes": [
+    { "id": "demande", "lane": "client", "col": 0, "type": "external", "label": "Demande entrante", "sublabel": "mail, formulaire, WhatsApp, salon", "icon": "person" },
+    { "id": "question", "lane": "client", "col": 2, "type": "external", "label": "Question au client", "sublabel": "info manquante" },
+    { "id": "fiche", "lane": "flux", "col": 1, "type": "backend", "label": "Fiche client unique", "sublabel": "tout centralisé" },
+    { "id": "enrich", "lane": "flux", "col": 2, "type": "backend", "label": "Enrichissement", "sublabel": "historique, budget, dates" },
+    { "id": "score", "lane": "flux", "col": 3, "type": "backend", "label": "Score de priorité", "sublabel": "avec sa raison", "icon": "decision" },
+    { "id": "reponse", "lane": "flux", "col": 4, "type": "backend", "label": "Réponse préparée", "sublabel": "priorité moyenne" },
+    { "id": "relance", "lane": "flux", "col": 5, "type": "messagebus", "label": "Relance automatique", "sublabel": "priorité basse" },
+    { "id": "doublon", "lane": "garde", "col": 1, "type": "security", "label": "Doublon ?", "sublabel": "fusion proposée" },
+    { "id": "incomplet", "lane": "garde", "col": 2, "type": "security", "label": "Données incomplètes", "sublabel": "on ne devine pas" },
+    { "id": "incertain", "lane": "garde", "col": 3, "type": "security", "label": "Score incertain", "sublabel": "revue humaine" },
+    { "id": "liste", "lane": "equipe", "col": 3, "type": "frontend", "label": "Liste du jour", "sublabel": "classée, raison du score", "icon": "calendar" },
+    { "id": "appel", "lane": "equipe", "col": 4, "type": "frontend", "label": "Appel le jour même", "sublabel": "priorité haute", "icon": "person" },
+    { "id": "rdv", "lane": "equipe", "col": 5, "type": "frontend", "label": "Rendez-vous clients", "sublabel": "le temps libéré", "icon": "success" },
+    { "id": "site", "lane": "outils", "col": 0, "type": "cloud", "label": "Page /yachting/", "sublabel": "formulaire du site" },
+    { "id": "mail", "lane": "outils", "col": 1, "type": "messagebus", "label": "Boîte mail, WhatsApp", "sublabel": "messages lus" },
+    { "id": "crm", "lane": "outils", "col": 2, "type": "database", "label": "CRM", "sublabel": "fiches à jour" },
+    { "id": "agenda", "lane": "outils", "col": 4, "type": "database", "label": "Calendrier", "sublabel": "créneaux proposés" }
+  ],
+  "edges": [
+    { "id": "e1", "from": "demande", "to": "fiche", "label": "centraliser", "variant": "emphasis" },
+    { "id": "e2", "from": "fiche", "to": "enrich", "variant": "emphasis" },
+    { "id": "e3", "from": "enrich", "to": "score", "variant": "emphasis" },
+    { "id": "e4", "from": "score", "to": "liste", "label": "classer", "variant": "emphasis" },
+    { "id": "e5", "from": "liste", "to": "appel", "label": "haute", "variant": "emphasis" },
+    { "id": "e6", "from": "appel", "to": "rdv", "variant": "emphasis" },
+    { "id": "e7", "from": "score", "to": "reponse", "label": "moyenne", "role": "branch" },
+    { "id": "e8", "from": "reponse", "to": "liste", "label": "à valider", "role": "branch" },
+    { "id": "e9", "from": "reponse", "to": "relance", "label": "basse", "role": "branch", "variant": "dashed" },
+    { "id": "e10", "from": "fiche", "to": "doublon", "label": "doublon ?", "variant": "security", "role": "error" },
+    { "id": "e11", "from": "enrich", "to": "incomplet", "label": "manque ?", "variant": "security", "role": "error" },
+    { "id": "e12", "from": "incomplet", "to": "question", "label": "demander", "variant": "security", "role": "error" },
+    { "id": "e13", "from": "score", "to": "incertain", "label": "incertain", "variant": "security", "role": "error" },
+    { "id": "e14", "from": "incertain", "to": "liste", "label": "revue", "variant": "security" },
+    { "id": "e15", "from": "site", "to": "demande", "label": "formulaire", "variant": "dashed" },
+    { "id": "e16", "from": "mail", "to": "fiche", "label": "messages", "variant": "dashed" },
+    { "id": "e17", "from": "enrich", "to": "crm", "label": "sync", "variant": "dashed" },
+    { "id": "e18", "from": "appel", "to": "agenda", "label": "créneau", "variant": "dashed" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Message clé", "items": [
+      "Moins de travail en amont : tri, qualification, relances et préparation tournent seuls",
+      "Plus de temps avec les clients : le broker appelle, conseille et reçoit"
+    ] },
+    { "dot": "rose", "title": "Garde-fous", "items": [
+      "Aucune fusion de doublon sans validation",
+      "Une donnée manquante devient une question au client, jamais une supposition",
+      "Score incertain : décision humaine, et chaque score affiche sa raison"
+    ] },
+    { "dot": "amber", "title": "À trancher avec vous", "items": [
+      "Cibles : brokers, agences de charter, gestionnaires de yachts ?",
+      "Critères du score (budget, dates, historique, source) et seuils haute / moyenne / basse",
+      "CRM et canaux réellement utilisés ; page /yachting/ au format des pages secteur"
+    ] }
+  ]
+}
