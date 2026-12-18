@@ -231,7 +231,6 @@ ul, ol { list-style: none; padding: 0; }
   color: var(--ink-2);
   margin-bottom: 1.5rem;
 }
-.eyebrow__rule { width: 2.5rem; height: 1px; flex: none; background: var(--accent); }
 
 .sec-head { max-width: 52rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
 .sec-head--center {

@@ -32,7 +32,7 @@ import team as team_mod  # noqa: E402
 
 SITE = "https://croisia.com"
 TODAY = datetime.date.today().isoformat()
-ASSET_V = "66"
+ASSET_V = "67"
 EMAIL = "contact@croisia.com"
 
 SEGMENTS = {
@@ -465,8 +465,8 @@ STEPS_DEFAULT = [
 
 
 def sec_head(b, center=False):
-    eyebrow = (f'<p class="eyebrow{" eyebrow--center" if center else ""}"><span class="eyebrow__rule" '
-               f'aria-hidden="true"></span>{inline(b["eyebrow"])}</p>') if b.get("eyebrow") else ""
+    eyebrow = (f'<p class="eyebrow{" eyebrow--center" if center else ""}">'
+               f'{inline(b["eyebrow"])}</p>') if b.get("eyebrow") else ""
     lede = f'<p class="sec-lede">{inline(b["lede"])}</p>' if b.get("lede") else ""
     cls = "sec-head sec-head--flat" + (" sec-head--center" if center else "")
     return (f'<header class="{cls}" data-reveal="up">{eyebrow}<h2 class="sec-title">{inline(b["title"])}</h2>'
@@ -578,7 +578,7 @@ def render_block(b, hub, n):
         sid = f' id="{b["id"]}"' if b.get("id") else ""
         return f"""<section{sid} class="section{tint}"><div class="shell feature__inner{rev}">
   <div class="feature__text prose" data-reveal="up">
-    {('<p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>' + inline(b["eyebrow"]) + '</p>') if b.get("eyebrow") else ''}
+    {('<p class="eyebrow">' + inline(b["eyebrow"]) + '</p>') if b.get("eyebrow") else ''}
     <h2 class="sec-title">{inline(b["title"])}</h2>{paras}{meta}
   </div>
   <ul class="feature__list" data-reveal="up">{bullets}</ul>
@@ -599,7 +599,7 @@ def render_block(b, hub, n):
                 f'{md(b["md"])}</div></section>')
     if t == "faq":
         return (f'<section class="section{tint}" id="faq"><div class="shell faq__layout">'
-                f'<div class="faq__aside"><p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>FAQ</p>'
+                f'<div class="faq__aside"><p class="eyebrow">FAQ</p>'
                 f'<h2 class="sec-title">{inline(b.get("title", "Questions fréquentes"))}</h2></div>'
                 f'{faq_html(hub["faq"], "faq")}</div></section>')
     if t == "articles":
@@ -637,8 +637,8 @@ def render_block(b, hub, n):
     if t == "form":
         def copy(c, attrs=""):
             bullets = "".join(f"<li>{inline(x)}</li>" for x in c.get("bullets", []))
-            return (f'<div class="cta-final__copy"{attrs}><p class="eyebrow"><span class="eyebrow__rule" '
-                    f'aria-hidden="true"></span>{inline(c["eyebrow"])}</p>'
+            return (f'<div class="cta-final__copy"{attrs}><p class="eyebrow">'
+                    f'{inline(c["eyebrow"])}</p>'
                     f'<h2 class="cta-final__title">{inline(c["title"])}</h2>'
                     f'<p class="cta-final__lede">{inline(c["lede"])}</p><ul class="cta-final__list">{bullets}</ul></div>')
         variants = b.get("variants", {})
@@ -678,7 +678,7 @@ def page_hero(hub, trail):
     points = ""
     if hub.get("points"):
         points = '<ul class="phero__points">' + "".join(f"<li>{inline(p)}</li>" for p in hub["points"]) + "</ul>"
-    text = f"""<p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>{inline(hub["eyebrow"])}</p>
+    text = f"""<p class="eyebrow">{inline(hub["eyebrow"])}</p>
     <h1 class="phero__title">{inline(hub["h1"])}</h1>
     <p class="phero__lede">{inline(hub["lede"])}</p>
     <div class="phero__actions">{actions}</div>
@@ -822,7 +822,7 @@ def render_article(a):
 """
     if related:
         page += (f'<section class="section section--tint"><div class="shell"><header class="sec-head sec-head--flat">'
-                 f'<p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>À lire aussi</p>'
+                 f'<p class="eyebrow">À lire aussi</p>'
                  f'<h2 class="sec-title">Dans la même série</h2></header>{article_cards(related)}</div></section>')
     page += "</main>\n" + footer() + scripts()
     return page
@@ -863,7 +863,7 @@ def render_blog_index():
     page += f"""<main id="contenu">
 <section class="phero phero--compact"><div class="shell phero__inner">
   {breadcrumb(trail)}
-  <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>Blog</p>
+  <p class="eyebrow">Blog</p>
   <h1 class="phero__title">Guides d'automatisation et d'IA pour PME</h1>
   <p class="phero__lede">Des guides concrets, sans jargon : ce qu'on peut automatiser, avec quels outils, et par où commencer.</p>
   <ul class="chips" aria-label="Filtrer par thème">{"".join(chips)}</ul>
@@ -917,7 +917,7 @@ def render_404():
     links = "".join(f'<li><a href="/{h["slug"]}/">{inline(h["nav_label"])}</a></li>'
                     for h in HUBS if h.get("group") in ("solutions", "secteurs"))
     page += f"""<main id="contenu"><section class="phero"><div class="shell phero__inner">
-<p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span>Erreur 404</p>
+<p class="eyebrow">Erreur 404</p>
 <h1 class="phero__title">Cette page n'existe pas (ou plus).</h1>
 <p class="phero__lede">Vous cherchiez peut-être l'une de ces pages :</p>
 <ul class="chips chips--wrap">{links}<li><a href="/blog/">Blog</a></li><li><a href="/">Accueil</a></li></ul>
