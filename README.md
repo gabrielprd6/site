@@ -25,6 +25,7 @@ de chaque requête figurent bien dans sa page.
 ├─ /visibilite-web/            Pilier : site vitrine, SEO, fiche Google
 ├─ /recrutement/               Secteur : cabinets de recrutement
 ├─ /concessions-automobiles/   Secteur : concessions auto
+├─ /yachting/                  Secteur : brokers, charter (fiche client, scoring de priorité)
 ├─ /industrie/                 Secteur : planificateur-optimisateur d'atelier (ordonnancement)
 ├─ /immobilier/                Redirection vers /industrie/ (ancienne niche)
 ├─ /a-propos/notre-equipe/     Notre équipe (tools/content/team.py)
