@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "4a193cde-c4e5-447a-9d76-cd3d5ce3bb8d",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "C:\\Users\\gabin\\Documents\\site_auto\\.archify\\workflow-offre-yachting-20261218-123336\\candidate.json",
+  "output": "C:\\Users\\gabin\\Documents\\site_auto\\docs\\cadrage\\offre-yachting.html",
+  "specification": {
+    "sha256": "93a36479769fa6ee49ef4df3af81493e528b6069a67b00a60fa7dc7a2bf2f9ff",
+    "bytes": 5968
+  },
+  "artifact": {
+    "sha256": "d5e549ae8a42efa5cee76743bece0a779324c58faad1e908862108869a8a8262",
+    "bytes": 862921
+  }
+}
