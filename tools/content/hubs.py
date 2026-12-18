@@ -422,6 +422,8 @@ HUBS = [
     },
     {
         "slug": "yachting",
+        "photo": "/assets/img/yachting-yacht.jpg",
+        "photo_alt": "Un yacht de luxe au mouillage dans une eau turquoise, vu du ciel",
         "group": "secteurs",
         "nav_label": "Yachting",
         "nav_desc": "Fiche client unique, priorités, relances",
