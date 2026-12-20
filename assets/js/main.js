@@ -1034,6 +1034,29 @@
   });
   video.addEventListener('play', function () { video.setAttribute('controls', ''); frame.classList.add('is-playing'); });
   video.addEventListener('ended', function () { frame.classList.remove('is-playing'); });
+
+  // Lecture automatique (sans le son) quand la vidéo est bien visible ; pause quand elle sort de l'écran.
+  // Pas d'autoplay si le visiteur préfère moins d'animations, ni s'il a mis la vidéo en pause lui-même.
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var auto = false, stopped = false, byScript = false;
+  video.addEventListener('pause', function () {
+    if (!byScript && !video.ended) stopped = true;
+    byScript = false;
+  });
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) {
+        if (stopped || video.ended || !video.paused) return;
+        video.muted = true;
+        var pr = video.play();
+        if (pr && pr.then) pr.then(function () { auto = true; }).catch(function () {});
+      } else if (auto && !video.paused) {
+        byScript = true;
+        video.pause();
+      }
+    });
+  }, { threshold: 0.6 }).observe(frame);
   });
 })();
 

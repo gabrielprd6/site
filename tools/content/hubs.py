@@ -384,6 +384,12 @@ HUBS = [
         "service_type": "Automatisation pour concessions automobiles",
         "points": ["Complète votre logiciel existant", "Veille et alertes sur mesure", "Leads traités en quelques minutes"],
         "blocks": [
+            {"type": "video", "file": "croisia-concessions-30s", "eyebrow": "En 30 secondes",
+             "title": "Le CRM intelligent pour votre concession, en 30 secondes",
+             "label": "Lire la vidéo du CRM pour concessions automobiles (30 secondes)",
+             "caption": "Le CRM pour concessions automobiles en 30 secondes. Chiffres illustratifs.",
+             "description": "Les demandes sont suivies et notées par une IA, le CRM les relie à votre stock, l'IA prépare, le vendeur valide et les relances suivent.",
+             "date": "2026-12-20", "duration": "PT30S"},
             {"type": "pains", "eyebrow": "Le quotidien", "title": "Gagner du temps en concession automobile",
              "items": [
                  ("Le sourcing de véhicules d'occasion", "Des heures à parcourir les annonces pour dénicher les rares véhicules vraiment bien placés."),
@@ -439,6 +445,12 @@ HUBS = [
         "service_type": "Gestion clients et scoring de priorité pour le yachting",
         "points": ["Une fiche par client, tous canaux réunis", "Chaque priorité affiche sa raison", "Le broker garde la relation"],
         "blocks": [
+            {"type": "video", "file": "croisia-yachting-30s", "eyebrow": "En 30 secondes",
+             "title": "Le CRM intelligent pour le yachting, en 30 secondes",
+             "label": "Lire la vidéo du CRM pour le yachting (30 secondes)",
+             "caption": "Le CRM pour le yachting en 30 secondes. Chiffres illustratifs.",
+             "description": "Les demandes sont suivies et notées par une IA, le CRM les relie à votre flotte, l'IA prépare, le broker valide et les relances suivent.",
+             "date": "2026-12-20", "duration": "PT30S"},
             {"type": "pains", "eyebrow": "Le quotidien", "title": "Où part le temps d'un broker ?",
              "lede": "Les demandes arrivent de partout, à toute heure, et toutes n'ont pas la même valeur. Les trier prend le temps qui manque ensuite aux clients.",
              "items": [

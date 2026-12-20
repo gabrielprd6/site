@@ -32,7 +32,7 @@ import team as team_mod  # noqa: E402
 
 SITE = "https://croisia.com"
 TODAY = datetime.date.today().isoformat()
-ASSET_V = "68"
+ASSET_V = "70"
 EMAIL = "contact@croisia.com"
 
 SEGMENTS = {
