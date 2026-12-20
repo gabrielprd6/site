@@ -64,8 +64,8 @@
   "hash": "bc77bcfaed041e02"
  },
  "/blog/": {
-  "date": "2026-12-18",
-  "hash": "7d37d1753db3d70d"
+  "date": "2026-12-20",
+  "hash": "7bb5040f95f6f91f"
  },
  "/blog/annonces-immobilieres-ia/": {
   "date": "2026-12-20",
@@ -119,6 +119,10 @@
   "date": "2026-12-20",
   "hash": "ed369c50b728d562"
  },
+ "/blog/crm-courtier-yachting/": {
+  "date": "2026-12-20",
+  "hash": "ec1d59f48fab98e2"
+ },
  "/blog/crm-immobilier/": {
   "date": "2026-12-20",
   "hash": "82613eae96ef4403"
@@ -143,6 +147,10 @@
   "date": "2026-12-20",
   "hash": "af72efb454d27e4d"
  },
+ "/blog/gerer-demandes-charter/": {
+  "date": "2026-12-20",
+  "hash": "fd31922e6d1c58a2"
+ },
  "/blog/ia-comptes-rendus/": {
   "date": "2026-12-20",
   "hash": "3764e24afa2e66d9"
@@ -166,6 +174,10 @@
  "/blog/leads-immobilier/": {
   "date": "2026-12-20",
   "hash": "cab1462c57d37350"
+ },
+ "/blog/liste-du-jour-broker/": {
+  "date": "2026-12-20",
+  "hash": "f74b2c2bc86d8fb8"
  },
  "/blog/make-vs-n8n-vs-zapier/": {
   "date": "2026-12-20",
@@ -199,6 +211,10 @@
   "date": "2026-12-20",
   "hash": "e97f267565d91053"
  },
+ "/blog/relancer-client-charter/": {
+  "date": "2026-12-20",
+  "hash": "9c41fb8f2d2e789d"
+ },
  "/blog/relances-concession-auto/": {
   "date": "2026-12-20",
   "hash": "651d64c3f0d65b40"
@@ -207,6 +223,10 @@
   "date": "2026-12-20",
   "hash": "e1b5e83a9da2e524"
  },
+ "/blog/relier-demande-et-flotte-yachting/": {
+  "date": "2026-12-20",
+  "hash": "18bb7f9280a96980"
+ },
  "/blog/replanifier-apres-panne/": {
   "date": "2026-12-18",
   "hash": "2312d618d7fdd875"
@@ -214,6 +234,10 @@
  "/blog/retrouver-anciens-candidats/": {
   "date": "2026-12-20",
   "hash": "42471b7beb990487"
+ },
+ "/blog/scoring-leads-yachting/": {
+  "date": "2026-12-20",
+  "hash": "5172636d7a8b1ba1"
  },
  "/blog/t4s-automatisation/": {
   "date": "2026-12-20",
@@ -226,6 +250,10 @@
  "/blog/veille-annonces-vehicules/": {
   "date": "2026-12-20",
   "hash": "e8f0f909ccc46f6f"
+ },
+ "/blog/whatsapp-clients-yachting/": {
+  "date": "2026-12-20",
+  "hash": "fa0ee6f373dbc304"
  },
  "/concessions-automobiles/": {
   "date": "2026-12-20",
@@ -249,6 +277,6 @@
  },
  "/yachting/": {
   "date": "2026-12-20",
-  "hash": "e7e900a4730f0d7d"
+  "hash": "ea6c047e93683e77"
  }
 }

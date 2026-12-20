@@ -32,7 +32,7 @@ import team as team_mod  # noqa: E402
 
 SITE = "https://croisia.com"
 TODAY = datetime.date.today().isoformat()
-ASSET_V = "71"
+ASSET_V = "72"
 EMAIL = "contact@croisia.com"
 
 SEGMENTS = {
@@ -44,6 +44,11 @@ SEGMENTS = {
                           "30 minutes en visio, sans engagement : on regarde comment vous planifiez aujourd'hui "
                           "et ce qu'un moteur d'ordonnancement changerait chez vous.",
                           "Parlons de votre atelier", "/audit-gratuit/?secteur=industrie#contact")},
+    "yachting": {"label": "Yachting", "full": "Yachting : gestion clients et priorités", "hub": "/yachting/",
+                 "cta": ("Parlons de votre activité",
+                         "30 minutes en visio, sans engagement : on regarde comment arrivent vos demandes aujourd'hui "
+                         "et ce qui peut être pris en charge en amont.",
+                         "Demander mon audit gratuit", "/audit-gratuit/")},
     "immo": {"label": "Immobilier", "full": "Agences immobilières", "hub": None},  # niche retirée : articles conservés
 }
 

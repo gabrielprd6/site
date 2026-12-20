@@ -486,6 +486,7 @@ HUBS = [
                    "Vos brokers commencent la journée avec une liste claire, appellent en premier les demandes qui le méritent, et arrivent à chaque rendez-vous en connaissant déjà le client.",
              "bullets": ["Une liste du jour classée, avec la raison de chaque priorité", "Un historique complet avant chaque appel", "Des relances qui ne dépendent plus de la mémoire", "Des créneaux libérés pour les rendez-vous"]},
             {"type": "steps", "tint": True},
+            {"type": "articles", "segment": "yachting", "max": 9},
             {"type": "links", "slugs": ["agents-ia", "automatisation-pme", "automatisation-make-n8n"]},
             {"type": "faq"},
         ],
