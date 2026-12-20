@@ -471,3 +471,7 @@
 .video-transcript { max-width: 1040px; margin: 1rem auto 0; font-size: .9375rem; color: var(--ink-2); }
 .video-transcript summary { cursor: pointer; font-weight: 500; color: var(--ink); }
 .video-transcript ol { margin-top: .75rem; padding-left: 1.25rem; list-style: decimal; display: grid; gap: .35rem; }
+
+/* Membre sans photo : pastille avec les initiales */
+.member__photo--empty { display: grid; place-items: center; background: var(--tint); color: var(--accent); }
+.member__photo--empty span { font-family: var(--display); font-weight: 600; font-size: 4rem; letter-spacing: -.02em; }

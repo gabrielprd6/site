@@ -32,7 +32,7 @@ import team as team_mod  # noqa: E402
 
 SITE = "https://croisia.com"
 TODAY = datetime.date.today().isoformat()
-ASSET_V = "70"
+ASSET_V = "71"
 EMAIL = "contact@croisia.com"
 
 SEGMENTS = {
@@ -482,6 +482,13 @@ def faq_html(items, uid):
   <div class="faq__a" id="{uid}-{i}" role="region" aria-labelledby="{uid}-{i}-btn"><div class="faq__a-inner">{md(a)}</div></div>
 </div>""")
     return '<div class="faq">' + "".join(out) + "</div>"
+
+
+def member_photo(m):
+    if m.get("photo"):
+        return f'<div class="member__photo"><img src="{m["photo"]}" alt="Portrait de {plain(m["name"])}" width="800" height="1000"></div>'
+    initials = "".join(w[0] for w in m["name"].split()[:2]).upper()
+    return f'<div class="member__photo member__photo--empty" role="img" aria-label="{plain(m["name"])}"><span aria-hidden="true">{initials}</span></div>'
 
 
 def video_exists(name):
@@ -994,7 +1001,7 @@ def render_team():
               if m.get("linkedin") else "")
         rdv = '<a class="btn btn--ink btn--sm" href="/audit-gratuit/">Prendre RDV</a>' if m.get("rdv") else ""
         cards.append(f'''<li class="member" data-reveal="up">
-  <div class="member__photo"><img src="{m["photo"]}" alt="Portrait de {plain(m["name"])}" width="800" height="1000"></div>
+  {member_photo(m)}
   <h3>{inline(m["name"])}</h3><p>{inline(m["role"])}</p>
   <div class="member__actions">{rdv}{li}</div>
 </li>''')

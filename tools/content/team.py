@@ -9,17 +9,17 @@ Pour ajouter un profil LinkedIn : champ "linkedin": "https://www.linkedin.com/in
 """
 
 TITLE = "Notre équipe : ingénieurs en automatisation et IA | Croisia"
-DESCRIPTION = ("Rencontrez l'équipe Croisia : Gabriel et Oscar, ingénieurs de l'ENAC, spécialistes de l'automatisation et des agents IA pour PME.")
+DESCRIPTION = ("Rencontrez l'équipe Croisia : Gabriel, Oscar, Jeremy et Sacha, spécialistes de l'automatisation et des agents IA pour PME.")
 
 HERO = {
     "image": "/assets/img/equipe-croisia.jpg",
     "alt": "Gabriel et Oscar, fondateurs de Croisia, en réunion de travail",
-    "tagline": "Deux ingénieurs qui connaissent votre quotidien d'entreprise avant de parler d'outils. "
+    "tagline": "Quatre personnes qui connaissent votre quotidien d'entreprise avant de parler d'outils. "
                "Nous construisons un [planificateur-optimisateur pour l'industrie](/industrie/).",
 }
 
 STATS = [
-    ("2", "ingénieurs fondateurs"),
+    ("4", "personnes dans l'équipe"),
     ("3", "expertises : automatisation, agents IA, visibilité web"),
     ("30 min", "d'audit gratuit pour démarrer"),
     ("24 h", "pour vous répondre"),
@@ -30,6 +30,9 @@ MEMBERS = [
      "photo": "/assets/img/team/gabriel.jpg"},
     {"name": "Oscar Javelle", "role": "Cofondateur · Agents IA & traitement de données",
      "photo": "/assets/img/team/oscar.jpg"},
+    {"name": "Jeremy Boursier", "role": "Équipe Croisia", "photo": "/assets/img/team/jeremy.jpg"},
+    # Pas de photo pour l'instant : une pastille avec les initiales s'affiche à la place.
+    {"name": "Sacha Martin", "role": "Équipe Croisia", "photo": None},
 ]
 
 TESTIMONIAL = {
