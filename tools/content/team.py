@@ -30,9 +30,9 @@ MEMBERS = [
      "photo": "/assets/img/team/gabriel.jpg"},
     {"name": "Oscar Javelle", "role": "Cofondateur · Agents IA & traitement de données",
      "photo": "/assets/img/team/oscar.jpg"},
-    {"name": "Jeremy Boursier", "role": "Équipe Croisia", "photo": "/assets/img/team/jeremy.jpg"},
+    {"name": "Jeremy Boursier", "role": "Associé · Développement technique", "photo": "/assets/img/team/jeremy.jpg"},
     # Pas de photo pour l'instant : une pastille avec les initiales s'affiche à la place.
-    {"name": "Sacha Martin", "role": "Équipe Croisia", "photo": None},
+    {"name": "Sacha Martin", "role": "Associé · Développement stratégique", "photo": None},
 ]
 
 TESTIMONIAL = {
