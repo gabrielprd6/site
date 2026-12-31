@@ -5,8 +5,9 @@ segment: yachting
 hub: /yachting/
 related: crm-courtier-yachting, gerer-demandes-charter, liste-du-jour-broker
 date: 2026-12-20
+summary: Le système compare la demande à la flotte sur la capacité, les dates, la zone et le budget, puis propose quelques bateaux. Il faut d'abord des disponibilités à jour, au même endroit.
 ---
-Une demande de charter ne se traite pas seule : il faut la confronter à la **flotte disponible**. Cette étape, souvent manuelle, consiste à parcourir des tableaux de disponibilités, des fiches de bateaux et des tarifs. Elle prend du temps, et c'est là que les erreurs se glissent.
+Pour répondre à une demande de charter, vous la confrontez à la **flotte disponible**. Cette étape, souvent manuelle, consiste à parcourir des tableaux de disponibilités, des fiches de bateaux et des tarifs. Elle prend du temps et les erreurs s'y glissent.
 
 ## Les critères de correspondance
 
@@ -31,7 +32,7 @@ Chaque critère filtre la liste. Mais les données sont rarement au même endroi
 
 ## L'humain garde la main sur la sélection
 
-Un bateau peut convenir sur le papier et ne pas correspondre à l'esprit du client. Le broker connaît ses clients et ses bateaux : c'est lui qui choisit ce qui est proposé. Le matching accélère la recherche, il ne remplace pas le conseil.
+Un bateau peut convenir sur le papier et ne pas correspondre à l'esprit du client. Le broker connaît ses clients et ses bateaux : c'est lui qui choisit ce qui est proposé. Le matching accélère la recherche, et le conseil reste le sien.
 
 ## Exemple illustratif
 
@@ -39,8 +40,8 @@ Un client demande un bateau pour huit personnes, départ de la côte méditerran
 
 ## Garder les données à jour
 
-Tout repose sur des **disponibilités fiables**. La première étape d'un projet consiste donc à regrouper ces informations dans un endroit unique, mis à jour à chaque réservation. Sans cela, la meilleure automatisation donne de mauvaises réponses.
+Le matching dépend de **disponibilités fiables**. La première étape d'un projet consiste donc à regrouper ces informations dans un endroit unique, mis à jour à chaque réservation. Sans cela, la meilleure automatisation donne de mauvaises réponses.
 
-## En résumé
+## À retenir
 
-Relier la demande à la flotte, c'est transformer une recherche de plusieurs dizaines de minutes en une présélection de quelques minutes, que le broker affine avec son expérience.
+En reliant la demande à la flotte, votre broker remplace une longue recherche par une présélection qu'il affine avec son expérience.

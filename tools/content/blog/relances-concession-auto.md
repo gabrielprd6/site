@@ -1,10 +1,13 @@
 ---
-title: Automatiser les relances clients en concession auto
-description: Relances automatiques en concession auto : après un essai, un devis, avant l'entretien ou la fin de financement. Les bons moments et les bons messages.
+title: Relances clients en concession auto : quand et quoi envoyer
+description: Après un essai, un devis, avant l'entretien ou la fin du financement : le moment et le message de chaque relance, et comment les automatiser.
 segment: auto
 related: leads-concession-automobile, crm-concession-auto, bonnes-affaires-vehicules-occasion
+summary: Relancez après l'essai, après le devis, avant l'entretien et avant la fin du financement. Message automatique pour la routine, appel du vendeur quand la vente se joue.
+sources: CNIL, la prospection commerciale par courrier électronique | https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel
+sources_date: 2026-12-29
 ---
-Un client ayant essayé un véhicule ne signe pas toujours le jour même. Un autre aura bientôt besoin d'un entretien ou arrive en fin de financement. Dans tous les cas, c'est le **bon message au bon moment** qui fait la différence. **Automatiser les relances clients en concession auto** permet de ne rater aucun de ces moments.
+Un client ayant essayé un véhicule ne signe pas toujours le jour même. Un autre aura bientôt besoin d'un entretien ou arrive en fin de financement. Chacun attend le **bon message au bon moment**. **Automatiser les relances clients en concession auto** vous évite d'en manquer.
 
 ## Les relances qui comptent
 
@@ -38,13 +41,13 @@ Toutes les relances ne doivent pas être des messages. Une règle simple :
 - **Arrêt dès réponse** ou dès l'achat.
 - **Fréquence raisonnable** : ne pas harceler.
 - **Canal choisi par le client** (mail, SMS, appel) quand il l'a indiqué.
-- **Consentement** : respecter les règles de démarchage et les préférences exprimées.
+- **Consentement** : pour un particulier, la [CNIL](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel) demande un accord avant toute publicité par email ou SMS, sauf s'il est déjà client et que le message porte sur un produit ou service similaire. Un prospect qui a seulement essayé un véhicule n'est pas encore client.
 - **Personnalisation** : le modèle utilisé, le nom du vendeur, le contexte de l'échange.
 
 ## Le rôle de l'IA
 
 Elle peut rédiger une première version personnalisée à partir de l'échange (« suite à votre essai de la … »), à valider par le vendeur pour les cas sensibles. Elle peut aussi lire les réponses entrantes et signaler celles qui demandent une action rapide.
 
-## Gain attendu
+## Ce que vous y gagnez
 
-Moins de clients oubliés, plus de rendez-vous après-vente tenus, et des vendeurs libérés pour ce qu'ils font de mieux. Pour la mise en œuvre, voir [CRM de concession et automatisation](/blog/crm-concession-auto/), la page [concessions automobiles](/concessions-automobiles/), ou demandez l'[audit gratuit](/audit-gratuit/).
+Moins de clients oubliés, plus de rendez-vous après-vente tenus, et des vendeurs qui passent plus de temps à vendre. Pour la mise en œuvre, voir [CRM de concession et automatisation](/blog/crm-concession-auto/), la page [concessions automobiles](/concessions-automobiles/), ou demandez l'[audit gratuit](/audit-gratuit/).

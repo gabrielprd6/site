@@ -3,8 +3,9 @@ title: Éviter la double saisie dans l'ATS
 description: Comment éviter la double saisie ATS : du CV reçu par mail à la fiche candidat, sans recopier. Les méthodes, leurs limites et la mise en place.
 segment: recrutement
 related: automatisation-ats, retrouver-anciens-candidats, automatiser-relances-candidats
+summary: Essayez d'abord l'import de CV intégré à votre ATS. S'il ne suffit pas, une automatisation récupère le CV dans l'email, une IA en extrait les champs et le recruteur vérifie.
 ---
-Un CV arrive par mail. Le recruteur l'ouvre, le lit, puis recopie l'identité, le poste, les coordonnées dans l'ATS. Multipliez par plusieurs dizaines de candidatures par semaine : la **double saisie CV, mail et ATS** est l'un des plus gros consommateurs de temps d'un cabinet. Voici comment **éviter la double saisie dans l'ATS**.
+Quand un CV arrive par mail, le recruteur l'ouvre, le lit, puis recopie l'identité, le poste, les coordonnées dans l'ATS. Multipliez par plusieurs dizaines de candidatures par semaine : la **double saisie CV, mail et ATS** est l'un des plus gros consommateurs de temps d'un cabinet. Vous pouvez **éviter la double saisie dans l'ATS** comme suit.
 
 ## Où se produit la double saisie
 
@@ -25,7 +26,7 @@ Quand l'import natif est limité, une plateforme comme [Make ou n8n](/automatisa
 
 ### 3. L'extraction par IA
 
-Un CV n'a pas de format fixe. Un modèle d'IA lit le document, quelle que soit sa présentation, et en extrait les champs : identité, expériences, compétences, langues, formation. Le recruteur vérifie en un coup d'œil, au lieu de saisir.
+Un CV n'a pas de format fixe. Un modèle d'IA lit le document, quelle que soit sa présentation, et en extrait les champs : identité, expériences, compétences, langues, formation. Le recruteur n'a plus qu'à vérifier.
 
 ## Les précautions
 

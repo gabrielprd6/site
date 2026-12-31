@@ -14,7 +14,7 @@ DESCRIPTION = ("Rencontrez l'équipe Croisia : Gabriel, Oscar, Jeremy et Sacha, 
 HERO = {
     "image": "/assets/img/equipe-croisia.jpg",
     "alt": "Gabriel et Oscar, fondateurs de Croisia, en réunion de travail",
-    "tagline": "Quatre personnes qui connaissent votre quotidien d'entreprise avant de parler d'outils. "
+    "tagline": "Nous commençons par votre quotidien, puis nous choisissons les outils. "
                "Nous construisons un [planificateur-optimisateur pour l'industrie](/industrie/).",
 }
 

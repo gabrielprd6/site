@@ -3,8 +3,11 @@ title: Automatiser les relances acquéreurs et vendeurs
 description: Relances automatiques en agence immobilière : après une visite, un mandat, une estimation. Rythme, messages et arrêt automatique pour acquéreurs et vendeurs.
 segment: immo
 related: leads-immobilier, crm-immobilier, annonces-immobilieres-ia
+summary: Reliez chaque relance à un événement : visite faite, estimation remise, mandat proche de l'échéance. Elle s'annule si le dossier a avancé entre-temps.
+sources: CNIL, la prospection commerciale par courrier électronique | https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel
+sources_date: 2026-12-29
 ---
-Un acquéreur qui a visité sans suite, un vendeur qui a demandé une estimation puis disparu, un mandat qui arrive à échéance : en immobilier, les relances sont partout, et une grande partie des affaires se joue dans le suivi. **Automatiser les relances des acquéreurs et vendeurs** garantit que personne n'est oublié.
+Un acquéreur qui a visité sans suite, un vendeur qui a demandé une estimation puis disparu, un mandat qui arrive à échéance : une grande partie de vos affaires se joue dans le suivi. **Automatiser les relances des acquéreurs et vendeurs** garantit que personne n'est oublié.
 
 ## Les relances côté acquéreurs
 
@@ -31,12 +34,14 @@ Chaque relance est liée à un **événement** (visite effectuée, estimation re
 
 ## Garder du naturel
 
-Une relance mal faite fait fuir. Quelques principes :
+Pour ne pas faire fuir vos contacts :
 
 - **personnaliser** : le bien, la visite, un détail évoqué ;
 - **espacer** : plusieurs jours entre deux messages ;
 - **proposer quelque chose** (une nouvelle visite, un bien similaire) plutôt que demander « où en êtes-vous ? » ;
 - **laisser sortir** : un lien simple pour dire « je ne cherche plus » et ne plus être relancé.
+
+Pour une publicité par email ou SMS vers un particulier, la [CNIL](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel) demande son accord préalable. Prévoyez la case à cocher dans vos formulaires d'estimation et de visite.
 
 ## Rôle de l'IA
 
@@ -44,4 +49,4 @@ Elle rédige la première version à partir du dossier, ou résume un historique
 
 ## Mesurer
 
-Suivez le taux de contacts relancés dans les délais, le nombre de visites obtenues après relance et les mandats conservés. Pour la mise en œuvre, voir la page [immobilier](/immobilier/) ou demandez l'[audit gratuit](/audit-gratuit/).
+Suivez le taux de contacts relancés dans les délais, le nombre de visites obtenues après relance et les mandats conservés. Pour la mise en œuvre, voir la page [automatisation pour PME](/automatisation-pme/) ou demandez l'[audit gratuit](/audit-gratuit/).

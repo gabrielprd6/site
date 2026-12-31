@@ -3,8 +3,11 @@ title: Retrouver d'anciens candidats dans votre base ATS
 description: Retrouver d'anciens candidats dans une base ATS grâce à la recherche sémantique : principe, avantages sur les mots-clés et mise en place.
 segment: recrutement
 related: double-saisie-ats, ia-recrutement-rgpd, automatisation-ats
+summary: La recherche sémantique compare le sens des profils à votre besoin, même quand les intitulés diffèrent. Elle demande une base à jour et des profils que vous avez encore le droit de conserver.
+sources: CNIL, recrutement et données personnelles dans les TPE/PME | https://www.cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser
+sources_date: 2026-12-29
 ---
-Votre ATS contient des milliers de profils déjà rencontrés, évalués et parfois même excellents. Pourtant, pour une nouvelle mission, on repart souvent d'une recherche sur les job boards. La raison : **retrouver d'anciens candidats dans la base ATS** est difficile avec une recherche par mots-clés.
+Votre ATS contient des profils que vous avez déjà rencontrés et évalués. À chaque nouvelle mission, vous repartez pourtant sur les job boards, parce que **retrouver d'anciens candidats dans la base ATS** est pénible avec des mots-clés.
 
 ## Pourquoi la recherche par mots-clés échoue
 
@@ -32,11 +35,11 @@ Vous pouvez donc décrire le poste en langage naturel (« directeur commercial d
 
 ## Les points de vigilance
 
-- **RGPD** : il faut une base légale, une information des candidats et des durées de conservation cohérentes. Les profils anciens ne peuvent pas être gardés indéfiniment. Voir [IA en recrutement et RGPD](/blog/ia-recrutement-rgpd/).
+- **RGPD** : il faut une base légale, une information des candidats et des durées de conservation cohérentes. La [CNIL](https://www.cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser) retient en principe deux ans après le dernier contact pour un vivier : au-delà, le profil doit sortir de l'index. Voir [IA en recrutement et RGPD](/blog/ia-recrutement-rgpd/).
 - **Explicabilité** : le système doit montrer pourquoi un profil est proposé, pour que le recruteur juge.
 - **Décision humaine** : la recherche suggère, elle ne sélectionne pas.
 - **Qualité des données** : des CV mal extraits donnent des résultats médiocres, d'où l'intérêt de l'[extraction à l'entrée](/blog/double-saisie-ats/).
 
 ## Résultat attendu
 
-Une base qui travaille, au lieu de coûter en stockage. Pour étudier la faisabilité sur votre ATS, demandez l'[audit gratuit](/audit-gratuit/) ou découvrez notre offre pour les [cabinets de recrutement](/recrutement/).
+Vos anciens entretiens resservent sur les nouvelles missions. Pour étudier la faisabilité sur votre ATS, demandez l'[audit gratuit](/audit-gratuit/) ou découvrez notre offre pour les [cabinets de recrutement](/recrutement/).

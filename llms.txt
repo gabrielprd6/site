@@ -5,6 +5,9 @@
 - [Planificateur-optimisateur pour l'industrie](https://croisia.com/industrie/) : ordonnancement d'atelier, replanification après une panne, ERP en lecture seule, validation humaine
 - [Automatisation pour PME](https://croisia.com/automatisation-pme/) : devis, relances, reporting, CRM, sans changer d'outils
 - [Agents IA](https://croisia.com/agents-ia/) et [IA pour PME](https://croisia.com/ia-pour-pme/) : cas d'usage concrets, garde-fous
-- [Secteurs](https://croisia.com/recrutement/) : cabinets de recrutement, [concessions automobiles](https://croisia.com/concessions-automobiles/)
+- [Automatisation à Toulouse](https://croisia.com/automatisation-toulouse/) : le guide local
+- [Cabinets de recrutement](https://croisia.com/recrutement/), [concessions automobiles](https://croisia.com/concessions-automobiles/), [yachting](https://croisia.com/yachting/) : les secteurs suivis
+- [Make, n8n ou Zapier](https://croisia.com/blog/make-vs-n8n-vs-zapier/) : comparatif, dont la façon dont chaque outil compte l'usage
+- [L'équipe](https://croisia.com/a-propos/notre-equipe/) : qui écrit et qui réalise
 - [Blog](https://croisia.com/blog/) : guides pratiques, dont l'ordonnancement d'atelier
 - [Audit gratuit](https://croisia.com/audit-gratuit/) : 30 minutes en visio, sans engagement ; contact@croisia.com

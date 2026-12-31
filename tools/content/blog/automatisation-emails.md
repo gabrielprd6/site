@@ -3,8 +3,9 @@ title: Automatisation des emails d'entreprise
 description: Automatisation des emails en entreprise : tri, accusés de réception, réponses types et transferts. Comment gagner du temps sans perdre en qualité.
 segment: pme
 related: automatiser-relances-clients, automatiser-taches-administratives, automatisation-crm
+summary: Le tri, l'accusé de réception et les réponses fréquentes s'automatisent bien. Démarrez en mode brouillon, avec une relecture avant chaque envoi, et gardez les litiges pour un humain.
 ---
-La boîte mail est le premier outil de travail de la plupart des équipes, et le premier endroit où le temps disparaît. L'**automatisation des emails en entreprise** consiste à confier au système ce qui est répétitif (trier, accuser réception, transférer, répondre aux demandes simples) pour que les humains traitent le reste.
+Vos équipes passent une bonne part de la journée dans leur boîte mail. L'**automatisation des emails en entreprise** consiste à confier au système ce qui est répétitif (trier, accuser réception, transférer, répondre aux demandes simples) pour que les humains traitent le reste.
 
 ## Cinq automatisations d'emails qui font gagner du temps
 
@@ -14,7 +15,7 @@ La boîte mail est le premier outil de travail de la plupart des équipes, et le
 4. **Le transfert vers les bons outils** : une pièce jointe est enregistrée, une demande crée une tâche ou une fiche dans le CRM.
 5. **Les relances** : voir notre guide sur les [relances clients](/blog/automatiser-relances-clients/).
 
-## Là où l'IA change la donne
+## Ce que l'IA ajoute au tri
 
 Les règles classiques (« si l'objet contient telle expression ») sont fragiles : les gens écrivent comme ils veulent. Un modèle d'IA comprend le **sens** du message : il reconnaît une demande de devis même si le mot n'apparaît pas, détecte l'urgence ou un mécontentement, et rédige une première réponse dans votre ton.
 
@@ -30,6 +31,6 @@ Les messages sensibles : litige, annonce difficile, négociation. Une automatisa
 
 ## Mettre en place sans risque
 
-Démarrez en **mode brouillon** : le système prépare la réponse, une personne la relit et l'envoie. Après quelques semaines, vous voyez ce qui passe sans correction, et vous automatisez pour de bon uniquement cette partie.
+Démarrez en **mode brouillon** : le système prépare la réponse, une personne la relit et l'envoie. Après quelques semaines, vous voyez ce qui passe sans correction, et vous n'automatisez que cette partie.
 
-Pour comprendre ce qui pourrait fonctionner dans votre messagerie, l'[audit gratuit](/audit-gratuit/) est le bon point de départ.
+Envoyez-nous quelques exemples anonymisés pendant l'[audit gratuit](/audit-gratuit/) et nous vous dirons lesquels se prêtent à l'automatisation.

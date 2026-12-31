@@ -3,8 +3,9 @@ title: Intégrer son ATS avec Make ou n8n
 description: Intégration ATS et automatisation avec Make ou n8n : ce qu'on peut relier, les prérequis (API, webhooks), un exemple de scénario et les limites.
 segment: recrutement
 related: double-saisie-ats, t4s-automatisation, retrouver-anciens-candidats
+summary: Un ATS se relie à vos autres outils par une API, des webhooks ou, à défaut, des fichiers et des emails dédiés. Commencez par les candidatures reçues par email : c'est le flux le plus fréquent et le plus simple à mesurer.
 ---
-Un ATS est le cœur d'un cabinet de recrutement, mais il fonctionne rarement seul : messagerie, agenda, job boards, facturation, outil de visio. Une **intégration ATS par automatisation avec Make ou n8n** relie ces éléments sans développement lourd.
+Votre ATS centralise les candidatures, et autour de lui tournent d'autres outils : messagerie, agenda, job boards, facturation, outil de visio. Une **intégration ATS par automatisation avec Make ou n8n** relie ces éléments sans développement lourd.
 
 ## Ce qu'on peut relier à un ATS
 
@@ -33,15 +34,15 @@ Avant tout projet, on vérifie ce que votre ATS propose, et à quelles condition
 
 ## Make ou n8n pour un ATS ?
 
-Les deux conviennent. **Make** est parfait si l'équipe veut suivre et modifier ses scénarios elle-même. **n8n** s'impose quand les flux sont complexes ou que l'on veut maîtriser l'hébergement des données, particulièrement pertinent avec des CV. Le détail est dans notre [comparatif](/blog/make-vs-n8n-vs-zapier/).
+Les deux conviennent. Prenez **Make** si l'équipe veut suivre et modifier ses scénarios elle-même. Prenez **n8n** quand les flux sont complexes ou que l'on veut maîtriser l'hébergement des données, un point sensible avec des CV. Le détail est dans notre [comparatif](/blog/make-vs-n8n-vs-zapier/).
 
 ## Les limites à connaître
 
-- **Pas d'API, pas de miracle** : sans point d'entrée, on peut devoir passer par des fichiers ou des emails.
+- **Sans API**, on peut devoir passer par des fichiers ou des emails.
 - **Limites de débit** : l'ATS peut plafonner le nombre de requêtes.
 - **Évolutions** : une mise à jour de l'ATS peut casser un scénario, d'où l'intérêt des alertes et d'un suivi.
 - **Données personnelles** : voir [IA en recrutement et RGPD](/blog/ia-recrutement-rgpd/).
 
 ## Par où commencer
 
-Choisissez un flux simple et fréquent, comme les candidatures par email, et mesurez le temps gagné. Pour vérifier ce qui est faisable avec votre outil, c'est l'[audit gratuit](/audit-gratuit/). Notre offre complète est sur la page [cabinets de recrutement](/recrutement/).
+Choisissez un flux simple et fréquent, comme les candidatures par email, et mesurez le temps gagné. Nous vérifions ce que permet votre outil pendant l'[audit gratuit](/audit-gratuit/). Voir aussi la page [cabinets de recrutement](/recrutement/).

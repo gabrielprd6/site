@@ -5,8 +5,9 @@ segment: yachting
 hub: /yachting/
 related: gerer-demandes-charter, whatsapp-clients-yachting, scoring-leads-yachting
 date: 2026-12-20
+summary: Relancez quelques jours après la proposition avec un élément nouveau, une seconde fois plus tard, puis clôturez poliment. Arrêtez la séquence dès que le client répond.
 ---
-Un client qui ne répond pas n'a pas forcément perdu l'intérêt. Il compare, il consulte ses proches, il attend ses dates. Mais sans relance, la demande s'éteint. Avec une relance maladroite, elle se ferme. Tout est dans le **rythme** et le **ton**.
+Un client silencieux compare peut-être, consulte ses proches ou attend ses dates. Sans relance la demande s'éteint, et une relance maladroite la ferme. Soignez le **rythme** et le **ton**.
 
 ## Pourquoi on ne relance pas assez
 
@@ -38,6 +39,6 @@ Les clients à fort enjeu, les situations délicates (désaccord, demande partic
 
 Un client a reçu une proposition pour la semaine du 1er au 8 août et ne répond pas. Quatre jours plus tard, un message court lui indique qu'un autre bateau de la sélection vient de se libérer sur les mêmes dates. S'il répond, la séquence s'arrête et le broker reprend la main. *Exemple fictif, à titre d'illustration.*
 
-## Conclusion
+## Ce qu'il faut retenir
 
-Une relance bien faite est un service rendu au client : elle lui évite de chercher l'information. Automatiser le **timing** et la **préparation**, et garder l'humain pour l'échange, donne un suivi régulier sans sensation de harcèlement.
+Une bonne relance évite à votre client de chercher l'information. Automatisez le **moment** et la **préparation**, et gardez l'échange pour vos brokers.

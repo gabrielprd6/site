@@ -3,8 +3,9 @@ title: Qualifier les leads d'une concession automobile
 description: Qualification des leads en concession automobile : questions clés, score, réponse immédiate et passage au vendeur. Comment traiter chaque demande à temps.
 segment: auto
 related: relances-concession-auto, crm-concession-auto, bonnes-affaires-vehicules-occasion
+summary: Répondez tout de suite avec un accusé de réception personnalisé, posez les questions manquantes, puis classez la demande avec des règles que vos vendeurs comprennent.
 ---
-Une concession reçoit des demandes de toutes parts : formulaire du site, plateformes d'annonces, téléphone, mails, réseaux sociaux. Elles n'ont pas toutes la même valeur, et surtout, elles ne se valent pas dans le temps : un client qui n'a pas de réponse dans l'heure en contacte une autre. La **qualification des leads en concession automobile** consiste à trier et traiter ces demandes rapidement.
+Vos demandes arrivent par le formulaire du site, les plateformes d'annonces, le téléphone, les mails et les réseaux sociaux. Un client sans réponse au bout d'une heure contacte souvent une autre concession. La **qualification des leads en concession automobile** consiste à trier et traiter ces demandes rapidement.
 
 ## Ce qu'il faut savoir sur chaque lead
 
@@ -25,9 +26,9 @@ Pour qu'un vendeur sache comment réagir, une fiche utile contient :
 5. **Attribution** : le vendeur concerné reçoit la fiche complète, les leads chauds en priorité.
 6. **Suivi** : si personne n'a réagi au bout d'un délai, une alerte est envoyée.
 
-## Les règles de score qui marchent
+## Des règles de score lisibles
 
-Un score simple et lisible vaut mieux qu'un modèle opaque :
+Vos vendeurs doivent comprendre pourquoi une demande passe devant :
 
 - demande de **rendez-vous ou d'essai** : chaud ;
 - **véhicule précis** en stock avec délai court : chaud ;

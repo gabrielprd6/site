@@ -3,8 +3,9 @@ title: Automatiser les tâches administratives
 description: Quelles tâches administratives automatiser dans une PME, comment les repérer et par où commencer pour libérer du temps sans changer vos outils.
 segment: pme
 related: comment-automatiser-une-pme, exemples-automatisation-pme, automatisation-emails
+summary: Cherchez les tâches hebdomadaires qui suivent des règles claires et déplacent de l'information d'un outil à l'autre. Automatisez-en une seule, mesurez le temps gagné, puis passez à la suivante.
 ---
-Classer des documents, saisir des informations, valider des demandes, envoyer des notifications : le travail administratif ne se voit pas, mais il occupe une part importante des journées. Pour **automatiser les tâches administratives**, il faut d'abord les repérer.
+Le classement, la saisie et les validations se voient peu et remplissent pourtant vos journées. Pour **automatiser les tâches administratives**, il faut d'abord les repérer.
 
 ## Comment repérer les tâches à automatiser
 
@@ -15,7 +16,7 @@ Une tâche administrative est un bon candidat si elle remplit ces critères :
 - elle consiste surtout à **déplacer de l'information** d'un endroit à un autre ;
 - une erreur est **facile à détecter** et à corriger.
 
-Pour les trouver, demandez à chaque collaborateur de noter pendant une semaine ce qu'il fait « à la main » et qui l'agace. La liste est généralement longue et instructive.
+Pour les trouver, demandez à chaque collaborateur de noter pendant une semaine ce qu'il fait « à la main » et qui l'agace. Attendez-vous à une liste longue.
 
 ## Cinq tâches administratives qu'on automatise souvent
 
@@ -27,7 +28,7 @@ Pour les trouver, demandez à chaque collaborateur de noter pendant une semaine 
 
 ## Ce que l'IA ajoute
 
-Une automatisation classique ne sait traiter que du structuré. L'[IA](/ia-pour-pme/) permet d'aller plus loin : lire une facture scannée, extraire les montants, reconnaître la nature d'un email, résumer un document. On combine souvent les deux : l'automatisation fait circuler, l'IA comprend.
+Une automatisation classique ne sait traiter que du structuré. L'[IA](/ia-pour-pme/) permet d'aller plus loin : lire une facture scannée, extraire les montants, reconnaître la nature d'un email, résumer un document. On combine souvent les deux.
 
 ## Une méthode simple pour démarrer
 
@@ -36,10 +37,10 @@ Une automatisation classique ne sait traiter que du structuré. L'[IA](/ia-pour-
 - **choisir** les deux ou trois plus rentables ;
 - **automatiser une seule d'abord**, la mesurer, puis continuer.
 
-Cette approche évite le piège du grand projet qui n'aboutit jamais. Notre guide [comment automatiser une PME](/blog/comment-automatiser-une-pme/) détaille la démarche complète.
+Vous évitez ainsi le grand projet qui n'aboutit pas. Notre guide [comment automatiser une PME](/blog/comment-automatiser-une-pme/) détaille la démarche complète.
 
 ## Et vos collaborateurs ?
 
-L'automatisation réussit quand elle est **vécue comme une aide**. Impliquez ceux qui font la tâche : ils connaissent les cas particuliers, et ils sont les premiers bénéficiaires.
+Vos collaborateurs doivent la **vivre comme une aide**. Impliquez ceux qui font la tâche : ils connaissent les cas particuliers, et ils sont les premiers bénéficiaires.
 
-Pour repérer vos tâches à automatiser avec nous, c'est l'[audit gratuit](/audit-gratuit/).
+Nous pouvons dresser cette liste avec vous pendant l'[audit gratuit](/audit-gratuit/).

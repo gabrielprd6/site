@@ -1,10 +1,13 @@
 ---
-title: Rédiger les comptes rendus d'entretien avec l'IA
-description: Rédaction de compte rendu d'entretien par IA en cabinet de recrutement : de la prise de notes au document structuré, avec les précautions à prendre.
+title: Compte rendu d'entretien par IA : la méthode en cabinet
+description: Passez de vos notes d'entretien à un compte rendu structuré avec l'IA. Ce qu'elle fait, ce que le recruteur vérifie et les précautions RGPD.
 segment: recrutement
 related: planification-entretiens, ia-recrutement-rgpd, automatiser-relances-candidats
+summary: L'IA transforme vos notes ou une transcription en compte rendu au format du cabinet, et le recruteur corrige puis valide. Pour enregistrer un entretien, prévenez le candidat avant.
+sources: CNIL, recrutement et données personnelles dans les TPE/PME | https://www.cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser
+sources_date: 2026-12-29
 ---
-Après un entretien, il faut rédiger le compte rendu : résumer le parcours, noter les points forts, les réserves, les attentes. C'est utile, long, et souvent repoussé. La **rédaction de comptes rendus d'entretien par l'IA** transforme des notes ou un enregistrement en document structuré, que le recruteur relit et valide.
+Après un entretien, il faut rédiger le compte rendu : résumer le parcours, noter les points forts, les réserves, les attentes. Cette tâche utile prend du temps et vous la repoussez. La **rédaction de comptes rendus d'entretien par l'IA** transforme des notes ou un enregistrement en document structuré, que le recruteur relit et valide.
 
 ## Ce que l'IA fait bien
 
@@ -35,13 +38,13 @@ L'entretien est enregistré, **avec l'accord clair du candidat**, puis transcrit
 ## Les précautions indispensables
 
 - **Relecture systématique** : l'IA peut mal comprendre, omettre ou déformer un point. Le recruteur signe le document.
-- **Consentement** pour tout enregistrement, et information du candidat sur l'usage d'outils d'IA.
+- **Information avant l'entretien** : pour la [CNIL](https://www.cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser), enregistrer un candidat sans l'avoir prévenu est une collecte déloyale. Demandez son accord et dites-lui qu'un outil d'IA traite l'enregistrement.
 - **Pas de jugement automatique** : le résumé décrit, il ne note pas la personne à la place du recruteur.
 - **Confidentialité** : choisir des outils offrant des garanties sur le stockage et l'absence de réutilisation des données. Voir [IA en recrutement et RGPD](/blog/ia-recrutement-rgpd/).
 - **Durée de conservation** des enregistrements et des comptes rendus.
 
 ## Le gain
 
-Un compte rendu qui prenait un quart d'heure peut se relire en quelques minutes. Surtout, ils sont **faits systématiquement**, ce qui améliore la qualité du dossier présenté au client et la mémoire du cabinet.
+Vous relisez en quelques minutes un compte rendu qui vous prenait un quart d'heure. Il est aussi **rédigé après chaque entretien**, et vos dossiers clients sont plus complets.
 
 Pour savoir comment l'intégrer à votre cabinet, voir nos solutions de [recrutement](/recrutement/) ou demandez l'[audit gratuit](/audit-gratuit/).

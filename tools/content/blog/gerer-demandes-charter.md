@@ -5,8 +5,9 @@ segment: yachting
 hub: /yachting/
 related: crm-courtier-yachting, scoring-leads-yachting, relancer-client-charter
 date: 2026-12-20
+summary: Faites arriver toutes les demandes au même endroit, réclamez tout de suite les dates, la zone, le nombre d'invités et le budget, puis appelez d'abord les demandes complètes.
 ---
-Pendant la saison, les demandes de charter arrivent à toute heure et par tous les canaux : formulaire du site, email direct, message WhatsApp, appel manqué, carte de visite récupérée sur un salon. Le risque n'est pas d'en refuser. C'est d'en **laisser passer** une parce qu'elle était noyée.
+Pendant la saison, les demandes de charter arrivent à toute heure et par tous les canaux : formulaire du site, email direct, message WhatsApp, appel manqué, carte de visite récupérée sur un salon. Le risque est d'en **laisser passer** une, noyée parmi les autres.
 
 ## 1. Un point d'entrée unique
 
@@ -22,7 +23,7 @@ Une demande exploitable contient en général :
 - le **budget** ou une fourchette ;
 - les besoins particuliers (équipage, activités, contraintes).
 
-Quand une information manque, la bonne réaction est une **question courte au client**, pas une supposition. Cette question peut partir automatiquement, avec votre ton, dès la réception de la demande.
+Quand une information manque, la bonne réaction est une **question courte au client**. Cette question peut partir automatiquement, avec votre ton, dès la réception de la demande.
 
 ## 3. Repérer les doublons
 
@@ -34,7 +35,7 @@ Dans le yachting, la rapidité de la première réponse compte. Un accusé de r�
 
 ## 5. Distinguer ce qui demande un appel de ce qui demande un email
 
-Une demande précise, avec dates, budget et groupe défini, mérite un appel rapide. Une demande vague peut recevoir une réponse écrite préparée. Ce tri, fait à la main, prend un temps considérable. C'est précisément ce que permet de faire un [score de priorité](/blog/scoring-leads-yachting/).
+Une demande précise, avec dates, budget et groupe défini, mérite un appel rapide. Une demande vague peut recevoir une réponse écrite préparée. Ce tri, fait à la main, prend un temps considérable. Un [score de priorité](/blog/scoring-leads-yachting/) s'en charge.
 
 ## Exemple illustratif
 
@@ -42,4 +43,4 @@ Imaginons un matin de saison : douze nouvelles demandes. Trois contiennent dates
 
 ## Ce que l'automatisation change
 
-Elle ne remplace pas le broker. Elle s'occupe de la réception, du classement, des questions de complément et des brouillons. Le temps gagné est consacré à ce qui ne s'automatise pas : écouter le client et construire la bonne proposition.
+L'automatisation s'occupe de la réception, du classement, des questions de complément et des brouillons. Vos brokers gardent leur temps pour écouter le client et construire la proposition.

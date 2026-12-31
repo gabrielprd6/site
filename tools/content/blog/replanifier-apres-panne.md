@@ -5,10 +5,11 @@ segment: industrie
 hub: /industrie/
 related: planning-atelier-faux, planifier-atelier-excel, ordonnancement-ou-planification
 date: 2026-12-18
+summary: Notez l'heure réelle de l'arrêt et une fin estimée, figez ce qui est lancé, listez les OF touchés en cascade, comparez les options, puis publiez une seule version du planning.
 ---
-10 h 05. Le tour 2 s'arrête. Le technicien de maintenance parle d'une pièce à commander, retour prévu jeudi après-midi. Dans l'atelier, tout le monde sait que le planning de la semaine vient de devenir faux. La question est : qu'est-ce qu'on recalcule, et dans quel ordre ?
+Il est 10 h 05 et le tour 2 s'arrête. Le technicien de maintenance parle d'une pièce à commander, retour prévu jeudi après-midi. Dans l'atelier, tout le monde sait que le planning de la semaine vient de devenir faux. Vous devez décider quoi recalculer, et dans quel ordre.
 
-Replanifier après une panne est l'exercice le plus fréquent et le plus stressant pour un planificateur. Voici une méthode pour le faire proprement, avec ou sans outil.
+Replanifier après une panne est l'exercice le plus fréquent et le plus stressant pour un planificateur. La méthode qui suit fonctionne avec ou sans outil.
 
 ## 1. Qualifier la panne avant de toucher au planning
 
@@ -22,7 +23,7 @@ Si la durée est inconnue, on fait une hypothèse et on la note comme telle. Un 
 
 ## 2. Figer ce qui est déjà engagé
 
-C'est l'étape qu'on oublie le plus souvent, et celle qui crée le plus de désordre. Tout ce qui est **en cours ou déjà lancé** doit rester en place :
+On oublie souvent cette étape, et le désordre vient de là. Tout ce qui est **en cours ou déjà lancé** doit rester en place :
 
 - l'opération en cours sur les autres machines ;
 - les OF dont la matière est déjà débitée ou préparée ;
@@ -39,7 +40,7 @@ La panne touche d'abord les opérations prévues sur la machine arrêtée. Mais 
 - **les machines de repli** : si une autre machine peut faire le travail, sa propre file va s'allonger et décaler d'autres OF ;
 - **les ressources partagées** : un régleur mobilisé pour basculer une série sur une machine de repli n'est plus disponible ailleurs.
 
-C'est ici que le calcul à la main devient difficile. Une panne de deux jours sur une machine peut toucher une dizaine d'OF en cascade. Il faut voir l'impact complet **avant** de décider, sinon on découvre les conséquences au fil de la semaine.
+Le calcul à la main devient alors difficile. Une panne de deux jours sur une machine peut toucher une dizaine d'OF en cascade. Il faut voir l'impact complet **avant** de décider, sinon on découvre les conséquences au fil de la semaine.
 
 ## 4. Chercher les options, puis les comparer
 
@@ -66,7 +67,7 @@ En pratique :
 
 ## 6. Expliquer les retards qui restent
 
-Certains retards sont inévitables. Ce qui compte alors, c'est de pouvoir dire **pourquoi** : « l'OF 2250 part vendredi au lieu de mercredi parce que le tour 2 est arrêté jusqu'à jeudi et que la machine de repli est saturée ». Une explication claire évite les tensions avec le client et aide à décider s'il faut accélérer la réparation.
+Pour les retards inévitables, dites **pourquoi** : « l'OF 2250 part vendredi au lieu de mercredi parce que le tour 2 est arrêté jusqu'à jeudi et que la machine de repli est saturée ». Une explication claire évite les tensions avec le client et aide à décider s'il faut accélérer la réparation.
 
 ## Ce qui rend la replanification lente
 

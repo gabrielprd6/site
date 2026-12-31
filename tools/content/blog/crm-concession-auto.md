@@ -3,8 +3,9 @@ title: Automatiser le CRM d'une concession automobile
 description: CRM de concession automobile et automatisation : fiches à jour, suivi des leads, relances et commissions. Comment compléter votre logiciel sans le remplacer.
 segment: auto
 related: leads-concession-automobile, relances-concession-auto, bonnes-affaires-vehicules-occasion
+summary: Gardez votre DMS et votre CRM, et reliez-les : les demandes créent les fiches, les échanges remontent, les rappels se programment. Le premier flux à brancher est l'arrivée des demandes.
 ---
-Dans une concession, les informations sur un client sont dispersées : un mail chez un vendeur, un appel noté sur un post-it, un devis dans le logiciel de gestion, un essai dans l'agenda. L'**automatisation du CRM d'une concession automobile** remet ces éléments au même endroit, sans demander plus de saisie à l'équipe.
+Dans votre concession, le mail d'un client est chez un vendeur, son appel sur un post-it, son devis dans le logiciel de gestion et son essai dans l'agenda. L'**automatisation du CRM d'une concession automobile** remet ces éléments au même endroit, sans demander plus de saisie à l'équipe.
 
 ## Ce que le CRM doit contenir
 
@@ -41,12 +42,12 @@ Voir [l'automatisation du reporting](/blog/automatiser-reporting/). Les règles 
 
 ## Premier chantier conseillé
 
-Commencez par **un seul flux**, en général l'arrivée des demandes (site, plateformes, téléphone) vers le CRM, avec accusé de réception. C'est le plus visible et le plus rentable. Étendez ensuite aux [relances](/blog/relances-concession-auto/) et au reporting.
+Commencez par **un seul flux**, en général l'arrivée des demandes (site, plateformes, téléphone) vers le CRM, avec accusé de réception. Vous en verrez l'effet dès les premiers jours. Étendez ensuite aux [relances](/blog/relances-concession-auto/) et au reporting.
 
 ## Les points de vigilance
 
 - **Qualité des données** : un CRM mal renseigné au départ doit d'abord être nettoyé.
-- **Adhésion de l'équipe** : les vendeurs doivent y voir un gain, pas un contrôle.
+- **Adhésion de l'équipe** : les vendeurs doivent y voir un gain de temps, sinon ils le vivront comme un contrôle.
 - **RGPD** : consentement, durée de conservation, droit d'accès : voir [l'IA et le RGPD en entreprise](/blog/ia-rgpd-entreprise/).
 
 Pour aller plus loin : page [concessions automobiles](/concessions-automobiles/) ou [audit gratuit](/audit-gratuit/).

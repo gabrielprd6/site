@@ -3,8 +3,9 @@ title: Trouver les bonnes affaires de véhicules d'occasion
 description: Comment un professionnel trouve les bonnes affaires de véhicules d'occasion : critères, comparaison au marché, alertes et outils d'achat pour marchands.
 segment: auto
 related: veille-annonces-vehicules, leads-concession-automobile, crm-concession-auto
+summary: Une bonne affaire laisse une marge après remise en état et frais. Une veille qui compare chaque annonce au marché vous prévient assez tôt pour appeler avant les autres acheteurs.
 ---
-Pour un concessionnaire ou un marchand, la marge se fait à l'achat. Savoir **trouver les bonnes affaires de véhicules d'occasion en professionnel** relève autant de la méthode que du flair : il faut voir les annonces avant les autres et savoir vite si le prix est intéressant.
+Si vous êtes concessionnaire ou marchand, votre marge se joue à l'achat. Savoir **trouver les bonnes affaires de véhicules d'occasion en professionnel** demande de voir les annonces avant vos concurrents et de juger le prix en quelques minutes.
 
 ## Ce qui fait une bonne affaire
 
@@ -30,17 +31,17 @@ Un bon dispositif de veille combine quatre briques :
 3. **Une comparaison au marché** : chaque annonce est rapprochée d'annonces similaires ou de votre historique d'achats, pour estimer l'écart.
 4. **Des alertes** : les annonces qui passent vos filtres arrivent immédiatement par mail ou message, avec les éléments clés.
 
-L'acheteur n'a plus qu'à décider d'appeler ou non. L'outil ne remplace pas son expertise : il fait en sorte qu'il la consacre aux bons véhicules.
+L'acheteur n'a plus qu'à décider d'appeler ou non. Son expertise reste décisive, et il la consacre aux bons véhicules.
 
 ## Les limites à connaître
 
 - **Une annonce n'est pas un véhicule** : état, historique, entretien restent à vérifier.
-- **Une estimation est une indication**, pas une vérité. Elle dépend de la qualité des données.
+- **Une estimation reste une indication.** Elle dépend de la qualité des données.
 - **Les conditions d'utilisation** des plateformes encadrent la collecte automatique de leurs données. Il faut privilégier les moyens autorisés.
 
 ## Mesurer le résultat
 
-Suivez le délai entre la publication d'une annonce et votre premier appel, le nombre de véhicules achetés grâce à l'alerte, et la marge moyenne. Ce sont des indicateurs concrets.
+Suivez le délai entre la publication d'une annonce et votre premier appel, le nombre de véhicules achetés grâce à l'alerte, et la marge moyenne. Ces trois chiffres vous disent si l'alerte vous fait acheter mieux.
 
 ## Aller plus loin
 

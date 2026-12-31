@@ -5,21 +5,22 @@ segment: industrie
 hub: /industrie/
 related: ordonnancement-ou-planification, replanifier-apres-panne, planning-atelier-faux
 date: 2026-12-18
+summary: Excel suffit pour quelques machines, des séries longues et peu d'aléas. Quand refaire le planning après une panne prend des heures, le fichier a atteint sa limite.
 ---
 Dans une grande partie des PME industrielles, le planning d'atelier vit dans un fichier Excel. Un onglet par semaine, une ligne par machine, des cellules colorées pour les OF, quelques formules pour la charge. Il a été construit par quelqu'un qui connaît l'atelier par cœur, et il fonctionne.
 
-Jusqu'au jour où il ne fonctionne plus. Pas d'un coup : petit à petit, à mesure que l'atelier grossit, que les références se multiplient et que les clients raccourcissent les délais. Voici comment repérer ce moment, et quoi faire.
+Puis il lâche, petit à petit, à mesure que l'atelier grossit, que les références se multiplient et que les clients raccourcissent les délais. Vous trouverez ci-dessous les signes à repérer et la marche à suivre.
 
 ## Ce qu'Excel fait très bien
 
-Il faut commencer par là, parce que le tableur a de vraies qualités pour planifier un atelier :
+Le tableur a de vraies qualités pour planifier un atelier :
 
-- **Tout le monde sait s'en servir.** Pas de formation, pas de licence à négocier.
+- **Tout le monde sait s'en servir.** Vous n'avez ni formation à prévoir ni licence à négocier.
 - **Il s'adapte à tout.** Une nouvelle machine, une règle maison, une couleur pour les urgences : on l'ajoute en deux minutes.
 - **Il donne une vue d'ensemble.** Une semaine d'atelier tient sur un écran.
 - **Il est à vous.** Aucun éditeur ne décide de ce qu'il affiche.
 
-Pour un atelier de quelques machines, avec des séries longues et peu d'aléas, ça suffit largement. Le problème n'est pas Excel. Le problème est ce qu'on lui demande quand l'atelier se complique.
+Pour un atelier de quelques machines, avec des séries longues et peu d'aléas, ça suffit. Vous pouvez même gagner du temps en [automatisant une partie du fichier](/blog/automatiser-excel/). Les ennuis commencent quand l'atelier se complique et qu'on lui en demande plus.
 
 ## Ce qu'Excel ne fait pas
 
@@ -33,11 +34,11 @@ Concrètement, Excel ne sait pas :
 - regrouper les OF pour limiter les réglages ;
 - recalculer la suite quand une machine tombe en panne.
 
-Tout ça, le planificateur le fait de tête. Et il le fait bien, tant que le nombre de combinaisons reste raisonnable.
+Votre planificateur fait tout cela de tête, et bien, tant que le nombre de combinaisons reste raisonnable.
 
 ## Les signes que le fichier ne suffit plus
 
-Personne ne décide un matin que « le fichier ne marche plus ». On s'en rend compte à des signaux qui s'accumulent. Si vous en reconnaissez plusieurs, le tableur a atteint sa limite.
+Les signaux s'accumulent sans qu'on les remarque. Si vous en reconnaissez plusieurs, le tableur a atteint sa limite.
 
 **Refaire le planning prend des heures.** Après une panne ou une commande urgente, il faut déplacer des dizaines de cellules à la main, vérifier les enchaînements, prévenir l'atelier. Pendant ce temps, la production tourne sur l'ancienne version.
 
@@ -59,7 +60,7 @@ Le planificateur s'en sort avec des règles simples (« les urgences d'abord »,
 
 ## Sortir d'Excel sans tout jeter
 
-Sortir d'Excel ne veut pas dire perdre ce qui marche. Une transition raisonnable garde le meilleur du fichier :
+Vous pouvez quitter Excel en gardant ce qui marche dans le fichier :
 
 1. **Garder Excel comme source.** Vos fichiers contiennent un savoir précieux : temps de réglage, règles d'enchaînement, exceptions. Ils peuvent alimenter un outil de calcul au lieu d'être recopiés.
 2. **Écrire les règles qui sont dans les têtes.** « Pas d'acier le vendredi sur cette machine », « ce poste ne tourne pas la nuit ». Les formuler en phrases simples, et les faire valider par la personne qui les connaît.

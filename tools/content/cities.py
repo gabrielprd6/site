@@ -42,7 +42,7 @@ CITIES = [
         "slug": "paris", "name": "Paris", "priority": "Moyenne",
         "context": "Paris et l'Île-de-France concentrent sièges sociaux, cabinets de conseil et de recrutement, agences immobilières "
                    "et un très grand nombre de PME de services. La concurrence y est forte et les équipes sont sollicitées de toutes parts : "
-                   "répondre vite et ne rien laisser tomber fait la différence.",
+                   "répondre vite et ne rien laisser tomber vous distingue.",
         "priorities": ["Réponse immédiate et qualification des demandes entrantes",
                        "Relances clients et suivi des paiements",
                        "Mise à jour automatique du CRM",
@@ -61,7 +61,7 @@ CITIES = [
     {
         "slug": "lyon", "name": "Lyon", "priority": "Moyenne",
         "context": "Lyon et sa métropole réunissent industrie, santé, numérique, logistique et services, avec un tissu de PME très diversifié. "
-                   "Cette diversité est un atout : chaque entreprise a ses propres outils, et l'enjeu est de les faire communiquer plutôt que d'en changer.",
+                   "Chaque entreprise a ses propres outils, et nous les faisons communiquer au lieu de les remplacer.",
         "priorities": ["Liaison entre outils métier, CRM et facturation",
                        "Suivi des commandes et des délais",
                        "Relances clients et recouvrement",
@@ -81,7 +81,7 @@ CITIES = [
         "slug": "marseille", "name": "Marseille", "priority": "Moyenne",
         "context": "Marseille et la région Provence-Alpes-Côte d'Azur s'appuient sur le port, la logistique, le commerce, le tourisme "
                    "et un marché immobilier actif. Beaucoup d'entreprises y sont de petite taille et débordées par l'administratif : "
-                   "c'est précisément là que l'automatisation rend du temps.",
+                   "l'automatisation y rend des heures.",
         "priorities": ["Devis, bons de commande et facturation",
                        "Relances clients et suivi des paiements",
                        "Gestion des demandes entrantes (téléphone, mail, formulaire)",
@@ -100,8 +100,8 @@ CITIES = [
     {
         "slug": "bordeaux", "name": "Bordeaux", "priority": "Moyenne",
         "context": "Bordeaux et sa métropole combinent négoce et viticulture, aéronautique et défense, numérique, tourisme et forte attractivité résidentielle. "
-                   "Le négoce comme les services reposent sur des relations clients à entretenir et des documents à produire : "
-                   "deux terrains favorables à l'automatisation.",
+                   "Le négoce comme les services demandent de suivre des clients et de produire des documents."
+                   "ce que l'automatisation prend bien en charge.",
         "priorities": ["Suivi des commandes et des relations clients",
                        "Génération de devis et de documents",
                        "Relances et suivi des paiements",
@@ -130,14 +130,14 @@ CITIES = [
             "immo": "Agences et chasseurs : veille d'annonces, qualification des contacts, rédaction assistée.",
         },
         "faq": [("Notre équipe utilise déjà beaucoup d'outils en ligne : est-ce un avantage ?",
-                 "Oui. Plus vos outils exposent d'API ou d'intégrations, plus on peut les relier simplement avec Make ou n8n."),
+                 "Oui. Plus vos outils exposent d'API ou d'intégrations, plus on peut les relier avec Make ou n8n."),
                 ("Intervenez-vous sur place à Nantes ?", REMOTE)],
         "nearby": ["bordeaux", "paris", "lyon"],
     },
     {
         "slug": "lille", "name": "Lille", "priority": "Moyenne",
         "context": "Lille et les Hauts-de-France sont un carrefour de la distribution, du commerce en ligne, de la logistique et des services, au contact de la Belgique. "
-                   "Ces activités génèrent un grand volume de commandes, de demandes et de relances : c'est un terrain idéal pour automatiser le répétitif.",
+                   "Ces activités génèrent un grand volume de commandes, de demandes et de relances : une bonne part se répète et peut être automatisée.",
         "priorities": ["Traitement des commandes et des demandes clients",
                        "Suivi des livraisons et notifications",
                        "Relances et facturation",
@@ -148,14 +148,14 @@ CITIES = [
             "immo": "Agences de la métropole : veille d'annonces, qualification des acquéreurs, suivi des vendeurs.",
         },
         "faq": [("Pouvez-vous gérer un gros volume de demandes ou de commandes ?",
-                 "Oui, c'est justement là que l'automatisation rapporte le plus. On dimensionne les scénarios selon le volume, et on prévoit des alertes en cas d'anomalie."),
+                 "Oui, l'automatisation rapporte le plus dans ce cas. On dimensionne les scénarios selon le volume, et on prévoit des alertes en cas d'anomalie."),
                 ("Intervenez-vous sur place à Lille ?", REMOTE)],
         "nearby": ["paris", "strasbourg", "nantes"],
     },
     {
         "slug": "nice", "name": "Nice", "priority": "Moyenne",
         "context": "Nice et la Côte d'Azur vivent du tourisme, des services haut de gamme, de l'immobilier et, à proximité, du pôle technologique de Sophia Antipolis. "
-                   "Une clientèle exigeante, souvent internationale, attend des réponses rapides et soignées : l'automatisation y sert avant tout la réactivité.",
+                   "Une clientèle exigeante, souvent internationale, attend des réponses rapides et soignées : l'automatisation vous aide d'abord à répondre vite.",
         "priorities": ["Réponse immédiate aux demandes, y compris hors horaires",
                        "Premiers messages en plusieurs langues, relus par vos équipes",
                        "Suivi de la relation client et relances",
@@ -173,7 +173,7 @@ CITIES = [
     {
         "slug": "montpellier", "name": "Montpellier", "priority": "Moyenne",
         "context": "Montpellier est une métropole jeune et en croissance, avec un écosystème numérique et santé actif, de grandes universités et un marché immobilier dynamique. "
-                   "Beaucoup de petites structures y grandissent vite, et l'administratif devient le goulot d'étranglement : on le traite avant qu'il ne freine la croissance.",
+                   "Beaucoup de petites structures y grandissent vite, et l'administratif devient le goulot d'étranglement : il vaut mieux s'en occuper avant qu'il vous freine.",
         "priorities": ["Structurer les processus d'une entreprise en croissance",
                        "Automatiser l'accueil et le suivi des clients",
                        "Facturation et relances",
@@ -184,7 +184,7 @@ CITIES = [
             "immo": "Un marché dynamique : veille d'annonces, qualification des contacts, aide à l'estimation.",
         },
         "faq": [("Quand faut-il automatiser, pour une entreprise qui grandit vite ?",
-                 "Dès que les mêmes tâches reviennent chaque semaine. Automatiser tôt évite de recruter pour de l'administratif et garde les process propres."),
+                 "Dès que les mêmes tâches reviennent chaque semaine. En automatisant tôt, vous évitez de recruter pour de l'administratif et vos processus restent clairs."),
                 ("Intervenez-vous sur place à Montpellier ?", REMOTE)],
         "nearby": ["toulouse", "marseille", "nice"],
     },
@@ -217,7 +217,7 @@ LOCAL = {
                    ["Qualification des demandes de devis", "Réponse aux questions de suivi de commande", "Escalade vers l'expert concerné"]),
     },
     "paris": {
-        "ia": ("À Paris, la sollicitation permanente est le vrai problème : emails, appels, messages. L'IA aide à trier, à résumer et à préparer des premières réponses, pour que les équipes traitent d'abord ce qui compte.",
+        "ia": ("À Paris, vos équipes sont sollicitées sans pause par les emails, les appels et les messages. L'IA aide à trier, à résumer et à préparer des premières réponses, pour que les équipes traitent d'abord ce qui compte.",
                ["Tri et résumé des emails entrants", "Premières réponses relues avant envoi", "Synthèse de réunions et d'appels"]),
         "agents": ("Sur un marché où le client compare vite, un agent IA répond en quelques secondes, à toute heure, et qualifie la demande avant de la transmettre au bon interlocuteur.",
                    ["Réponse immédiate aux demandes entrantes", "Qualification : budget, urgence, besoin", "Transmission avec une fiche déjà remplie"]),
@@ -229,7 +229,7 @@ LOCAL = {
                    ["Consultation de plusieurs outils pour répondre", "Création de tâches dans le bon logiciel", "Suivi des demandes jusqu'à leur clôture"]),
     },
     "marseille": {
-        "ia": ("Pour les petites structures débordées, l'IA doit rester simple : rédiger un premier jet de devis ou de réponse, résumer un échange, trier le courrier. Pas de projet lourd, un usage à la fois.",
+        "ia": ("Pour les petites structures débordées, l'IA doit rester simple : rédiger un premier jet de devis ou de réponse, résumer un échange, trier le courrier. Commencez par un seul usage.",
                ["Premier jet de devis et de réponses", "Tri du courrier et des demandes", "Résumé des échanges avec un client"]),
         "agents": ("Un agent IA tient le standard numérique : il répond aux demandes de renseignements, prend les coordonnées et fixe un rendez-vous, pendant que l'équipe est sur le terrain.",
                    ["Réponse aux demandes de renseignements", "Prise de coordonnées et de rendez-vous", "Relais vers un humain pour les cas particuliers"]),

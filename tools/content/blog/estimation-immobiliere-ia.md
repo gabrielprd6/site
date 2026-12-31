@@ -3,13 +3,16 @@ title: Automatiser l'estimation d'un bien immobilier avec l'IA
 description: Estimation immobilière assistée par IA : données de marché, comparables, fourchette indicative. Ce que l'IA fait, ce qui reste à l'agent, et les limites.
 segment: immo
 related: veille-annonces-immobilieres, annonces-immobilieres-ia, leads-immobilier
+summary: L'IA rassemble les ventes comparables et prépare le dossier. L'agent visite, ajuste et donne son avis : la fourchette calculée reste une indication.
+sources: data.gouv.fr, demandes de valeurs foncières | https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres
+sources_date: 2026-12-29
 ---
-Estimer un bien demande de rassembler des ventes comparables, d'ajuster selon les caractéristiques et de se faire un avis. C'est du temps, et il faut le répéter à chaque demande. **Automatiser l'estimation d'un bien immobilier avec l'IA** accélère la préparation, sans prétendre remplacer l'expertise de l'agent.
+Pour estimer un bien, vous rassemblez des ventes comparables, ajustez selon les caractéristiques et vous faites un avis, à chaque demande. **Automatiser l'estimation d'un bien immobilier avec l'IA** accélère la préparation. L'avis reste le vôtre.
 
 ## Ce qui peut être automatisé
 
 1. **La collecte des données du bien** : adresse, surface, nombre de pièces, étage, état, extérieur, diagnostics, renseignés par un formulaire ou récupérés depuis la fiche CRM.
-2. **La recherche de comparables** : ventes récentes à proximité, via les données publiques de valeurs foncières, vos propres ventes et les annonces actuelles.
+2. **La recherche de comparables** : ventes récentes à proximité, via les [demandes de valeurs foncières](https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres) publiées par l'administration, vos propres ventes et les annonces actuelles. Ce fichier public couvre les cinq dernières années, sauf en Alsace, en Moselle et à Mayotte.
 3. **Le calcul d'une fourchette indicative**, à partir des prix au mètre carré observés et des ajustements prévus par vos règles.
 4. **La préparation d'un dossier** : synthèse des comparables, cartes, tendances du quartier.
 5. **La rédaction d'un projet de rapport**, que l'agent complète.
@@ -23,7 +26,7 @@ L'IA est surtout utile pour :
 - **résumer** les éléments d'un dossier ;
 - **rédiger** les parties explicatives d'un rapport.
 
-Le calcul de la valeur reste appuyé sur des **données et des règles** que vous maîtrisez. Une IA qui « devine » un prix sans appui est dangereuse.
+Le calcul de la valeur reste appuyé sur des **données et des règles** que vous maîtrisez. Refusez un outil qui « devine » un prix sans appui.
 
 ## Ce que l'automatisation ne remplace pas
 
@@ -41,8 +44,8 @@ Une estimation automatique est un **point de départ**, jamais une valeur défin
 
 ## Points de vigilance
 
-- **Qualité des données** : des comparables anciens ou mal localisés faussent le résultat.
+- **Qualité des données** : des comparables anciens ou mal localisés faussent le résultat. Le fichier public est mis à jour deux fois par an, en avril et en octobre : les ventes récentes n'y sont pas encore.
 - **Transparence** : indiquer sur quoi repose l'estimation.
 - **Données personnelles** : l'adresse et la situation d'un vendeur sont des données personnelles, à traiter avec les précautions du RGPD.
 
-Pour la mise en œuvre dans votre agence, voir la page [immobilier](/immobilier/) et demandez l'[audit gratuit](/audit-gratuit/).
+Pour la mise en œuvre dans votre agence, voir la page [agents IA](/agents-ia/) et demandez l'[audit gratuit](/audit-gratuit/).

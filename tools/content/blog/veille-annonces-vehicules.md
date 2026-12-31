@@ -3,8 +3,9 @@ title: Veille automatique des annonces de véhicules d'occasion
 description: Veille d'annonces de véhicules d'occasion automatique : alertes, flux, API ou scraping ? Les options pour un professionnel et leurs limites juridiques.
 segment: auto
 related: bonnes-affaires-vehicules-occasion, leads-concession-automobile, crm-concession-auto
+summary: Partez des alertes email et des flux que les plateformes autorisent, puis ajoutez le filtrage et la comparaison de prix. Le scraping est fragile et risqué en droit.
 ---
-Parcourir chaque matin plusieurs sites d'annonces pour repérer les véhicules intéressants est long et répétitif. Une **veille d'annonces de véhicules d'occasion automatique** fait ce travail en continu, selon vos critères, et ne vous dérange que pour ce qui compte.
+Vous parcourez chaque matin plusieurs sites d'annonces pour repérer les véhicules intéressants. Une **veille d'annonces de véhicules d'occasion automatique** fait ce travail en continu, selon vos critères, et ne vous prévient que pour les annonces retenues.
 
 ## Comment fonctionne une veille automatique
 
@@ -47,6 +48,6 @@ On bâtit ensuite l'intelligence autour : filtrage, comparaison, alertes, histor
 
 Une veille simple s'établit en peu de temps avec [Make ou n8n](/automatisation-make-n8n/). On affine ensuite les critères avec vos acheteurs, en quelques semaines, selon les résultats. Pour la transformer en vraie aide à la décision, voir [comment trouver les bonnes affaires](/blog/bonnes-affaires-vehicules-occasion/).
 
-## Pour y voir clair
+## Étudier votre cas
 
 Nous détaillons notre approche pour les professionnels de l'automobile sur la page [concessions automobiles](/concessions-automobiles/). Pour étudier votre cas : [audit gratuit](/audit-gratuit/).

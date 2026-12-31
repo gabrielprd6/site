@@ -1,282 +1,286 @@
 {
  "/": {
-  "date": "2026-12-20",
-  "hash": "bc7063ca9edb0454"
+  "date": "2026-12-31",
+  "hash": "4e93c0772dd4a372"
  },
  "/a-propos/notre-equipe/": {
-  "date": "2026-12-20",
-  "hash": "9cdc1fcb2c64d61a"
+  "date": "2026-12-29",
+  "hash": "396ca69737c4da33"
  },
  "/agents-ia/": {
-  "date": "2026-12-18",
-  "hash": "014a430dbeb2e432"
+  "date": "2026-12-29",
+  "hash": "5b00ed0d3a4f4aa1"
  },
  "/audit-gratuit/": {
-  "date": "2026-12-18",
-  "hash": "39f78506ff35ffd5"
+  "date": "2026-12-29",
+  "hash": "d384c45b92528a3e"
  },
  "/automatisation-make-n8n/": {
-  "date": "2026-12-18",
-  "hash": "e44dedd9ab322abe"
+  "date": "2026-12-31",
+  "hash": "56d7fd86ff29abd9"
  },
  "/automatisation-pme-bordeaux/": {
-  "date": "2026-12-18",
-  "hash": "bd861b008a0843db"
+  "date": "2026-12-29",
+  "hash": "de58e9a27875e6bc"
  },
  "/automatisation-pme-lille/": {
-  "date": "2026-12-18",
-  "hash": "0c3be0fa24ab4b65"
+  "date": "2026-12-29",
+  "hash": "fd7623960a752910"
  },
  "/automatisation-pme-lyon/": {
-  "date": "2026-12-18",
-  "hash": "4fa8ea99691d5e85"
+  "date": "2026-12-29",
+  "hash": "d460144d22cb4b77"
  },
  "/automatisation-pme-marseille/": {
-  "date": "2026-12-18",
-  "hash": "73b0be77e82fa65a"
+  "date": "2026-12-29",
+  "hash": "ed71c0b47de9a60d"
  },
  "/automatisation-pme-montpellier/": {
-  "date": "2026-12-18",
-  "hash": "0d409ff0fe6945da"
+  "date": "2026-12-29",
+  "hash": "c7c71067afd31f17"
  },
  "/automatisation-pme-nantes/": {
-  "date": "2026-12-18",
-  "hash": "9a848fa54d5ffb51"
+  "date": "2026-12-29",
+  "hash": "da11dd4606a93c6b"
  },
  "/automatisation-pme-nice/": {
-  "date": "2026-12-18",
-  "hash": "7b3ffa2acd0316f8"
+  "date": "2026-12-29",
+  "hash": "5825082c7a839983"
  },
  "/automatisation-pme-paris/": {
-  "date": "2026-12-18",
-  "hash": "19a7dd63a84175b9"
+  "date": "2026-12-29",
+  "hash": "692dc572ca5e2044"
  },
  "/automatisation-pme-strasbourg/": {
-  "date": "2026-12-18",
-  "hash": "e360e3c5ddd44f94"
+  "date": "2026-12-29",
+  "hash": "fa6d564033e97f34"
  },
  "/automatisation-pme/": {
-  "date": "2026-12-18",
-  "hash": "1a2df2e0544ca121"
+  "date": "2026-12-31",
+  "hash": "5c2505f099567b8c"
  },
  "/automatisation-toulouse/": {
-  "date": "2026-12-18",
-  "hash": "bc77bcfaed041e02"
+  "date": "2026-12-31",
+  "hash": "7479fb9fb76d3d3d"
  },
  "/blog/": {
-  "date": "2026-12-20",
-  "hash": "7bb5040f95f6f91f"
+  "date": "2026-12-31",
+  "hash": "02f4acaeaa9954a7"
  },
  "/blog/annonces-immobilieres-ia/": {
-  "date": "2026-12-20",
-  "hash": "835cae6c66faea1c"
+  "date": "2026-12-31",
+  "hash": "eccb4b2d2c8495de"
  },
  "/blog/automatisation-ats/": {
-  "date": "2026-12-20",
-  "hash": "7eeb742c5db4c4b8"
+  "date": "2026-12-31",
+  "hash": "8d4d4982f776b1ce"
  },
  "/blog/automatisation-crm/": {
-  "date": "2026-12-20",
-  "hash": "29f14fb0f6862a68"
+  "date": "2026-12-31",
+  "hash": "db5fd19cee677f18"
  },
  "/blog/automatisation-emails/": {
-  "date": "2026-12-20",
-  "hash": "9fd8eeb42bb13e5c"
+  "date": "2026-12-31",
+  "hash": "bcac326919bcbd15"
  },
  "/blog/automatiser-devis-factures/": {
-  "date": "2026-12-20",
-  "hash": "fadec18775946d07"
+  "date": "2026-12-31",
+  "hash": "36761aa9e28b1d10"
+ },
+ "/blog/automatiser-excel/": {
+  "date": "2026-12-31",
+  "hash": "23c1ee6aa9392165"
  },
  "/blog/automatiser-prospection/": {
-  "date": "2026-12-20",
-  "hash": "a7c9afe834c241bb"
+  "date": "2026-12-31",
+  "hash": "f35f44b2dc4b3ebd"
  },
  "/blog/automatiser-relances-candidats/": {
-  "date": "2026-12-20",
-  "hash": "03eb47a740c65610"
+  "date": "2026-12-31",
+  "hash": "efb3dba063eecba8"
  },
  "/blog/automatiser-relances-clients/": {
-  "date": "2026-12-20",
-  "hash": "ffe38de961ee041f"
+  "date": "2026-12-31",
+  "hash": "d47093737ef837d9"
  },
  "/blog/automatiser-reporting/": {
-  "date": "2026-12-20",
-  "hash": "4f4aa25c171c91ba"
+  "date": "2026-12-31",
+  "hash": "8e8640bb0fde2785"
  },
  "/blog/automatiser-taches-administratives/": {
-  "date": "2026-12-20",
-  "hash": "aab1fb4af785cc3b"
+  "date": "2026-12-31",
+  "hash": "9803058277d87514"
  },
  "/blog/bonnes-affaires-vehicules-occasion/": {
-  "date": "2026-12-20",
-  "hash": "b54b52b95dfcf27d"
+  "date": "2026-12-31",
+  "hash": "9946c17267f98c0e"
  },
  "/blog/comment-automatiser-une-pme/": {
-  "date": "2026-12-20",
-  "hash": "bad665d97690eebb"
+  "date": "2026-12-31",
+  "hash": "52a4d8f6ad2a4f1f"
  },
  "/blog/crm-concession-auto/": {
-  "date": "2026-12-20",
-  "hash": "ed369c50b728d562"
+  "date": "2026-12-31",
+  "hash": "ceb6749d7eced207"
  },
  "/blog/crm-courtier-yachting/": {
-  "date": "2026-12-20",
-  "hash": "ec1d59f48fab98e2"
+  "date": "2026-12-29",
+  "hash": "b584ad7a41ea9e71"
  },
  "/blog/crm-immobilier/": {
-  "date": "2026-12-20",
-  "hash": "82613eae96ef4403"
+  "date": "2026-12-31",
+  "hash": "37e0d6a86cb0b0bd"
  },
  "/blog/double-saisie-ats/": {
-  "date": "2026-12-20",
-  "hash": "0b4b8f249d93e43f"
+  "date": "2026-12-31",
+  "hash": "c58fbe7e7c72998a"
  },
  "/blog/estimation-immobiliere-ia/": {
-  "date": "2026-12-20",
-  "hash": "467feb51a0be223f"
+  "date": "2026-12-31",
+  "hash": "5c5af91c88ac69db"
  },
  "/blog/exemples-automatisation-pme/": {
-  "date": "2026-12-20",
-  "hash": "4902a2f9b31ecdc7"
+  "date": "2026-12-31",
+  "hash": "7be5ee99968e05d0"
  },
  "/blog/facturation-cabinet-recrutement/": {
-  "date": "2026-12-20",
-  "hash": "3cdfbaf8db00730d"
+  "date": "2026-12-31",
+  "hash": "70519555a14a9253"
  },
  "/blog/fiche-google-entreprise/": {
-  "date": "2026-12-20",
-  "hash": "af72efb454d27e4d"
+  "date": "2026-12-31",
+  "hash": "b191d23b9720410d"
  },
  "/blog/gerer-demandes-charter/": {
-  "date": "2026-12-20",
-  "hash": "fd31922e6d1c58a2"
+  "date": "2026-12-29",
+  "hash": "008fa2da11c574cd"
  },
  "/blog/ia-comptes-rendus/": {
-  "date": "2026-12-20",
-  "hash": "3764e24afa2e66d9"
+  "date": "2026-12-31",
+  "hash": "b750316dbd0b60b1"
  },
  "/blog/ia-planning-atelier/": {
-  "date": "2026-12-18",
-  "hash": "56dcee715a267f89"
+  "date": "2026-12-31",
+  "hash": "4a2ca037a8500d41"
  },
  "/blog/ia-recrutement-rgpd/": {
-  "date": "2026-12-20",
-  "hash": "49a6953d83e99fcc"
+  "date": "2026-12-31",
+  "hash": "64e8f105e5eda7c5"
  },
  "/blog/ia-rgpd-entreprise/": {
-  "date": "2026-12-20",
-  "hash": "e7c49400fba9bf58"
+  "date": "2026-12-31",
+  "hash": "c0217596e79380f0"
  },
  "/blog/leads-concession-automobile/": {
-  "date": "2026-12-20",
-  "hash": "5e9ec1098cf72216"
+  "date": "2026-12-31",
+  "hash": "2f33303ad3dbceb7"
  },
  "/blog/leads-immobilier/": {
-  "date": "2026-12-20",
-  "hash": "cab1462c57d37350"
+  "date": "2026-12-31",
+  "hash": "e1e8b9fcd9552723"
  },
  "/blog/liste-du-jour-broker/": {
-  "date": "2026-12-20",
-  "hash": "f74b2c2bc86d8fb8"
+  "date": "2026-12-29",
+  "hash": "792e94565c0a0db9"
  },
  "/blog/make-vs-n8n-vs-zapier/": {
-  "date": "2026-12-20",
-  "hash": "7cb06d61fa066f94"
+  "date": "2026-12-31",
+  "hash": "08b810812aa9c565"
  },
  "/blog/ordonnancement-ou-planification/": {
-  "date": "2026-12-18",
-  "hash": "9aec382d5a010d56"
+  "date": "2026-12-31",
+  "hash": "0b9bdaa06c299bca"
  },
  "/blog/outils-automatisation-pme/": {
-  "date": "2026-12-20",
-  "hash": "a2715b70d9b877ef"
+  "date": "2026-12-31",
+  "hash": "2453dbaeda0bab7d"
  },
  "/blog/planification-entretiens/": {
-  "date": "2026-12-20",
-  "hash": "136b654a969c9a67"
+  "date": "2026-12-31",
+  "hash": "660fe1768581cf5c"
  },
  "/blog/planifier-atelier-excel/": {
-  "date": "2026-12-18",
-  "hash": "94a41da152f46707"
+  "date": "2026-12-31",
+  "hash": "668e1ceced380e77"
  },
  "/blog/planning-atelier-faux/": {
-  "date": "2026-12-18",
-  "hash": "721196a47ad9205c"
+  "date": "2026-12-29",
+  "hash": "a671e4cba171806f"
  },
  "/blog/prix-automatisation/": {
-  "date": "2026-12-20",
-  "hash": "3d35843921f0b809"
+  "date": "2026-12-31",
+  "hash": "25a0ee09972e6525"
  },
  "/blog/prospection-cabinet-recrutement/": {
-  "date": "2026-12-20",
-  "hash": "e97f267565d91053"
+  "date": "2026-12-31",
+  "hash": "32445d15a6c1cb7f"
  },
  "/blog/relancer-client-charter/": {
-  "date": "2026-12-20",
-  "hash": "9c41fb8f2d2e789d"
+  "date": "2026-12-29",
+  "hash": "6055a74fb0291300"
  },
  "/blog/relances-concession-auto/": {
-  "date": "2026-12-20",
-  "hash": "651d64c3f0d65b40"
+  "date": "2026-12-31",
+  "hash": "13124aadb497ceeb"
  },
  "/blog/relances-immobilier/": {
-  "date": "2026-12-20",
-  "hash": "e1b5e83a9da2e524"
+  "date": "2026-12-31",
+  "hash": "97e8ee6488d29c18"
  },
  "/blog/relier-demande-et-flotte-yachting/": {
-  "date": "2026-12-20",
-  "hash": "18bb7f9280a96980"
+  "date": "2026-12-29",
+  "hash": "2ca4085563a9bf46"
  },
  "/blog/replanifier-apres-panne/": {
-  "date": "2026-12-18",
-  "hash": "2312d618d7fdd875"
+  "date": "2026-12-31",
+  "hash": "3dfe68f9d7dfc55b"
  },
  "/blog/retrouver-anciens-candidats/": {
-  "date": "2026-12-20",
-  "hash": "42471b7beb990487"
+  "date": "2026-12-31",
+  "hash": "92c66f4cebbc01ca"
  },
  "/blog/scoring-leads-yachting/": {
-  "date": "2026-12-20",
-  "hash": "5172636d7a8b1ba1"
+  "date": "2026-12-29",
+  "hash": "b489b7b04c07d819"
  },
  "/blog/t4s-automatisation/": {
-  "date": "2026-12-20",
-  "hash": "c278054318294dea"
+  "date": "2026-12-31",
+  "hash": "ca7ced83c5f92503"
  },
  "/blog/veille-annonces-immobilieres/": {
-  "date": "2026-12-20",
-  "hash": "92b4a929fe297582"
+  "date": "2026-12-31",
+  "hash": "791654fb077f8269"
  },
  "/blog/veille-annonces-vehicules/": {
-  "date": "2026-12-20",
-  "hash": "e8f0f909ccc46f6f"
+  "date": "2026-12-31",
+  "hash": "9fe4e6dca1380621"
  },
  "/blog/whatsapp-clients-yachting/": {
-  "date": "2026-12-20",
-  "hash": "fa0ee6f373dbc304"
+  "date": "2026-12-29",
+  "hash": "c937d0202c017102"
  },
  "/concessions-automobiles/": {
-  "date": "2026-12-20",
-  "hash": "172e2da85028f678"
+  "date": "2026-12-29",
+  "hash": "b3451e5d655c0a45"
  },
  "/ia-pour-pme/": {
-  "date": "2026-12-18",
-  "hash": "67111c152db40111"
+  "date": "2026-12-29",
+  "hash": "1757e7a6c5c5e398"
  },
  "/industrie/": {
-  "date": "2026-12-20",
-  "hash": "3bce6468cfab4966"
+  "date": "2026-12-31",
+  "hash": "309bdbb0955b0580"
  },
  "/recrutement/": {
-  "date": "2026-12-18",
-  "hash": "923480f293fb57ef"
+  "date": "2026-12-29",
+  "hash": "7d4ea64bc8660951"
  },
  "/visibilite-web/": {
-  "date": "2026-12-18",
-  "hash": "2ddc7b9d31e46fea"
+  "date": "2026-12-29",
+  "hash": "32b29ec504cfb173"
  },
  "/yachting/": {
-  "date": "2026-12-20",
-  "hash": "ea6c047e93683e77"
+  "date": "2026-12-29",
+  "hash": "dede0cdb09e41da6"
  }
 }

@@ -6,16 +6,17 @@ segment: industrie
 hub: /industrie/
 related: ordonnancement-ou-planification, planning-atelier-faux, replanifier-apres-panne
 date: 2026-12-18
+summary: L'IA sait lire vos données et expliquer un planning. Confiez le calcul à un algorithme d'optimisation et la décision au planificateur.
 ---
-« Un planning d'atelier généré par l'IA » : la promesse revient souvent, et elle mérite qu'on s'y arrête. Les modèles de langage, ceux qui font fonctionner les assistants conversationnels, sont très bons pour certaines choses et franchement mauvais pour d'autres. Le planning d'atelier touche aux deux.
+On vous propose peut-être un « planning d'atelier généré par l'IA ». Les modèles de langage, ceux des assistants conversationnels, lisent et rédigent très bien mais calculent mal sous contraintes. Un planning demande les deux.
 
-Voici une grille simple pour savoir où l'IA a sa place dans la planification de production, et où elle n'en a pas.
+La grille ci-dessous montre où l'IA a sa place dans la planification de production, et où elle n'en a pas.
 
 ## Ce que l'IA fait bien
 
 ### Mettre les données en forme
 
-C'est son point fort. Dans un atelier, les données utiles à la planification sont dispersées et hétérogènes : exports de l'ERP, fichiers Excel construits au fil des années, notes libres, mails de fournisseurs. Une IA sait lire ces sources et les transformer en informations structurées : des machines, des opérateurs, des commandes, des matières, des gammes.
+Un modèle de langage excelle à cette tâche. Dans un atelier, les données utiles à la planification sont dispersées et hétérogènes : exports de l'ERP, fichiers Excel construits au fil des années, notes libres, mails de fournisseurs. Une IA sait lire ces sources et les transformer en informations structurées : des machines, des opérateurs, des commandes, des matières, des gammes.
 
 Elle sait aussi repérer ce qui manque ou ce qui semble incohérent : une gamme sans temps de réglage, une machine qui apparaît sous deux noms, une commande sans date.
 
@@ -35,9 +36,9 @@ Elle peut aussi poser les bonnes questions : « vous n'avez indiqué aucun temps
 
 ### Calculer le planning elle-même
 
-C'est le point essentiel. Un modèle de langage produit du texte plausible. Il ne vérifie pas que chaque opération respecte sa gamme, que chaque machine n'est occupée qu'une fois à la fois, que la matière est là avant le démarrage. Il peut produire un planning qui a l'air juste et qui contient une machine en double, une opération avant celle dont elle dépend, ou un opérateur à deux endroits.
+Un modèle de langage produit du texte plausible. Il ne vérifie pas que chaque opération respecte sa gamme, que chaque machine n'est occupée qu'une fois à la fois, que la matière est là avant le démarrage. Il peut produire un planning qui a l'air juste et qui contient une machine en double, une opération avant celle dont elle dépend, ou un opérateur à deux endroits.
 
-L'ordonnancement d'atelier est un problème de calcul sous contraintes. Il existe des **algorithmes d'optimisation** conçus pour ça : ils explorent les combinaisons possibles et respectent les contraintes par construction. Le planning doit venir d'un tel algorithme, pas d'une IA qui l'écrit. Pour comprendre la nature du problème, voir [ordonnancement ou planification : quelle différence ?](/blog/ordonnancement-ou-planification/).
+L'ordonnancement d'atelier est un problème de calcul sous contraintes. Il existe des **algorithmes d'optimisation** conçus pour ça : ils explorent les combinaisons possibles et respectent les contraintes par construction. Exigez que le planning vienne d'un tel algorithme. Pour comprendre la nature du problème, voir [ordonnancement ou planification : quelle différence ?](/blog/ordonnancement-ou-planification/).
 
 ### Décider à la place du planificateur
 
@@ -49,11 +50,11 @@ Une IA qui modifie le planning publié directement, sans montrer ce qui change, 
 
 ### Remplir les trous en silence
 
-Face à une donnée manquante, une IA a tendance à combler : un temps de réglage absent devient une valeur « raisonnable », une date manquante devient une date probable. C'est exactement ce qu'il ne faut pas faire. Une donnée absente doit être signalée comme absente. Un zéro silencieux rend un planning faux sans que personne le sache (voir [pourquoi un planning d'atelier devient faux en 48 h](/blog/planning-atelier-faux/)).
+Face à une donnée manquante, une IA a tendance à combler : un temps de réglage absent devient une valeur « raisonnable », une date manquante devient une date probable. Refusez ce comportement. Une donnée absente doit être signalée comme absente. Un zéro silencieux rend un planning faux sans que personne le sache (voir [pourquoi un planning d'atelier devient faux en 48 h](/blog/planning-atelier-faux/)).
 
 ## La bonne répartition des rôles
 
-Un outil sérieux sépare clairement les rôles :
+Un outil sérieux sépare les rôles :
 
 | Étape | Qui s'en charge |
 |---|---|
@@ -68,7 +69,7 @@ Puis la boucle recommence : l'IA explique, le planificateur ajuste, l'algorithme
 
 Si vous évaluez un outil de planning d'atelier qui utilise l'IA, voici les questions à poser :
 
-- **Qui calcule le planning ?** La réponse attendue : un algorithme, pas le modèle de langage.
+- **Qui calcule le planning ?** La réponse attendue : un algorithme. Le modèle de langage ne calcule pas.
 - **L'outil écrit-il dans votre ERP ?** Le plus sûr est un accès en lecture seule, avec un retour par fichier quand vous le décidez.
 - **Que reçoit l'IA ?** Seulement ce dont elle a besoin, avec les noms des clients et des opérateurs remplacés par des codes.
 - **Vos données servent-elles à entraîner un modèle pour d'autres ?** La réponse doit être non.

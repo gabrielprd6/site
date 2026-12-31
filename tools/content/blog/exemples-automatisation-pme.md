@@ -3,8 +3,9 @@ title: Exemples d'automatisation en PME
 description: Dix exemples d'automatisation en PME avec ce que chacun fait, les outils reliés et le gain attendu. Pour trouver vos propres idées.
 segment: pme
 related: comment-automatiser-une-pme, automatiser-taches-administratives, outils-automatisation-pme
+summary: Les automatisations les plus courantes en PME : formulaire vers CRM, devis signé vers facture, relance d'impayé, rapport du lundi et tri des emails. Toutes partent d'un événement précis.
 ---
-Parler d'automatisation est une chose, la voir fonctionner en est une autre. Voici dix **exemples d'automatisation en PME**, avec pour chacun le déclencheur, ce qui se passe, et ce qu'on y gagne. Ce sont des modèles courants, à adapter à votre cas.
+Les dix **exemples d'automatisation en PME** ci-dessous précisent pour chacun le déclencheur, ce qui se passe et ce qu'on y gagne. Ces modèles sont courants, à adapter à votre cas.
 
 ## Ventes et clients
 
@@ -30,7 +31,7 @@ Parler d'automatisation est une chose, la voir fonctionner en est une autre. Voi
 
 ## Ce que ces exemples ont en commun
 
-Chacun suit le même schéma : **un déclencheur, des règles, des actions, une trace**. Aucun ne demande de changer de logiciel. Aucun n'est spectaculaire, et c'est justement ce qui les rend fiables.
+Chacun suit le même schéma : **un déclencheur, des règles, des actions, une trace**. Aucun ne demande de changer de logiciel. Ils sont modestes, ce qui les rend fiables.
 
 ## Comment trouver les vôtres
 

@@ -3,9 +3,10 @@ title: Les outils d'automatisation pour PME
 description: Panorama des outils d'automatisation pour PME : plateformes no-code, automatisations intégrées aux logiciels, IA. Comment choisir sans se tromper.
 segment: pme
 hub: /automatisation-make-n8n/
-related: make-vs-n8n-vs-zapier, comment-automatiser-une-pme, prix-automatisation
+related: make-vs-n8n-vs-zapier, automatiser-excel, comment-automatiser-une-pme
+summary: Il existe quatre familles : plateformes no-code (Make, n8n, Zapier), fonctions intégrées à vos logiciels, outils d'IA et développement sur mesure. Partez des tâches à traiter pour choisir.
 ---
-Quand on cherche des **outils d'automatisation pour PME**, on tombe sur des dizaines de noms. En réalité, ils se rangent en quelques familles, et le bon choix dépend moins de la marque que de ce que vous voulez relier.
+Cherchez des **outils d'automatisation pour PME** et vous tombez sur des dizaines de noms. Ils se rangent en quatre familles, et votre choix dépend d'abord de ce que vous voulez relier.
 
 ## Les quatre familles d'outils
 
@@ -37,7 +38,7 @@ Posez-vous ces questions, dans cet ordre :
 
 ## L'erreur la plus fréquente
 
-Choisir l'outil avant de savoir ce qu'on veut automatiser. On vous conseille l'inverse : **d'abord les tâches, ensuite l'outil**. Dans notre [guide pour automatiser une PME](/blog/comment-automatiser-une-pme/), la sélection de l'outil arrive à la troisième étape.
+Vous risquez de choisir l'outil avant de savoir quoi automatiser. Listez **d'abord les tâches, puis choisissez l'outil**. Dans notre [guide pour automatiser une PME](/blog/comment-automatiser-une-pme/), la sélection de l'outil arrive à la quatrième étape.
 
 ## Combien ça coûte
 

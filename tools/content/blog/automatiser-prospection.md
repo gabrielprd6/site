@@ -3,8 +3,11 @@ title: Automatiser sa prospection commerciale
 description: Automatiser sa prospection commerciale sans spammer : veille, qualification, relances et suivi dans le CRM, avec les limites à respecter.
 segment: pme
 related: automatisation-crm, automatisation-emails, automatiser-relances-clients
+summary: Automatisez la veille, la préparation des messages et les relances, et laissez le commercial relire puis tenir la conversation. En B to B, la CNIL demande d'informer le destinataire et de lui permettre de refuser simplement.
+sources: CNIL, la prospection commerciale par courrier électronique | https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel
+sources_date: 2026-12-29
 ---
-La prospection se compose de gestes répétitifs : trouver des cibles, rassembler leurs informations, écrire, relancer, noter le résultat. **Automatiser sa prospection commerciale** ne veut pas dire envoyer des milliers de messages impersonnels. Cela veut dire automatiser les tâches autour, pour que les commerciaux consacrent leur temps aux conversations.
+Prospecter, c'est trouver des cibles, rassembler leurs informations, écrire, relancer, noter le résultat. **Automatiser sa prospection commerciale** porte sur les tâches autour du message. Vos commerciaux gardent leur temps pour les conversations, et vous n'envoyez pas des milliers d'emails impersonnels.
 
 ## Ce qui s'automatise bien
 
@@ -16,11 +19,16 @@ La prospection se compose de gestes répétitifs : trouver des cibles, rassemble
 
 ## Ce qu'il faut garder humain
 
-La conversation. Un message de prospection doit avoir un sens pour son destinataire. Plus la cible est restreinte et qualifiée, plus la personnalisation vaut la peine. L'automatisation sert à **mieux cibler et mieux préparer**, pas à diluer.
+Gardez la conversation. Un message de prospection doit avoir un sens pour son destinataire. Plus la cible est restreinte et qualifiée, plus la personnalisation vaut la peine. L'automatisation sert à **mieux cibler et mieux préparer** chaque message.
 
 ## Les règles à respecter
 
-La prospection par email vers des professionnels est encadrée : information sur l'origine des données, possibilité de s'opposer simplement, ciblage pertinent par rapport à la fonction du destinataire. Pour un cas précis, vérifiez avec un juriste ou la documentation de la CNIL. Dans tous les cas, intégrez un **désabonnement** et respectez-le automatiquement.
+La [CNIL distingue deux cas](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel) :
+
+- **vers un professionnel**, l'accord préalable n'est pas exigé si l'objet du message a un rapport avec son métier. Il doit être informé de l'usage de son adresse et pouvoir refuser simplement et sans frais ;
+- **vers un particulier**, il faut son consentement avant le premier message, sauf s'il est déjà client pour des produits ou services similaires.
+
+Chaque message doit aussi indiquer qui l'envoie. Pour un cas précis, voyez un juriste. Dans tous les cas, intégrez un **désabonnement** et respectez-le automatiquement.
 
 ## Un exemple de séquence
 
@@ -32,6 +40,6 @@ La prospection par email vers des professionnels est encadrée : information sur
 
 ## Comment mesurer
 
-Trois chiffres suffisent : nombre de prospects contactés, taux de réponse, rendez-vous obtenus. Si le taux de réponse chute quand le volume augmente, c'est le signe qu'on dilue.
+Suivez trois chiffres : nombre de prospects contactés, taux de réponse, rendez-vous obtenus. Si le taux de réponse chute quand le volume augmente, vous écrivez à trop de monde.
 
-Besoin de bâtir une prospection plus légère à tenir ? Parlons-en pendant l'[audit gratuit](/audit-gratuit/).
+Nous pouvons définir votre cible ensemble pendant l'[audit gratuit](/audit-gratuit/).

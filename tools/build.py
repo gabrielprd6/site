@@ -32,7 +32,7 @@ import team as team_mod  # noqa: E402
 
 SITE = "https://croisia.com"
 TODAY = datetime.date.today().isoformat()
-ASSET_V = "73"
+ASSET_V = "86"
 EMAIL = "contact@croisia.com"
 
 SEGMENTS = {
@@ -51,6 +51,10 @@ SEGMENTS = {
                          "Demander mon audit gratuit", "/audit-gratuit/")},
     "immo": {"label": "Immobilier", "full": "Agences immobilières", "hub": None},  # niche retirée : articles conservés
 }
+
+# Identité unique de Croisia dans toutes les données structurées (détaillée sur l'accueil, voir hubs.HOME_LD).
+ORG_LD = {"@type": "Organization", "@id": SITE + "/#organization", "name": "Croisia", "url": SITE + "/"}
+TEAM_PATH = "/a-propos/notre-equipe/"
 
 LOGO_SVG = (
     '<svg class="logo__mark" viewBox="-6 10 112 70" aria-hidden="true" focusable="false">'
@@ -220,6 +224,9 @@ def parse_article(path):
         "body": body,
         "minutes": max(2, round(words / 200)),
         "date": meta.get("date", TODAY),
+        "summary": meta.get("summary", ""),
+        "sources": [tuple(x.strip() for x in s.split(" | ")) for s in meta.get("sources", "").split(" ;; ") if s.strip()],
+        "sources_date": meta.get("sources_date"),
     }
 
 
@@ -736,7 +743,7 @@ def service_ld(hub, path):
         "@context": "https://schema.org", "@type": "Service", "name": strip_tags(inline(hub["h1"])),
         "description": hub["description"], "url": abs_url(path), "serviceType": hub.get("service_type", hub["nav_label"]),
         "areaServed": area,
-        "provider": {"@type": "ProfessionalService", "name": "Croisia", "url": SITE + "/"},
+        "provider": ORG_LD,
     }, ensure_ascii=False, separators=(",", ":"))
 
 
@@ -798,15 +805,23 @@ def render_article(a):
     if hub:
         hub_box = (f'<aside class="callout callout--hub"><p><strong>{inline(hub["card_title"])}.</strong> '
                    f'{inline(hub["card_text"])} <a href="{a["hub"]}">Voir la page →</a></p></aside>')
+    summary = (f'<div class="callout brief"><p><strong>En bref.</strong> {inline(a["summary"])}</p></div>'
+               if a["summary"] else "")
+    sources = ""
+    if a["sources"]:
+        lis = "".join(f'<li><a href="{u}" rel="noopener" target="_blank">{inline(label)}</a></li>' for label, u in a["sources"])
+        sources = (f'<section class="sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ul>{lis}</ul>'
+                   f'<p>Pages consultées le {fr_date(a["sources_date"])}.</p></section>')
+    citation = {"citation": [u for _, u in a["sources"]]} if a["sources"] else {}
     import json
     ld = json.dumps({
         "@context": "https://schema.org", "@type": "BlogPosting", "headline": strip_tags(inline(a["h1"])),
         "description": a["description"], "datePublished": a["date"], "dateModified": "%%LASTMOD%%",
         "mainEntityOfPage": abs_url(a["path"]), "inLanguage": "fr",
         "image": SITE + "/assets/img/og-image.png",
-        "author": {"@type": "Organization", "name": "Croisia", "url": SITE + "/"},
-        "publisher": {"@type": "Organization", "name": "Croisia", "url": SITE + "/",
-                      "logo": {"@type": "ImageObject", "url": SITE + "/icon-192.png"}},
+        "author": {**ORG_LD, "url": SITE + TEAM_PATH},
+        "publisher": {**ORG_LD, "logo": {"@type": "ImageObject", "url": SITE + "/icon-192.png"}},
+        **citation,
     }, ensure_ascii=False, separators=(",", ":"))
 
     page = head(a["title"] + (" | Croisia" if len(a["title"]) <= 50 else ""), a["description"], a["path"], jsonld=[ld, breadcrumb_ld(trail)], og_type="article")
@@ -818,11 +833,13 @@ def render_article(a):
     <p class="card__tag"><a href="/blog/#{a["segment"]}">{seg["label"]}</a></p>
     <h1 class="article__title">{inline(a["h1"])}</h1>
     <p class="article__lede">{inline(a["description"])}</p>
-    <p class="article__meta">Par l'équipe Croisia · {a["minutes"]} min de lecture · mis à jour le %%LASTMOD_FR%%</p>
+    <p class="article__meta">Par <a href="{TEAM_PATH}">l'équipe Croisia</a> · {a["minutes"]} min de lecture · mis à jour le %%LASTMOD_FR%%</p>
   </header>
   <div class="shell shell--prose">
+    {summary}
     {toc}
     <div class="prose">{body}</div>
+    {sources}
     {hub_box}
     <aside class="article__cta" aria-label="{plain(cta[0])}">
       <h2>{inline(cta[0])}</h2>
@@ -994,9 +1011,9 @@ def render_team():
     import json
     ld = json.dumps({
         "@context": "https://schema.org", "@type": "AboutPage", "name": "Notre équipe", "url": abs_url(path),
-        "mainEntity": {"@type": "Organization", "name": "Croisia", "url": SITE + "/",
+        "mainEntity": {**ORG_LD,
                        "member": [{"@type": "Person", "name": m["name"], "jobTitle": m["role"].split("·")[-1].strip(),
-                                   "worksFor": {"@type": "Organization", "name": "Croisia"}} for m in t.MEMBERS]},
+                                   "image": SITE + m["photo"], "worksFor": {"@id": ORG_LD["@id"]}} for m in t.MEMBERS]},
     }, ensure_ascii=False, separators=(",", ":"))
 
     stats = "".join(f'<li><b>{inline(n)}</b><span>{inline(l)}</span></li>' for n, l in t.STATS)

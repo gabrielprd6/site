@@ -3,8 +3,11 @@ title: Automatiser la facturation d'un cabinet de recrutement
 description: Automatisation de la facturation d'un cabinet de recrutement : déclencher la facture à la validation du placement, honoraires, acomptes et relances.
 segment: recrutement
 related: automatiser-devis-factures, automatisation-ats, prospection-cabinet-recrutement
+summary: La validation du placement dans l'ATS déclenche la préparation de la facture, avec le taux prévu au contrat. Un recruteur contrôle le montant avant l'envoi.
+sources: Entreprendre.Service-Public, tout savoir sur la facturation | https://entreprendre.service-public.fr/vosdroits/F23208
+sources_date: 2026-12-29
 ---
-Dans un cabinet de recrutement, la facture est l'aboutissement de tout le travail. Pourtant, elle est souvent préparée à la main, longtemps après le placement, avec les risques d'oubli et de retard de trésorerie que cela suppose. L'**automatisation de la facturation d'un cabinet de recrutement** consiste à la déclencher au bon moment avec les bonnes informations.
+Après des semaines de travail sur un placement, la facture part souvent tard, préparée à la main. Vous risquez l'oubli et un trou de trésorerie. L'**automatisation de la facturation d'un cabinet de recrutement** consiste à la déclencher au bon moment avec les bonnes informations.
 
 ## Les événements qui déclenchent une facture
 
@@ -31,7 +34,7 @@ Dans l'ATS, ces événements correspondent à des changements de statut. Ils peu
 - **Conditions contractuelles** : chaque client peut avoir un taux ou un barème différent. Ils doivent être stockés dans une source fiable (CRM ou ATS) et non dans la mémoire des consultants.
 - **Validation humaine** : le montant d'une facture de placement est élevé, un contrôle avant envoi est raisonnable.
 - **Cohérence des données** : si la rémunération saisie est fausse, la facture le sera. L'automatisation met en lumière la qualité de la saisie.
-- **Obligations de facturation** : mentions légales et évolutions réglementaires restent gérées par votre logiciel de facturation. L'automatisation transporte les données, elle ne remplace pas ce cadre.
+- **Obligations de facturation** : les mentions et le format restent gérés par votre logiciel de facturation. Les PME et les micro-entreprises devront [émettre leurs factures au format électronique](https://entreprendre.service-public.fr/vosdroits/F23208) à partir du 1er septembre 2027 : vérifiez que votre logiciel est prêt.
 
 ## Reporting et trésorerie
 

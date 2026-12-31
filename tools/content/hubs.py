@@ -9,12 +9,14 @@ et les espaces avant : ; ? ! sont corrigées automatiquement.
 """
 
 HOME_LD = (
-    '{"@context":"https://schema.org","@type":"ProfessionalService","name":"Croisia","url":"https://croisia.com/",'
+    '{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://croisia.com/#website","name":"Croisia",'
+    '"url":"https://croisia.com/","inLanguage":"fr","publisher":{"@id":"https://croisia.com/#organization"}},'
+    '{"@type":"Organization","@id":"https://croisia.com/#organization","name":"Croisia","url":"https://croisia.com/",'
     '"logo":"https://croisia.com/icon-192.png","image":"https://croisia.com/assets/img/og-image.png",'
     '"description":"Agence et consultants en automatisation et en IA pour PME : audit gratuit, automatisations Make et n8n, '
     'agents IA, création de sites web.","email":"contact@croisia.com","areaServed":{"@type":"Country","name":"France"},'
     '"knowsLanguage":"fr","founder":[{"@type":"Person","name":"Gabriel Praud"},{"@type":"Person","name":"Oscar Javelle"}],'
-    '"serviceType":["Automatisation des processus","Agents IA","Création de sites web","Ordonnancement et planification d’atelier"]}'
+    '"knowsAbout":["Automatisation des processus","Agents IA","Création de sites web","Ordonnancement et planification d’atelier"]}]}'
 )
 HOME_HEAD_EXTRA = ""
 
@@ -51,16 +53,16 @@ HUBS = [
         "eyebrow": "Automatisation pour PME",
         "h1": "Automatisation PME : automatiser son entreprise sans changer d'outils",
         "lede": "Croisia automatise les tâches répétitives de votre PME : devis, relances, facturation, reporting, CRM. "
-                "On relie les logiciels que vous utilisez déjà, pour que votre équipe gagne du temps là où ça compte.",
+                "Nous relions les logiciels que vous utilisez déjà pour que votre équipe récupère du temps.",
         "points": ["Première automatisation en 1 à 2 semaines", "Vos outils actuels conservés", "Chiffrage chantier par chantier"],
         "blocks": [
             {"type": "pains", "eyebrow": "Le constat", "title": "Gagner du temps en entreprise : d'abord repérer où il part",
-             "lede": "Ce n'est presque jamais un problème d'effort. C'est un problème d'outillage : les mêmes gestes, chaque semaine, à la main.",
+             "lede": "Vos équipes travaillent déjà beaucoup et refont chaque semaine les mêmes gestes à la main.",
              "items": [
                  ("La double saisie", "Un devis dans un tableur, la même info ressaisie dans le CRM, puis dans la facture. Chaque copie est une occasion d'erreur."),
                  ("Les relances oubliées", "Impayés, devis sans réponse, prospects à rappeler : tout dépend de la mémoire de quelqu'un."),
                  ("Le reporting du lundi matin", "Des chiffres rassemblés à la main dans trois fichiers, obsolètes dès qu'ils sont envoyés."),
-                 ("Des outils qui ne se parlent pas", "Chaque logiciel fait bien son travail, mais personne ne fait le lien entre eux. Sauf vous."),
+                 ("Des outils qui ne se parlent pas", "Chaque logiciel fait bien son travail, mais c'est vous qui faites le lien entre eux."),
              ]},
             {"type": "cards", "tint": True, "eyebrow": "Ce qu'on automatise", "title": "Sept chantiers qui rapportent vite",
              "lede": "On commence par un chantier court et visible, pour que le gain soit mesurable avant d'aller plus loin.",
@@ -68,15 +70,15 @@ HUBS = [
                  {"title": "Devis et factures", "text": "Pré-remplis depuis votre CRM, envoyés et archivés sans ressaisie.", "href": "/blog/automatiser-devis-factures/", "more": "Lire le guide"},
                  {"title": "Relances clients", "text": "Un scénario de relance poli et régulier, qui s'arrête dès que le client répond ou paie.", "href": "/blog/automatiser-relances-clients/", "more": "Lire le guide"},
                  {"title": "Reporting", "text": "Un tableau de bord alimenté automatiquement, livré chaque semaine.", "href": "/blog/automatiser-reporting/", "more": "Lire le guide"},
-                 {"title": "Tâches administratives", "text": "Classement, saisie, notifications, validations : le travail de fond qui ne devrait pas vous occuper.", "href": "/blog/automatiser-taches-administratives/", "more": "Lire le guide"},
+                 {"title": "Tâches administratives", "text": "Classement, saisie, notifications, validations : le travail de fond qui vous prend des heures.", "href": "/blog/automatiser-taches-administratives/", "more": "Lire le guide"},
                  {"title": "Prospection commerciale", "text": "Sourcer, qualifier, relancer : les étapes répétitives passent en automatique.", "href": "/blog/automatiser-prospection/", "more": "Lire le guide"},
                  {"title": "CRM à jour", "text": "Chaque email, chaque appel, chaque devis remonte seul dans la bonne fiche.", "href": "/blog/automatisation-crm/", "more": "Lire le guide"},
-                 {"title": "Emails de l'entreprise", "text": "Tri, accusés de réception, réponses types, transferts : la boîte mail qui se range seule.", "href": "/blog/automatisation-emails/", "more": "Lire le guide"},
+                 {"title": "Emails de l'entreprise", "text": "Tri, accusés de réception, réponses types, transferts : votre boîte mail se range seule.", "href": "/blog/automatisation-emails/", "more": "Lire le guide"},
              ]},
             {"type": "split", "eyebrow": "Logiciel ou intégration ?", "title": "Un logiciel d'automatisation pour PME, ou plutôt une couche qui relie vos logiciels ?",
-             "md": "Dans la plupart des PME, il n'y a pas besoin d'un énième logiciel. Il y a besoin de **faire parler entre eux ceux qui existent déjà** : CRM, messagerie, facturation, tableurs, outils métier.\n\n"
+             "md": "Vous n'avez sans doute pas besoin d'un logiciel de plus, mais de **faire parler entre eux ceux que vous avez** : CRM, messagerie, facturation, tableurs, outils métier.\n\n"
                    "C'est l'intégration de logiciels d'entreprise par l'automatisation : des scénarios, construits avec des plateformes comme Make ou n8n, qui déplacent l'information d'un outil à l'autre au bon moment.\n\n"
-                   "Vous gardez vos outils. On ne remplace un logiciel que s'il vous bloque vraiment, et jamais sans en avoir discuté. Pour comparer les plateformes, voir notre [comparatif Make, n8n et Zapier](/blog/make-vs-n8n-vs-zapier/).",
+                   "Vous gardez vos outils. On ne remplace un logiciel que s'il vous bloque, et après en avoir discuté avec vous. Pour comparer les plateformes, voir notre [comparatif Make, n8n et Zapier](/blog/make-vs-n8n-vs-zapier/).",
              "bullets": ["Pas de migration de données", "Vous restez propriétaire de vos automatisations", "Accès limités au strict nécessaire, révocables à tout moment", "Alertes en cas d'échec d'un scénario"],
              "meta": "Make · n8n · intégrations sur mesure"},
             {"type": "steps", "tint": True},
@@ -87,9 +89,9 @@ HUBS = [
         ],
         "faq": [
             ("Que peut-on automatiser dans une PME ?",
-             "Tout ce qui est répétitif et suit des règles : création de devis et de factures, relances, mise à jour du CRM, reporting, tri des emails, saisie de données entre deux logiciels. Si une personne refait les mêmes gestes chaque semaine, c'est un candidat."),
+             "Les tâches répétitives qui suivent des règles : création de devis et de factures, relances, mise à jour du CRM, reporting, tri des emails, saisie de données entre deux logiciels. Si une personne refait les mêmes gestes chaque semaine, c'est un candidat."),
             ("Faut-il changer tous mes outils ?",
-             "Non, c'est même l'inverse. Le principe est de faire parler entre eux les outils que vous utilisez déjà. On ne remplace un logiciel que s'il vous bloque vraiment."),
+             "Non. Nous faisons parler entre eux les outils que vous utilisez déjà et ne remplaçons que celui qui vous bloque."),
             ("Combien de temps avant de voir un résultat ?",
              "La première automatisation tourne généralement en une à deux semaines après l'audit. On commence par un chantier court et visible, pour que le gain soit mesurable."),
             ("Combien ça coûte ?",
@@ -108,9 +110,9 @@ HUBS = [
         "title": "IA pour PME : cas d'usage concrets | Croisia",
         "description": "L'intelligence artificielle pour PME : rédaction, tri d'emails, extraction de documents, recherche interne. Des cas d'usage concrets et mesurables.",
         "eyebrow": "Intelligence artificielle pour PME",
-        "h1": "IA pour PME : des usages concrets, pas de la science-fiction",
-        "lede": "L'intelligence artificielle pour PME n'a rien d'un projet de laboratoire. Bien employée, elle rédige vos premières réponses, "
-                "trie vos emails, lit vos documents et retrouve l'information, pendant que votre équipe se concentre sur le travail qui demande du jugement.",
+        "h1": "IA pour PME : des usages concrets",
+        "lede": "L'IA peut rédiger vos premières réponses,"
+                "trier vos emails, lire vos documents et retrouver l'information. Votre équipe garde le travail qui demande du jugement.",
         "points": ["Cas d'usage choisis sur votre quotidien", "Un humain valide ce qui compte", "Données maîtrisées, RGPD pris en compte"],
         "blocks": [
             {"type": "cards", "eyebrow": "Cas d'usage", "title": "Six usages de l'IA qui font gagner du temps aux PME",
@@ -123,11 +125,11 @@ HUBS = [
                  {"title": "Qualifier les demandes", "text": "Budget, urgence, service concerné : chaque prospect est évalué avant d'arriver sur le bureau d'un commercial.", "href": "/agents-ia/", "more": "Voir les agents IA"},
              ]},
             {"type": "split", "tint": True, "eyebrow": "Choisir", "title": "Par quel cas d'usage commencer ?",
-             "md": "Le bon premier projet d'IA n'est pas le plus impressionnant. C'est celui qui coche ces quatre cases :",
+             "md": "Pour votre premier projet d'IA, choisissez celui qui coche ces quatre cases :",
              "bullets": ["Une tâche **répétitive**, faite souvent", "Un **volume** suffisant pour que le gain se voie", "Un **résultat vérifiable** par une personne en quelques secondes", "Une **erreur** qui ne coûte pas cher si elle passe inaperçue"],
              "meta": "L'audit gratuit sert précisément à classer vos tâches selon ces critères."},
             {"type": "prose", "eyebrow": "Garde-fous", "title": "L'IA en entreprise : ce qu'on met en place pour que ça reste fiable",
-             "md": "Une IA peut se tromper. On le sait, donc on conçoit autour de cette réalité :\n\n"
+             "md": "Une IA peut se tromper, et nous concevons en conséquence :\n\n"
                    "- **L'humain valide** tout ce qui engage l'entreprise (devis, réponse sensible, décision).\n"
                    "- **Les réponses s'appuient sur vos documents**, avec la source indiquée, plutôt que sur la mémoire du modèle.\n"
                    "- **Les données personnelles sont minimisées** et les accès documentés. Voir notre guide sur [l'IA conforme au RGPD en entreprise](/blog/ia-rgpd-entreprise/).\n"
@@ -141,13 +143,13 @@ HUBS = [
         ],
         "faq": [
             ("L'intelligence artificielle est-elle adaptée à une petite entreprise ?",
-             "Oui, parce que les usages utiles sont modestes et ciblés : rédiger, trier, extraire, résumer. Pas besoin d'équipe de data scientists ni d'infrastructure lourde."),
+             "Oui, parce que les usages utiles sont modestes et ciblés : rédiger, trier, extraire, résumer. Vous n'avez besoin ni de data scientists ni d'infrastructure lourde."),
             ("L'IA va-t-elle remplacer mes collaborateurs ?",
              "Elle prend en charge les gestes répétitifs pour laisser du temps au travail à valeur ajoutée : relation client, conseil, décision. Un humain reste dans la boucle pour ce qui compte."),
             ("Mes données sont-elles envoyées à un service américain ?",
              "Ça dépend des outils choisis, et on le décide avec vous. On privilégie des solutions qui n'entraînent pas leurs modèles sur vos données et, quand c'est possible, un hébergement en Europe."),
             ("Quelle différence entre automatisation et IA ?",
-             "L'automatisation exécute des règles fixes (si ceci, alors cela). L'IA traite ce qui est flou : un email mal écrit, un document scanné, une demande ambiguë. Les deux se combinent très bien."),
+             "L'automatisation exécute des règles fixes (si ceci, alors cela). L'IA traite ce qui est flou : un email mal écrit, un document scanné, une demande ambiguë."),
         ],
     },
     {
@@ -188,8 +190,8 @@ HUBS = [
              "lede": "Un déploiement IA en entreprise réussi tient plus à son cadrage qu'à la technologie.",
              "items": [
                  ("Cadrer le périmètre", "Ce que l'agent fait, ce qu'il ne fait jamais, et quand il passe la main à un humain."),
-                 ("Le nourrir de vos données", "Vos documents, vos règles, votre ton. L'agent s'appuie sur vos sources, pas sur son imagination."),
-                 ("Tester sur des cas réels", "Des centaines de demandes passées, rejouées pour mesurer la qualité avant toute mise en ligne."),
+                 ("Le nourrir de vos données", "Vos documents, vos règles, votre ton. L'agent s'appuie sur vos sources."),
+                 ("Tester sur des cas réels", "Vos demandes passées, rejouées pour mesurer la qualité avant toute mise en ligne."),
                  ("Lancer et suivre", "Mise en ligne progressive, journal des échanges, ajustements réguliers."),
              ]},
             {"type": "links", "tint": True, "slugs": ["ia-pour-pme", "automatisation-pme", "automatisation-make-n8n"]},
@@ -205,7 +207,7 @@ HUBS = [
              "Un premier agent sur un périmètre simple peut être en test en quelques semaines. Le temps dépend surtout de la qualité de vos documents de référence."),
             ("Où sont stockées mes données ?",
              "On le définit avec vous. Les accès sont limités au strict nécessaire, documentés et révocables. Voir [l'IA conforme au RGPD en entreprise](/blog/ia-rgpd-entreprise/)."),
-            ("Un agent IA qualifie-t-il vraiment mes leads ?",
+            ("Un agent IA peut-il qualifier mes leads ?",
              "Il pose les questions que vos commerciaux posent toujours en premier (budget, délai, besoin) et classe la demande. Les décisions commerciales restent les vôtres."),
         ],
     },
@@ -215,7 +217,7 @@ HUBS = [
         "nav_label": "Make & n8n",
         "nav_desc": "Experts des plateformes d'automatisation",
         "card_title": "Expert Make et n8n",
-        "card_text": "Des scénarios Make et n8n robustes, documentés et à vous, construits par des ingénieurs.",
+        "card_text": "Des scénarios Make et n8n documentés, construits par des ingénieurs, qui vous appartiennent.",
         "title": "Expert Make et n8n : automatisation sur mesure | Croisia",
         "description": "Expert Make et expert n8n pour PME : scénarios d'automatisation robustes, documentés, supervisés. Vous restez propriétaire. Audit gratuit.",
         "eyebrow": "Make · n8n",
@@ -225,9 +227,9 @@ HUBS = [
         "service_type": "Automatisation Make et n8n",
         "points": ["Scénarios documentés", "Alertes en cas d'échec", "Comptes et accès à votre nom"],
         "blocks": [
-            {"type": "cards", "eyebrow": "Pourquoi nous", "title": "Un expert Make ou n8n, ce n'est pas qu'un assembleur de blocs",
+            {"type": "cards", "eyebrow": "Pourquoi nous", "title": "Ce que nous ajoutons à Make et n8n",
              "items": [
-                 {"title": "Des scénarios conçus pour durer", "text": "Gestion des erreurs, nouvelles tentatives, journaux : un scénario qui plante en silence est pire que pas de scénario."},
+                 {"title": "Des scénarios conçus pour durer", "text": "Gestion des erreurs, nouvelles tentatives, journaux : vous êtes prévenu quand un scénario plante."},
                  {"title": "Une approche d'ingénieurs", "text": "On vient de l'aviation civile : on pense en flux, en cas limites et en sécurité avant de construire."},
                  {"title": "Vous restez propriétaire", "text": "Les comptes, les scénarios et la documentation sont à votre nom. Pas de dépendance cachée envers nous."},
              ]},
@@ -240,7 +242,7 @@ HUBS = [
                    "Le détail, avec Zapier en prime, est dans notre [comparatif Make, n8n et Zapier](/blog/make-vs-n8n-vs-zapier/). "
                    "Et si vous hésitez entre plusieurs plateformes, voir nos [outils d'automatisation pour PME](/blog/outils-automatisation-pme/)."},
             {"type": "split", "eyebrow": "Exemples", "title": "Ce que nous construisons avec Make et n8n",
-             "md": "Chaque scénario part d'un déclencheur (un email reçu, une ligne ajoutée, un formulaire envoyé) et enchaîne les actions utiles, sans que personne n'ait à y penser.\n\n"
+             "md": "Chaque scénario part d'un déclencheur (un email reçu, une ligne ajoutée, un formulaire envoyé) et enchaîne les actions utiles sans intervention de votre part.\n\n"
                    "Certains besoins dépassent un scénario : l'ordonnancement d'un atelier demande un vrai calcul. C'est l'objet de notre [planificateur-optimisateur pour l'industrie](/industrie/).",
              "bullets": ["Devis → CRM → facture, sans ressaisie", "Formulaire web → qualification → fiche CRM + notification", "Relances automatiques, avec arrêt dès la réponse", "Rapports hebdomadaires envoyés par email", "Synchronisation entre deux logiciels qui n'ont pas d'intégration native"]},
             {"type": "steps", "tint": True},
@@ -252,7 +254,7 @@ HUBS = [
             ("Make ou n8n : lequel choisir ?",
              "Make est parfait si votre équipe veut comprendre et modifier ses scénarios elle-même. n8n est préférable pour les flux complexes ou si vous voulez héberger la plateforme vous-même. On vous conseille après l'audit."),
             ("Et Zapier ?",
-             "Zapier est très simple, mais devient vite coûteux et limité dès que les flux se complexifient. Voir notre [comparatif](/blog/make-vs-n8n-vs-zapier/)."),
+             "Zapier se prend en main vite, puis coûte plus cher et montre ses limites quand les flux se compliquent. Voir notre [comparatif](/blog/make-vs-n8n-vs-zapier/)."),
             ("Que se passe-t-il si un scénario plante ?",
              "Chaque scénario est conçu avec une gestion d'erreurs et une alerte. Vous êtes prévenu, et on corrige. Aucune donnée n'est perdue en silence."),
             ("À qui appartiennent les scénarios ?",
@@ -271,18 +273,18 @@ HUBS = [
         "eyebrow": "Visibilité web",
         "h1": "Création de site vitrine PME et référencement SEO",
         "lede": "Vos futurs clients cherchent, trouvent un concurrent. Croisia crée des sites vitrines rapides et lisibles, "
-                "et travaille leur référencement SEO pour que votre PME soit trouvée au bon moment.",
+                "et travaille leur référencement pour que vos futurs clients vous trouvent.",
         "points": ["Site rapide et lisible", "Contenu pensé pour la conversion", "Suivi du référencement"],
         "blocks": [
             {"type": "cards", "eyebrow": "Ce qu'on fait", "title": "Trois piliers pour être trouvé, puis choisi",
              "items": [
-                 {"title": "Site vitrine", "text": "Création de site vitrine pour PME : rapide, lisible sur mobile, avec des pages qui présentent clairement vos services."},
+                 {"title": "Site vitrine", "text": "Création de site vitrine pour PME : rapide, lisible sur mobile, avec des pages qui présentent vos services sans détour."},
                  {"title": "Référencement SEO", "text": "Structure technique, contenus qui répondent aux vraies recherches de vos clients, maillage interne, suivi des positions."},
                  {"title": "Fiche Google", "text": "Une fiche Google entreprise complète, à jour, avec des avis qui rassurent.", "href": "/blog/fiche-google-entreprise/", "more": "Lire le guide"},
              ]},
-            {"type": "split", "tint": True, "eyebrow": "Méthode", "title": "Un site qui sert votre activité, pas seulement votre image",
-             "md": "Un site vitrine n'a de valeur que s'il amène des demandes. On part donc de **ce que cherchent vos clients**, puis on construit les pages qui répondent à ces recherches, avec un appel à l'action clair à chaque étape.\n\n"
-                   "Côté technique : pages légères, structure propre, balises soignées. Côté contenu : un vocabulaire de vos clients, pas du jargon d'agence.",
+            {"type": "split", "tint": True, "eyebrow": "Méthode", "title": "Un site qui vous amène des demandes",
+             "md": "Nous partons de **ce que cherchent vos clients**, puis on construit les pages qui répondent à ces recherches, avec un appel à l'action clair à chaque étape.\n\n"
+                   "Côté technique : pages légères, structure propre, balises soignées. Côté contenu : les mots de vos clients.",
              "bullets": ["Recherche des requêtes de vos clients", "Une page par offre, par secteur ou par besoin", "Mesure : positions, visites, demandes reçues"]},
             {"type": "prose", "eyebrow": "Résultat réel", "title": "Ce que ça donne",
              "md": "> « Une refonte de notre site et un vrai travail sur le référencement naturel : nous sommes passés d'environ 60 à près de 150 pages positionnées sur Google, et nous avons atteint la 2e place sur notre requête la plus stratégique. » **Pierre-Emmanuel Saliou**, dirigeant de Skaelia"},
@@ -299,7 +301,7 @@ HUBS = [
             ("Pouvez-vous gérer ma fiche Google ?",
              "Oui : renseignement complet, catégories, photos, publications, réponses aux avis. Voir [comment optimiser votre fiche Google entreprise](/blog/fiche-google-entreprise/)."),
             ("Le site pourra-t-il s'automatiser aussi ?",
-             "C'est tout l'intérêt : formulaire vers CRM, notification, réponse automatique, qualification par un [agent IA](/agents-ia/). La visibilité et l'automatisation se renforcent."),
+             "Oui : formulaire vers CRM, notification, réponse automatique et qualification par un [agent IA](/agents-ia/)."),
         ],
     },
     # ======================================================================= SECTEURS
@@ -317,7 +319,7 @@ HUBS = [
         "description": "Automatisation et IA pour cabinets de recrutement : relances candidats, fin de la double saisie ATS, recherche dans la base, comptes rendus d'entretien.",
         "eyebrow": "Pour les cabinets de recrutement",
         "h1": "Automatisation cabinet de recrutement et IA",
-        "lede": "Vos recruteurs devraient parler à des candidats et à des clients, pas ressaisir des CV. Croisia automatise les tâches "
+        "lede": "Chaque heure passée à ressaisir des CV manque à vos candidats et à vos clients. Croisia automatise les tâches "
                 "administratives d'un cabinet de recrutement et branche l'IA là où elle fait gagner du temps.",
         "service_type": "Automatisation pour cabinets de recrutement",
         "points": ["Compatible avec votre ATS et votre CRM", "L'humain décide, l'IA prépare", "RGPD pris en compte dès la conception"],
@@ -325,8 +327,8 @@ HUBS = [
             {"type": "pains", "eyebrow": "Le quotidien", "title": "Gagner du temps en cabinet de recrutement : où part-il ?",
              "items": [
                  ("Les mêmes données saisies deux fois", "Le CV arrive par email, puis il est recopié dans l'ATS. Chaque candidature coûte des minutes de saisie."),
-                 ("Les relances candidats", "Accusés de réception, retours après entretien, rappels : tout le monde sait qu'il faut le faire, peu de cabinets y arrivent systématiquement."),
-                 ("Une base de candidats qui dort", "Des milliers de profils déjà qualifiés, introuvables parce que la recherche par mots-clés ne retrouve pas les bons."),
+                 ("Les relances candidats", "Accusés de réception, retours après entretien, rappels : vous savez qu'il faut les envoyer, et la semaine passe avant."),
+                 ("Une base de candidats qui dort", "Des profils déjà qualifiés que la recherche par mots-clés ne fait pas remonter."),
                  ("Les plannings d'entretiens", "Des allers-retours d'emails pour caser un rendez-vous entre trois agendas."),
              ]},
             {"type": "cards", "tint": True, "eyebrow": "Ce qu'on met en place", "title": "Les automatisations qui comptent pour un cabinet de recrutement",
@@ -344,9 +346,9 @@ HUBS = [
              "bullets": ["CV reçus → fiche ATS", "Entretien planifié → agenda + relance", "Placement validé → facture", "Mission ouverte → alerte et matching"],
              "meta": "Make · n8n · API de votre ATS"},
             {"type": "prose", "eyebrow": "Données candidats", "title": "L'IA en recrutement et le RGPD",
-             "md": "Les données de candidats sont sensibles et la réglementation les encadre. L'IA peut résumer, classer et rechercher, **mais elle ne doit pas décider seule** d'écarter un candidat. Un agent IA pour le recrutement prépare le travail, le recruteur décide. On conçoit donc des automatisations qui préparent le travail du recruteur, qui reste décisionnaire, avec des durées de conservation maîtrisées. Détails dans notre guide [IA en recrutement et RGPD](/blog/ia-recrutement-rgpd/)."},
+             "md": "Les données de candidats sont sensibles et la réglementation les encadre. L'IA peut résumer, classer et rechercher, **mais elle ne doit pas décider seule** d'écarter un candidat. Un agent IA pour le recrutement prépare le travail, le recruteur décide. Nous fixons aussi des durées de conservation. Détails dans notre guide [IA en recrutement et RGPD](/blog/ia-recrutement-rgpd/)."},
             {"type": "cards", "tint": True, "title": "Votre cabinet est aussi une vitrine", "eyebrow": "Site web",
-             "lede": "Un cabinet est jugé par deux publics : les entreprises qui recrutent et les candidats. Une refonte de site web de cabinet de recrutement doit parler aux deux.",
+             "lede": "Les entreprises qui recrutent et les candidats jugent votre site. Sa refonte doit parler aux deux.",
              "cols": 2,
              "items": [{"title": "Refonte de site pour cabinet", "text": "Pages par métier et par secteur, offres lisibles, formulaires reliés à votre ATS.", "href": "/visibilite-web/", "more": "Voir la visibilité web"},
                        {"title": "Facturation automatisée", "text": "Une facture créée au bon moment, avec les bonnes informations, dès qu'un placement est validé.", "href": "/blog/facturation-cabinet-recrutement/", "more": "Lire le guide"}]},
@@ -375,12 +377,12 @@ HUBS = [
         "card_title": "Concessions automobiles",
         "card_text": "Sourcing de véhicules d'occasion, qualification des leads, relances clients et reporting pour concessionnaires.",
         "breadcrumb": "Concessions automobiles",
-        "title": "Automatisation concession auto et IA | Croisia",
-        "description": "Automatisation et IA pour concessions automobiles : sourcing de véhicules d'occasion, qualification des leads, relances clients et suivi des commissions.",
+        "title": "Concession auto : relances, leads et veille VO | Croisia",
+        "description": "Leads traités plus vite, relances après essai, veille des annonces VO : Croisia automatise ces tâches autour de votre logiciel de concession.",
         "eyebrow": "Pour les concessionnaires et marchands",
         "h1": "Automatisation concession auto et IA",
-        "lede": "Trouver les bonnes affaires avant les autres, répondre vite à chaque lead, relancer sans oublier : "
-                "Croisia automatise les tâches chronophages d'une concession automobile pour que vos équipes vendent plus et cherchent moins.",
+        "lede": "Voir les bonnes affaires avant vos concurrents, répondre à chaque lead, relancer à temps : "
+                "Croisia automatise ces tâches dans votre concession pour que vos équipes passent leur temps à vendre.",
         "service_type": "Automatisation pour concessions automobiles",
         "points": ["Complète votre logiciel existant", "Veille et alertes sur mesure", "Leads traités en quelques minutes"],
         "blocks": [
@@ -392,8 +394,8 @@ HUBS = [
              "date": "2026-12-20", "duration": "PT30S"},
             {"type": "pains", "eyebrow": "Le quotidien", "title": "Gagner du temps en concession automobile",
              "items": [
-                 ("Le sourcing de véhicules d'occasion", "Des heures à parcourir les annonces pour dénicher les rares véhicules vraiment bien placés."),
-                 ("Des leads qui refroidissent", "Une demande reçue un vendredi soir, rappelée le mardi : le client a déjà vu ailleurs."),
+                 ("Le sourcing de véhicules d'occasion", "Des heures à parcourir les annonces pour dénicher les rares véhicules bien placés."),
+                 ("Des leads qui refroidissent", "Vous rappelez le mardi une demande reçue vendredi soir, et le client a déjà vu ailleurs."),
                  ("Les relances au bon moment", "Après un essai, un devis, ou à l'approche d'un entretien : tout repose sur la mémoire des vendeurs."),
                  ("Un reporting laborieux", "Ventes, commissions, stocks : des chiffres rassemblés à la main."),
              ]},
@@ -404,7 +406,7 @@ HUBS = [
                  {"title": "Trouver les bonnes affaires", "text": "Comparer chaque annonce au prix du marché pour faire remonter les écarts intéressants.", "href": "/blog/bonnes-affaires-vehicules-occasion/", "more": "Lire le guide"},
                  {"title": "Qualification des leads par agent IA", "text": "Un agent IA pour concessionnaire qualifie chaque demande (projet, budget, reprise, délai) avant son arrivée chez le vendeur.", "href": "/blog/leads-concession-automobile/", "more": "Lire le guide"},
                  {"title": "Relances clients", "text": "Suites d'essais, devis en attente, entretiens à venir : les bons messages partent au bon moment.", "href": "/blog/relances-concession-auto/", "more": "Lire le guide"},
-                 {"title": "CRM automatisé", "text": "Chaque interaction remonte seule dans la bonne fiche. Fini les fiches incomplètes.", "href": "/blog/crm-concession-auto/", "more": "Lire le guide"},
+                 {"title": "CRM automatisé", "text": "Chaque échange remonte dans la bonne fiche, sans saisie.", "href": "/blog/crm-concession-auto/", "more": "Lire le guide"},
                  {"title": "Commission des vendeurs et reporting", "text": "Calcul de la commission de chaque vendeur selon vos règles, et tableau de bord des ventes alimentés automatiquement."},
              ]},
             {"type": "split", "eyebrow": "Recherche de véhicules", "title": "Un logiciel de recherche de véhicules d'occasion pour concessionnaire, sur mesure",
@@ -422,7 +424,7 @@ HUBS = [
              "On suit les annonces correspondant à vos critères et on les compare au marché pour repérer les écarts. Vous recevez une alerte sur les meilleures opportunités, avec les éléments pour décider vite."),
             ("Est-ce légal de surveiller des annonces ?",
              "Ça dépend des sources et de leurs conditions d'utilisation. On privilégie les alertes, flux et API autorisés, et on vous le dit clairement quand une source pose problème."),
-            ("Les leads seront-ils vraiment traités plus vite ?",
+            ("Les leads seront-ils traités plus vite ?",
              "Oui : la qualification démarre dès la réception, à toute heure, et le vendeur reçoit une fiche déjà renseignée."),
         ],
     },
@@ -440,8 +442,8 @@ HUBS = [
         "description": "Brokers, agences de charter, gestionnaires de yachts : demandes centralisées, priorité calculée et expliquée, relances automatiques. Plus de temps client.",
         "eyebrow": "Pour les brokers et agences de charter",
         "h1": "Gestion des clients et scoring de priorité pour le yachting",
-        "lede": "Dans le yachting, une relation se gagne au téléphone et sur le quai, pas dans une boîte mail. Croisia prend en charge le travail en amont "
-                "(tri, qualification, relances, préparation) pour que vos brokers passent leur temps avec les clients qui comptent.",
+        "lede": "Vos relations se gagnent au téléphone et sur le quai. Croisia prend en charge le travail en amont "
+                "(tri, qualification, relances, préparation) pour que vos brokers passent leur temps avec vos clients.",
         "service_type": "Gestion clients et scoring de priorité pour le yachting",
         "points": ["Une fiche par client, tous canaux réunis", "Chaque priorité affiche sa raison", "Le broker garde la relation"],
         "blocks": [
@@ -452,7 +454,7 @@ HUBS = [
              "description": "Les demandes sont suivies et notées par une IA, le CRM les relie à votre flotte, l'IA prépare, le broker valide et les relances suivent.",
              "date": "2026-12-20", "duration": "PT30S"},
             {"type": "pains", "eyebrow": "Le quotidien", "title": "Où part le temps d'un broker ?",
-             "lede": "Les demandes arrivent de partout, à toute heure, et toutes n'ont pas la même valeur. Les trier prend le temps qui manque ensuite aux clients.",
+             "lede": "Vos demandes arrivent par plusieurs canaux, à toute heure, et le temps passé à les trier manque ensuite à vos clients.",
              "items": [
                  ("Des demandes éparpillées", "Un email, un message WhatsApp, un formulaire, une carte de visite du salon : la même personne écrit sur trois canaux."),
                  ("Tout traiter dans l'ordre d'arrivée", "La demande sérieuse pour la saison prochaine attend derrière dix questions de prix sans suite."),
@@ -482,7 +484,7 @@ HUBS = [
              "bullets": ["Aucune fusion de fiches sans votre validation", "Une information manquante devient une question au client, jamais une supposition",
                          "Score incertain : décision humaine", "Aucune réponse importante envoyée sans relecture", "Vos données clients restent les vôtres"]},
             {"type": "split", "reverse": True, "eyebrow": "Le résultat", "title": "Moins de travail en amont, plus de temps avec vos clients",
-             "md": "Le temps passé à trier, recopier et relancer revient à ce qui fait la différence dans le yachting : **l'écoute, le conseil et la disponibilité**.\n\n"
+             "md": "Le temps que vous passiez à trier, recopier et relancer revient à **l'écoute, au conseil et à la disponibilité**.\n\n"
                    "Vos brokers commencent la journée avec une liste claire, appellent en premier les demandes qui le méritent, et arrivent à chaque rendez-vous en connaissant déjà le client.",
              "bullets": ["Une liste du jour classée, avec la raison de chaque priorité", "Un historique complet avant chaque appel", "Des relances qui ne dépendent plus de la mémoire", "Des créneaux libérés pour les rendez-vous"]},
             {"type": "steps", "tint": True},
@@ -500,7 +502,7 @@ HUBS = [
             ("Les clients reçoivent-ils des messages automatiques ?",
              "Seulement ceux que vous avez validés : accusés de réception, questions sur une information manquante, relances. Les réponses importantes sont relues par un broker avant l'envoi."),
             ("Et pendant la haute saison ?",
-             "C'est là que l'automatisation sert le plus : les demandes sont triées en continu, et vos brokers se concentrent sur les appels et les clients à bord."),
+             "L'automatisation sert le plus à ce moment : les demandes sont triées en continu, et vos brokers se concentrent sur les appels et les clients à bord."),
         ],
     },
     {
@@ -542,18 +544,18 @@ HUBS = [
              "description": "Un agent IA met les données de l'atelier en forme, un algorithme calcule le planning, l'IA explique et le planificateur ajuste.",
              "date": "2026-12-15", "duration": "PT30S"},
             {"type": "pains", "eyebrow": "Le quotidien", "title": "Planifier un atelier : où part le temps ?",
-             "lede": "Le planning de production est juste le lundi matin. Le mardi, une machine s'arrête, une matière arrive en retard, un client appelle.",
+             "lede": "Votre planning est juste le lundi matin. Le mardi, une machine s'arrête ou une matière arrive en retard, puis un client appelle.",
              "items": [
                  ("Un planning qui casse à la première panne", "Une machine s'arrête, une matière manque, un opérateur est absent : tout ce qui suit est à revoir."),
                  ("Des heures pour le refaire", "Le planning d'atelier se reconstruit à la main, dans Excel ou au tableau, pendant que la production attend."),
-                 ("Des délais promis à l'aveugle", "« Quand pouvez-vous livrer ? » La réponse dépend de l'expérience de quelqu'un, pas de la charge réelle de l'atelier."),
+                 ("Des délais promis à l'aveugle", "« Quand pouvez-vous livrer ? » La réponse dépend de la mémoire de quelqu'un, faute de vue sur la charge de l'atelier."),
                  ("Des retards difficiles à expliquer", "On sait qu'une commande est en retard, rarement pourquoi : machine saturée, matière attendue, contrôle en attente."),
              ]},
             {"type": "steps", "tint": True, "eyebrow": "Comment ça marche", "title": "Trois temps, puis la boucle recommence",
-             "lede": "Le planning n'est pas généré par l'IA. Chacun fait ce qu'il sait faire.",
+             "lede": "Un algorithme calcule le planning et l'IA s'occupe des données et des explications.",
              "items": [
                  ("Vos données, mises en forme", "Fichiers Excel, exports ERP, notes libres : un agent IA les transforme en machines, opérateurs, commandes, matières."),
-                 ("Un algorithme calcule", "Un algorithme d'optimisation calcule le planning en respectant vos contraintes. C'est un planning sous contraintes, pas une suggestion."),
+                 ("Un algorithme calcule", "Un algorithme d'optimisation calcule le planning en respectant vos contraintes. Le planning respecte ces contraintes."),
                  ("L'IA explique, vous ajustez", "Elle explique les choix et demande les contraintes oubliées. Vous ajustez, le calcul est refait."),
              ]},
             {"type": "cards", "eyebrow": "Ce que vous obtenez", "title": "Un moteur d'ordonnancement d'atelier, branché à votre ERP",
@@ -579,7 +581,7 @@ HUBS = [
                    "L'impact s'affiche avant toute modification : 7 opérations à déplacer, 2 OF qui passeraient en retard. "
                    "Le planificateur confirme. Le planning est recalculé ; l'avant et l'après s'affichent côte à côte, avec la cause de chaque retard. "
                    "Il publie, et les postes concernés reçoivent leur nouvelle liste.\n\n"
-                   "C'est la replanification après une panne, sans repartir d'une feuille blanche.",
+                   "Vous replanifiez après la panne sans repartir d'une feuille blanche.",
              "bullets": ["La panne est déclarée en une phrase", "L'impact est visible avant de confirmer", "Avant et après comparés, causes affichées", "Ce qui est déjà lancé reste figé", "Publication vers les postes concernés"],
              "meta": "Données illustratives."},
             {"type": "gantt", "eyebrow": "Exemple", "title": "Le planning après la panne du Tour 2",
@@ -589,7 +591,7 @@ HUBS = [
                    "quels OF glissent, de combien, lesquels passeraient en retard.\n\n"
                    "Vous comparez les deux versions et vous décidez. Si vous acceptez, la copie devient le planning publié. "
                    "Sinon, rien ne change. **Jamais d'insertion silencieuse.**",
-             "bullets": ["Calcul sur une copie, pas sur le planning publié", "Les OF qui glissent, et de combien", "Vous gardez la décision"],
+             "bullets": ["Calcul sur une copie du planning publié", "Les OF qui glissent, et de combien", "Vous gardez la décision"],
              "meta": "Données illustratives."},
             {"type": "cards", "eyebrow": "Au quotidien", "title": "Ce que vous voyez, ce que vous gardez en main",
              "items": [
@@ -602,7 +604,7 @@ HUBS = [
                  {"title": "Blocages qualité", "text": "Un lot bloqué au contrôle qualité bloque la suite dans le planning, jusqu'à sa levée."},
                  {"title": "Achats et matières", "text": "Une opération ne démarre pas avant l'arrivée de sa matière. Un retard fournisseur se répercute dans le calcul."},
                  {"title": "Exports", "text": "Le planning en Excel, la liste du jour en PDF par machine, la comparaison avant et après une replanification."},
-                 {"title": "L'IA est une porte, pas un mur", "text": "Chaque action existe aussi en bouton. Si l'assistant ne répond pas, le planning publié reste consultable et exportable."},
+                 {"title": "Des boutons à côté de l'assistant", "text": "Chaque action existe aussi en bouton. Si l'assistant ne répond pas, le planning publié reste consultable et exportable."},
              ]},
             {"type": "table", "tint": True, "eyebrow": "Qui voit quoi", "title": "Chacun son écran, selon son rôle",
              "md": "| Rôle | Ce qu'il voit | Ce qu'il fait |\n|---|---|---|\n"
@@ -612,7 +614,7 @@ HUBS = [
                    "| Qualité | Les lots en contrôle | Bloque et lève les blocages |\n"
                    "| Direction | Délais, retards et causes | Lit le rapport hebdomadaire |\n\n"
                    "Un même compte peut cumuler plusieurs rôles. **Pas de suivi individuel** : la charge se montre par compétence et par équipe."},
-            {"type": "split", "eyebrow": "Vos données, votre contrôle", "title": "Le planning passe par vous, pas par la machine",
+            {"type": "split", "eyebrow": "Vos données, votre contrôle", "title": "Vous validez le planning",
              "md": "Le planificateur-optimisateur se branche **en lecture seule** sur votre ERP : il lit, il n'écrit pas. "
                    "Le retour vers l'ERP se fait uniquement par fichier, quand vous le décidez.\n\n"
                    "Avant tout passage par l'IA, les noms des clients et des opérateurs sont remplacés par des codes, et l'IA ne reçoit que ce dont elle a besoin.",
@@ -629,14 +631,14 @@ HUBS = [
                                                          "une option pensée pour les ateliers aux exigences fortes, comme l'aéronautique ou la défense."},
                  {"title": "Hébergé en France", "text": "Vous déposez vos fichiers, ou une petite passerelle lit vos données en lecture seule. Rien à installer sur vos postes."},
              ]},
-            {"type": "cards", "eyebrow": "Ce que ça remplace", "title": "Sortir d'Excel, sans tout jeter",
+            {"type": "cards", "eyebrow": "Ce que ça remplace", "title": "Ce que devient votre Excel",
              "items": [
-                 {"title": "Le fichier Excel", "text": "Vos fichiers restent une source de données. Le calcul et la replanification, eux, ne se font plus à la main.",
+                 {"title": "Le fichier Excel", "text": "Vos fichiers restent une source de données. L'outil se charge du calcul et de la replanification.",
                   "href": "/blog/planifier-atelier-excel/", "more": "Planifier sur Excel : jusqu'où ça tient"},
-                 {"title": "Le tableau blanc", "text": "La vue d'ensemble reste, mais à jour : chaque poste voit sa liste, la direction voit les délais."},
+                 {"title": "Le tableau blanc", "text": "Vous gardez la vue d'ensemble, à jour : chaque poste voit sa liste et la direction voit les délais."},
                  {"title": "Le planning de l'ERP", "text": "Votre ERP reste la référence pour les commandes et les stocks. Le planificateur en tire un planning réaliste et lui renvoie un fichier."},
              ]},
-            {"type": "steps", "tint": True, "eyebrow": "Mise en place", "title": "Six étapes, sans bascule forcée",
+            {"type": "steps", "tint": True, "eyebrow": "Mise en place", "title": "Six étapes avant de basculer",
              "lede": "Vous gardez votre planning actuel tant que vous n'êtes pas convaincu.",
              "items": [
                  ("Échange", "Sur votre façon de planifier : qui décide, avec quels outils, quelles règles."),
@@ -654,7 +656,7 @@ HUBS = [
                          "Trois situations vécues (panne, urgence, retard matière) à rejouer en marche en parallèle", "Les questions encore ouvertes"],
              "meta": "Une page de synthèse, sans chiffre de gain promis."},
             {"type": "quiz", "id": "auto-test", "eyebrow": "Auto-test", "title": "Votre planning est-il fragile ?",
-             "lede": "Huit questions, une minute. Répondez honnêtement : personne d'autre que vous ne verra les réponses.",
+             "lede": "Huit questions, une minute. Répondez sans filtre : personne d'autre que vous ne verra les réponses.",
              "questions": [
                  "Refaites-vous le planning à la main après chaque panne ?",
                  "Pour répondre « quand peut-on livrer ? », devez-vous reconstruire le planning ?",
@@ -669,7 +671,7 @@ HUBS = [
                  (0, "**Votre planning tient plutôt bien.** Le diagnostic peut confirmer où se trouvent vos marges, et ce qui casserait en premier.\n\n"
                      "[Parlons de votre atelier →](/audit-gratuit/?secteur=industrie#contact)"),
                  (3, "**Votre planning a des points fragiles.** Il tient tant que rien ne bouge, et vous coûte du temps dès qu'un aléa arrive. "
-                     "C'est exactement ce que le diagnostic regarde.\n\n[Parlons de votre atelier →](/audit-gratuit/?secteur=industrie#contact)"),
+                     "Le diagnostic regarde ce point.\n\n[Parlons de votre atelier →](/audit-gratuit/?secteur=industrie#contact)"),
                  (6, "**Votre planning repose sur des reconstructions à la main.** Chaque aléa se paie en heures et en délais incertains. "
                      "Trente minutes suffisent pour voir ce qu'un moteur d'ordonnancement changerait chez vous.\n\n"
                      "[Parlons de votre atelier →](/audit-gratuit/?secteur=industrie#contact)"),
@@ -682,7 +684,7 @@ HUBS = [
              "La planification de production décide quoi produire et en quelle quantité sur les semaines à venir. L'ordonnancement d'atelier décide qui fait quoi, sur quelle machine, dans quel ordre et à quelle heure. "
              "Le planificateur-optimisateur travaille sur l'ordonnancement, à partir de votre plan. Voir [ordonnancement ou planification : quelle différence](/blog/ordonnancement-ou-planification/)."),
             ("L'IA calcule-t-elle le planning ?",
-             "Non. Le planning est calculé par un algorithme, pas par l'IA. L'IA met vos données en forme, explique les choix et vous aide à formuler vos règles."),
+             "Non. Un algorithme calcule le planning. L'IA met vos données en forme, explique les choix et vous aide à formuler vos règles."),
             ("L'IA va-t-elle décider à ma place ?",
              "Non. Rien n'est publié sans votre validation. Vous voyez l'impact de chaque changement avant de confirmer, et vous pouvez toujours refuser."),
             ("Faut-il changer d'ERP ?",
@@ -718,23 +720,23 @@ HUBS = [
         "description": "Audit d'automatisation gratuit : 30 minutes en visio pour repérer les tâches à automatiser dans votre entreprise. Sans engagement, réponse sous 24 h.",
         "eyebrow": "Audit gratuit et sans engagement",
         "h1": "Audit d'automatisation gratuit : 30 minutes pour repérer ce qui peut l'être",
-        "lede": "Un audit IA pour entreprise, sans jargon et sans engagement : on identifie ensemble les tâches qui vous coûtent le plus d'heures, "
-                "et on vous dit ce qui peut être automatisé, avec quels outils, pour quel gain.",
+        "lede": "Pendant cet audit IA pour entreprise, sans engagement, nous cherchons avec vous les tâches qui vous coûtent le plus d'heures, "
+                "puis nous vous disons ce qui peut être automatisé, avec quels outils, pour quel gain.",
         "cta": "Remplir le formulaire",
         "cta_href": "#contact",
         "points": ["30 minutes en visio", "Sans préparation", "Réponse sous 24 h"],
         "blocks": [
-            {"type": "steps", "eyebrow": "Déroulé", "title": "Ce qui se passe, concrètement",
-             "lede": "Un audit, trois temps. Rien à préparer.",
+            {"type": "steps", "eyebrow": "Déroulé", "title": "Le déroulé de l'audit",
+             "lede": "Vous n'avez rien à préparer.",
              "items": [
                  ("Vous décrivez", "Par le formulaire ci-dessous, en une phrase : la tâche qui vous coûte le plus de temps."),
                  ("On échange 30 minutes", "En visio, on passe en revue vos outils, vos tâches répétitives et vos priorités."),
                  ("Vous recevez une liste priorisée", "Ce qui peut être automatisé, avec quels outils, et le gain de temps estimé pour chaque point."),
              ]},
             {"type": "split", "tint": True, "eyebrow": "Livrable", "title": "Ce que vous recevez à l'issue de l'audit",
-             "md": "Une liste claire, classée par rapport gain/effort. Vous pouvez en faire ce que vous voulez : la mettre en œuvre avec nous, avec vos équipes, ou l'oublier. **Aucune relance commerciale.**",
+             "md": "Une liste classée par rapport gain/effort, que vous pouvez mettre en œuvre avec nous, avec vos équipes, ou laisser de côté. **Aucune relance commerciale.**",
              "bullets": ["Les tâches à automatiser, classées par priorité", "Les outils concernés et ce qu'on peut brancher", "Le gain de temps estimé, tâche par tâche", "Une idée du coût et du délai avant tout devis"]},
-            {"type": "form", "eyebrow": "Contact", "title": "Prêt à gagner du temps **dès ce mois-ci** ?",
+            {"type": "form", "eyebrow": "Contact", "title": "Quelle tâche voulez-vous **ne plus faire** ?",
              "lede": "Décrivez-nous la tâche qui vous coûte le plus d'heures. On vous répond sous 24 h avec une première piste, même si on ne travaille pas ensemble.",
              "bullets": ["30 minutes en visio, sans préparation", "Une liste priorisée de ce qui peut être automatisé", "Aucun engagement, aucune relance commerciale"],
              "variants": {"industrie": {
@@ -745,16 +747,16 @@ HUBS = [
             {"type": "faq", "title": "Questions sur l'audit"},
         ],
         "faq": [
-            ("L'audit est-il vraiment gratuit ?",
+            ("L'audit est-il gratuit ?",
              "Oui, sans condition et sans engagement. C'est notre façon de montrer ce qu'on sait faire, et de vous donner une vision utile même si vous décidez de ne pas continuer avec nous."),
             ("Que dois-je préparer ?",
-             "Rien. Pensez simplement à la tâche qui vous fait perdre le plus de temps, et aux outils que vous utilisez. On construit le reste ensemble."),
+             "Rien. Pensez à la tâche qui vous fait perdre le plus de temps, et aux outils que vous utilisez. On construit le reste ensemble."),
             ("Quelles entreprises sont concernées ?",
              "Les PME à partir du moment où au moins une personne répète les mêmes tâches chaque semaine. Nous avons une expérience particulière auprès des cabinets de recrutement et des concessions automobiles, et développons un [planificateur-optimisateur pour l'industrie](/industrie/)."),
             ("Et après l'audit ?",
              "Vous recevez un devis sur mesure, chantier par chantier, si vous le souhaitez. Vous choisissez ce que vous lancez, et vous pouvez commencer par une seule automatisation."),
-            ("Mes données restent-elles confidentielles ?",
-             "Oui. Vous n'avez rien à transmettre de sensible pour l'audit, et nous ne réutilisons pas vos informations à d'autres fins."),
+            ("Que faites-vous de mes informations ?",
+             "Vous n'avez rien de sensible à transmettre pour l'audit, et nous ne réutilisons pas vos informations à d'autres fins."),
         ],
     },
 ]
@@ -779,7 +781,7 @@ TOULOUSE_GUIDE = {
     "eyebrow": "Guide local · Toulouse",
     "h1": "Automatisation à Toulouse : par où commencer pour une PME",
     "lede": "Devis, relances, reporting, saisie entre logiciels : les tâches répétitives coûtent des heures à la plupart des PME toulousaines. "
-            "Ce guide explique ce qu'on peut automatiser, comment choisir les outils et comment démarrer sans projet lourd.",
+            "Vous trouverez ici ce qu'on peut automatiser, comment choisir les outils et comment démarrer petit.",
     "points": ["Guide pratique pour dirigeants", "Vos outils actuels conservés", "Audit gratuit en visio"],
     "blocks": [
         {"type": "pains", "eyebrow": "Le quotidien", "title": "Les tâches qui prennent le plus de temps",
@@ -799,9 +801,9 @@ TOULOUSE_GUIDE = {
              {"title": "Agents IA", "text": "Un assistant qui répond aux demandes, qualifie et prépare les réponses, sous votre contrôle.", "href": "/agents-ia/", "more": "Découvrir les agents IA"},
              {"title": "Outils d'automatisation", "text": "Make, n8n ou Zapier : comment choisir selon votre équipe et vos données.", "href": "/blog/make-vs-n8n-vs-zapier/", "more": "Comparer les outils"},
          ]},
-        {"type": "split", "eyebrow": "Le contexte toulousain", "title": "Une ville où les PME travaillent beaucoup avec des documents et des commandes",
+        {"type": "split", "eyebrow": "Le contexte toulousain", "title": "Aéronautique, sous-traitance, services : beaucoup de documents à traiter",
          "md": "Toulouse concentre une forte activité aéronautique et spatiale, avec un tissu dense de sous-traitants, de bureaux d'études et de PME de services. "
-               "Ces entreprises manipulent beaucoup de devis, de cahiers des charges, de commandes et de relances. C'est là que l'automatisation rend le plus de temps.\n\n"
+               "Ces entreprises manipulent beaucoup de devis, de cahiers des charges, de commandes et de relances. L'automatisation y rend le plus de temps.\n\n"
                "Le travail se fait à distance, en visio, pour l'audit comme pour la mise en place. Une agence d'automatisation, ou un consultant en automatisation qui connaît l'IA pour PME, peut vous accompagner de l'audit au suivi.",
          "bullets": ["Devis et suivi de commandes chez les sous-traitants", "Classement des documents techniques", "Relances et facturation dans les services", "Reporting d'activité sans ressaisie"]},
         {"type": "split", "tint": True, "reverse": True, "eyebrow": "Choisir ses outils", "title": "Quelle plateforme pour relier vos logiciels ?",
@@ -828,7 +830,7 @@ TOULOUSE_GUIDE = {
         ("Quelle différence entre automatisation et IA ?",
          "L'automatisation exécute des règles fixes. L'IA traite ce qui est flou, comme un email mal formulé ou un document scanné. Les deux se combinent très bien."),
         ("Faut-il changer nos logiciels ?",
-         "Non. On relie les outils que vous utilisez déjà, et on ne remplace un logiciel que s'il bloque vraiment."),
+         "Non. On relie les outils que vous utilisez déjà, et on ne remplace un logiciel que s'il bloque."),
     ],
 }
 

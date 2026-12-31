@@ -3,8 +3,9 @@ title: Comment automatiser une PME, étape par étape
 description: Comment automatiser une PME : repérer les tâches, chiffrer le gain, choisir l'outil, démarrer petit et mesurer. Une méthode en six étapes.
 segment: pme
 related: exemples-automatisation-pme, outils-automatisation-pme, prix-automatisation
+summary: Listez vos tâches répétitives, chiffrez le temps qu'elles prennent, retenez-en deux ou trois, puis automatisez la plus simple en deux semaines au plus. Le choix de l'outil vient après.
 ---
-**Comment automatiser une PME** sans se perdre dans un projet interminable ? En démarrant petit, en choisissant les tâches avant les outils et en mesurant chaque étape. Voici la méthode que nous suivons.
+**Comment automatiser une PME** sans y passer l'année ? Démarrez petit, choisissez les tâches avant les outils et mesurez chaque étape. Notre méthode tient dans les étapes ci-dessous.
 
 ## Étape 1 : lister les tâches répétitives
 
@@ -39,4 +40,4 @@ Comparez le temps passé avant et après. Notez les erreurs évitées. Puis pass
 
 ## Et si vous ne voulez pas le faire seul ?
 
-C'est possible, et beaucoup de PME le font. Mais un regard extérieur accélère l'étape 1 à 3, là où l'on perd le plus de temps. Notre [audit gratuit](/audit-gratuit/) en 30 minutes couvre précisément ces trois étapes. Vous pouvez aussi découvrir notre approche sur la page [automatisation pour PME](/automatisation-pme/).
+Vous pouvez mener ces étapes vous-même. Un regard extérieur accélère surtout les trois premières. Notre [audit gratuit](/audit-gratuit/) en 30 minutes couvre précisément ces trois étapes. Vous pouvez aussi découvrir notre approche sur la page [automatisation pour PME](/automatisation-pme/).

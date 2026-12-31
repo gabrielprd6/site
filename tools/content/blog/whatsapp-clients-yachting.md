@@ -5,8 +5,9 @@ segment: yachting
 hub: /yachting/
 related: relancer-client-charter, crm-courtier-yachting, gerer-demandes-charter
 date: 2026-12-20
+summary: Gardez WhatsApp pour parler au client, et recopiez ou synchronisez l'essentiel dans sa fiche pour que toute l'équipe retrouve l'échange.
 ---
-Dans le yachting, beaucoup d'échanges passent par WhatsApp : c'est rapide, personnel, et c'est l'outil que les clients utilisent déjà. Le problème n'est pas l'outil. C'est que ces conversations restent **dans le téléphone d'un broker**, hors du CRM.
+Dans le yachting, beaucoup d'échanges passent par WhatsApp : c'est rapide, personnel, et c'est l'outil que les clients utilisent déjà. Ces conversations restent pourtant **dans le téléphone d'un broker**, hors du CRM.
 
 ## Le risque de laisser WhatsApp hors du circuit
 
@@ -21,7 +22,7 @@ Selon votre configuration, plusieurs approches existent. Un compte **WhatsApp Bu
 
 ## Garder le ton personnel
 
-Centraliser ne veut pas dire standardiser. Les messages restent écrits par vos brokers, avec leur manière. L'automatisation peut proposer un brouillon ou une relance, mais l'envoi sensible passe par un humain.
+Vos brokers continuent d'écrire les messages à leur manière. L'automatisation peut proposer un brouillon ou une relance, mais l'envoi sensible passe par un humain.
 
 ## Précautions à prendre
 
@@ -35,4 +36,4 @@ Sans tout changer, vous pouvez déjà : créer la fiche à partir du premier mes
 
 ## À retenir
 
-WhatsApp est un excellent canal de relation. L'objectif est qu'il **alimente** votre mémoire clients, pas qu'il la remplace.
+Gardez WhatsApp pour la relation et faites-le **alimenter** votre fiche client.

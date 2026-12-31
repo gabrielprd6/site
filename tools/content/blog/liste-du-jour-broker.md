@@ -5,8 +5,9 @@ segment: yachting
 hub: /yachting/
 related: scoring-leads-yachting, crm-courtier-yachting, gerer-demandes-charter
 date: 2026-12-20
+summary: La liste du jour classe les demandes par priorité et donne la raison du classement, avec la prochaine action à mener. Le broker peut toujours changer l'ordre.
 ---
-Le matin, un broker ouvre sa messagerie, son téléphone, son CRM. Chaque outil donne une partie du tableau. Le temps de tout recouper, la matinée est déjà entamée. La **liste du jour** réduit cette étape à un seul écran.
+Le matin, vous ouvrez votre messagerie, votre téléphone et votre CRM, puis vous recoupez. La matinée est déjà entamée. La **liste du jour** réduit cette étape à un seul écran.
 
 ## Ce que contient la liste
 
@@ -24,7 +25,7 @@ Une ligne par demande ou par action, classée de la plus prioritaire à la moins
 
 ## Une préparation faite avant l'appel
 
-L'intérêt principal est ailleurs : le broker n'a plus à rechercher l'historique. Il décroche en connaissant le client. L'échange est plus naturel, plus utile, et le client sent qu'on s'occupe de lui.
+Le broker n'a plus à rechercher l'historique. Il décroche en connaissant le client, qui sent qu'on s'occupe de lui.
 
 ## Comment elle se construit
 
@@ -41,4 +42,4 @@ L'intérêt principal est ailleurs : le broker n'a plus à rechercher l'historiq
 
 ## Ce que cela libère
 
-Le temps gagné sur le tri et la préparation ne disparaît pas : il est consacré aux rendez-vous, aux appels et à l'accompagnement des clients à bord. C'est le sens même de cette organisation : **moins de travail en amont, plus de temps avec les clients**.
+Le temps gagné sur le tri et la préparation va aux rendez-vous, aux appels et à l'accompagnement des clients à bord. Vous passez **moins de temps en amont et plus avec vos clients**.

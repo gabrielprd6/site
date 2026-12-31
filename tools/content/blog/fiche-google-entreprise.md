@@ -4,8 +4,21 @@ description: Comment optimiser sa fiche Google entreprise : informations, catég
 segment: pme
 hub: /visibilite-web/
 related: comment-automatiser-une-pme, automatiser-relances-clients
+summary: Validez la fiche, remplissez chaque information, choisissez la bonne catégorie principale et demandez un avis à vos clients. Google classe les fiches selon la pertinence, la distance et la notoriété.
+sources: Google, conseils pour améliorer votre classement local | https://support.google.com/business/answer/7091?hl=fr
+sources_date: 2026-12-29
 ---
-Pour beaucoup de recherches locales (« plombier près de moi », « cabinet comptable à Lyon »), la première chose que voit un internaute est une fiche Google avec une carte, une note et des avis. Savoir **optimiser sa fiche Google entreprise** est donc l'un des moyens les plus rentables d'améliorer sa visibilité.
+Tapez « plombier près de moi » ou « cabinet comptable à Lyon » : Google affiche d'abord des fiches avec une carte, une note et des avis. Vous gagnez donc à **optimiser votre fiche Google entreprise**.
+
+## Ce que Google regarde
+
+Google indique [trois facteurs pour le classement local](https://support.google.com/business/answer/7091?hl=fr) :
+
+- la **pertinence** : la fiche correspond à la recherche, d'où l'intérêt de tout remplir ;
+- la **distance** entre votre établissement et la personne qui cherche ;
+- la **notoriété** : les sites qui renvoient vers vous, le nombre d'avis et leur note.
+
+Vous ne pouvez rien changer à la distance, et Google précise qu'on ne peut pas payer pour un meilleur classement. Travaillez donc les deux autres.
 
 ## 1. Revendiquer et vérifier la fiche
 
@@ -49,8 +62,8 @@ Actualités, offres, réalisations : des publications régulières montrent que 
 
 Google fournit des statistiques : combien de personnes ont vu la fiche, appelé, demandé un itinéraire. Regardez-les chaque mois pour voir ce qui fonctionne.
 
-## Et le site ?
+## Et votre site ?
 
-La fiche renvoie vers votre site : il doit tenir ses promesses, être rapide, lisible sur mobile et présenter clairement vos services. C'est tout l'objet de notre travail en [visibilité web](/visibilite-web/).
+La fiche renvoie vers votre site, qui doit être rapide, lisible sur mobile et présenter vos services sans détour. Nous y travaillons en [visibilité web](/visibilite-web/).
 
 Pour faire le point sur votre présence en ligne, demandez l'[audit gratuit](/audit-gratuit/).

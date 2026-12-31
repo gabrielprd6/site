@@ -3,8 +3,11 @@ title: IA en recrutement et RGPD : les règles à respecter
 description: IA et RGPD en recrutement : base légale, durée de conservation, information des candidats, décision humaine et risques. Les repères pour un cabinet.
 segment: recrutement
 related: retrouver-anciens-candidats, double-saisie-ats, ia-comptes-rendus
+summary: Vous pouvez utiliser l'IA en recrutement à condition d'informer les candidats, de limiter la conservation (deux ans en principe pour un vivier, selon la CNIL) et de laisser la décision au recruteur.
+sources: CNIL, recrutement et données personnelles dans les TPE/PME | https://www.cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser ;; CNIL, profilage et décision entièrement automatisée | https://www.cnil.fr/fr/profilage-et-decision-entierement-automatisee ;; Règlement européen sur l'IA, annexe III | https://artificialintelligenceact.eu/annex/3/ ;; Commission européenne, report des échéances du règlement sur l'IA | https://transition-pathways.europa.eu/adv-man/legislation/ai-act-digital-omnibus-high-risk-deadlines-postponed-machinery-carved-out
+sources_date: 2026-12-29
 ---
-Les données de candidats sont parmi les plus sensibles qu'une entreprise manipule : identité, parcours, parfois situation personnelle. Introduire de l'IA dans le recrutement n'est pas interdit, mais le cadre est exigeant. Voici les repères pour **utiliser l'IA en recrutement dans le respect du RGPD**.
+Vos fichiers candidats contiennent des identités, des parcours et parfois des situations personnelles. Vous pouvez utiliser l'IA sur ces données, dans un cadre exigeant. Les repères qui suivent vous aident à **utiliser l'IA en recrutement dans le respect du RGPD**.
 
 *Ce guide donne des repères généraux et ne constitue pas un conseil juridique. Pour votre situation précise, consultez un juriste ou votre délégué à la protection des données.*
 
@@ -14,17 +17,17 @@ Vous devez pouvoir dire pourquoi vous traitez les données (gérer une candidatu
 
 ## 2. Informer les candidats
 
-Une candidature doit s'accompagner d'une information claire : qui traite les données, pourquoi, combien de temps, quels droits. Si une IA intervient dans le tri, la lecture ou la recherche, il convient de le mentionner.
+Une candidature doit s'accompagner d'une information claire : qui traite les données, pourquoi, combien de temps, quels droits. La [CNIL](https://www.cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser) demande de signaler l'existence d'une décision automatisée, par exemple un algorithme qui trie les candidatures. Elle rappelle aussi d'informer le CSE avant d'introduire une méthode d'aide au recrutement.
 
 ## 3. Limiter la durée de conservation
 
-Les données ne doivent pas être gardées indéfiniment. La CNIL propose des repères sur les durées pour les candidatures non retenues : en pratique, une durée de l'ordre de deux ans après le dernier contact est souvent citée comme référence, à confirmer pour votre cas. Une [base de candidats interrogeable](/blog/retrouver-anciens-candidats/) doit donc **purger ou anonymiser** automatiquement.
+Les données ne doivent pas être gardées indéfiniment. Pour garder un CV dans un vivier après une réponse négative, la [CNIL](https://www.cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser) fixe un repère : en principe **deux ans au plus après le dernier contact**, et à condition d'en avoir informé le candidat. Une [base de candidats interrogeable](/blog/retrouver-anciens-candidats/) doit donc **purger ou anonymiser** automatiquement.
 
 ## 4. Ne pas laisser la machine décider seule
 
-Le RGPD protège contre les décisions fondées **exclusivement** sur un traitement automatisé lorsqu'elles ont un effet significatif sur la personne. Écarter un candidat en est un exemple. Notre principe : l'IA **prépare** (résumé, extraction, rapprochement avec une mission), le recruteur **décide**.
+Le RGPD, dans son [article 22](https://www.cnil.fr/fr/profilage-et-decision-entierement-automatisee), protège contre les décisions fondées **exclusivement** sur un traitement automatisé lorsqu'elles ont un effet significatif sur la personne. Écarter un candidat en est un exemple. Notre principe : l'IA **prépare** (résumé, extraction, rapprochement avec une mission), le recruteur **décide**.
 
-Par ailleurs, le règlement européen sur l'IA classe les systèmes utilisés pour le recrutement parmi les usages à haut risque, soumis à des exigences particulières. Informez-vous sur les obligations applicables à votre cas.
+Le règlement européen sur l'IA classe à haut risque les systèmes qui [filtrent les candidatures ou évaluent les candidats](https://artificialintelligenceact.eu/annex/3/). Les obligations propres à ces systèmes, attendues au départ pour août 2026, ont été [reportées au 2 décembre 2027](https://transition-pathways.europa.eu/adv-man/legislation/ai-act-digital-omnibus-high-risk-deadlines-postponed-machinery-carved-out). Profitez de ce délai pour recenser vos outils et demander à chaque éditeur où il en est.
 
 ## 5. Éviter les biais
 

@@ -3,8 +3,9 @@ title: Automatiser le CRM d'une agence immobilière
 description: Automatisation du CRM d'agence immobilière : contacts, biens, mandats et visites reliés, rappels automatiques et suivi des commissions.
 segment: immo
 related: leads-immobilier, relances-immobilier, veille-annonces-immobilieres
+summary: Reliez les portails, le site et le téléphone au logiciel de votre agence pour que chaque contact y crée sa fiche. Les relances et le calcul des commissions viennent ensuite.
 ---
-Une agence immobilière jongle avec plusieurs types d'informations : des contacts (acquéreurs, vendeurs, locataires), des biens, des mandats, des visites, des offres. Quand tout cela est éparpillé, on perd des occasions. L'**automatisation du CRM d'une agence immobilière** relie ces éléments et alimente la fiche sans saisie supplémentaire.
+Votre agence suit à la fois des contacts (acquéreurs, vendeurs, locataires), des biens, des mandats, des visites, des offres. Éparpillées, ces informations vous font perdre des ventes. L'**automatisation du CRM d'une agence immobilière** relie ces éléments et alimente la fiche sans saisie supplémentaire.
 
 ## Ce qu'un CRM d'agence doit relier
 
@@ -34,7 +35,7 @@ Quand les ventes sont renseignées au bon endroit, on peut automatiser :
 
 Les règles de partage doivent être précisément décrites avant l'automatisation. L'outil les applique, il ne les invente pas.
 
-## Compléter votre logiciel, pas le remplacer
+## Garder votre logiciel et le compléter
 
 Les logiciels du secteur sont souvent installés depuis des années, et les changer coûte cher en temps. Notre approche est de **vous brancher à l'existant** avec [Make ou n8n](/automatisation-make-n8n/), via l'API quand elle existe, ou des échanges de fichiers. On vérifie ce qui est possible avant tout engagement.
 
@@ -48,4 +49,4 @@ Un premier chantier utile consiste à **recevoir automatiquement tous les contac
 - **Adoption** : les agents doivent y trouver un bénéfice immédiat.
 - **RGPD** : consentement, durée de conservation, droits des personnes. Voir [l'IA conforme au RGPD en entreprise](/blog/ia-rgpd-entreprise/).
 
-Pour voir ce qu'on peut brancher dans votre agence : page [immobilier](/immobilier/) ou [audit gratuit](/audit-gratuit/).
+Pour voir ce qu'on peut brancher dans votre agence : page [automatisation pour PME](/automatisation-pme/) ou [audit gratuit](/audit-gratuit/).

@@ -13,7 +13,7 @@ Règles d'écriture :
 EXTRA = {
     "toulouse": {
         "tagline": "Aéronautique, spatial et bureaux d'études",
-        "lede": "Entre les sous-traitants de l'aéronautique, les acteurs du spatial et les bureaux d'études, les PME toulousaines vivent de documents, "
+        "lede": "Entre les sous-traitants de l'aéronautique, les acteurs du spatial et les bureaux d'études, les PME toulousaines traitent beaucoup de documents, "
                 "de devis techniques et de suivi de commandes. Croisia, agence d'automatisation et d'IA, relie vos outils pour que ce travail de fond "
                 "ne repose plus sur la mémoire de vos équipes.",
         "desc": "Agence d'automatisation et d'IA pour PME à Toulouse : sous-traitance aéronautique, bureaux d'études, Labège, Blagnac. Audit gratuit en visio.",
@@ -35,15 +35,15 @@ EXTRA = {
                     "1. l'email entrant crée la fiche dans le CRM ;\n2. une IA lit le cahier des charges et en résume les points clés ;\n"
                     "3. le chargé d'affaires reçoit la fiche et le résumé, et prépare le devis ;\n4. une relance part si le client n'a pas répondu au bout de quelques jours.",
         "sectors": {
-            "recrutement": "De nombreux cabinets toulousains recrutent des ingénieurs et des techniciens pour l'aéronautique, le spatial et le numérique. Les relances candidats, la base de profils interrogeable et les comptes rendus d'entretien y font gagner un temps précieux.",
+            "recrutement": "De nombreux cabinets toulousains recrutent des ingénieurs et des techniciens pour l'aéronautique, le spatial et le numérique. Les relances candidats, la base de profils interrogeable et les comptes rendus d'entretien y font gagner des heures.",
             "auto": "Dans l'agglomération, les concessions et les marchands de véhicules d'occasion gagnent du temps sur le sourcing d'annonces et sur la qualification des demandes reçues par le site, le téléphone et les plateformes.",
-            "ind": "Les sous-traitants de l'aéronautique et du spatial de l'agglomération travaillent sur des séries et des cadences qui changent vite : un planning recalculé après chaque aléa y gagne en fiabilité.",
+            "ind": "Les sous-traitants de l'aéronautique et du spatial de l'agglomération travaillent sur des séries et des cadences qui changent vite : un planning recalculé après chaque aléa y reste juste.",
         },
         "faq": [
             ("Un consultant en automatisation peut-il se déplacer à Toulouse ?", "L'audit se fait en visio, ce qui suffit dans la plupart des cas. Comme notre école, l'ENAC, est à Toulouse, un rendez-vous sur place dans l'agglomération peut être étudié selon le projet."),
             ("Pouvez-vous travailler avec des entreprises de l'aéronautique ?", "Nous venons de l'aviation civile et connaissons ses exigences de rigueur et de traçabilité. Les automatisations sont documentées et contrôlées ; pour des données sensibles, on privilégie un hébergement maîtrisé, par exemple l'auto-hébergement avec n8n."),
-            ("Mes documents techniques peuvent-ils être traités par une IA ?", "Oui, à condition de cadrer l'usage : l'IA lit vos documents, résume et retrouve l'information, mais ne diffuse rien en dehors de l'environnement choisi. Pour des documents confidentiels, on limite les accès et on définit l'hébergement avec vous."),
-            ("Par quoi commencer pour un bureau d'études ?", "Par le flux d'entrée : les demandes de devis et leurs pièces jointes. Créer la fiche, résumer le cahier des charges et relancer automatiquement sont trois gains rapides, mesurables dès les premières semaines."),
+            ("Mes documents techniques peuvent-ils être traités par une IA ?", "Oui, à condition de cadrer l'usage : l'IA lit vos documents, résume et retrouve l'information, mais ne diffuse rien en dehors de l'environnement choisi. Pour des documents sensibles, on limite les accès et on définit l'hébergement avec vous."),
+            ("Par quoi commencer pour un bureau d'études ?", "Par le flux d'entrée : les demandes de devis et leurs pièces jointes. Créer la fiche, résumer le cahier des charges et relancer automatiquement apportent un gain que vous mesurez dès les premières semaines."),
         ],
         "cta_title": "Un projet à Toulouse ? Parlons-en 30 minutes.",
         "cta_text": "Décrivez-nous la tâche qui vous coûte le plus de temps dans votre bureau d'études, votre atelier ou votre cabinet toulousain. L'audit est gratuit, en visio, sans engagement.",
@@ -59,9 +59,9 @@ EXTRA = {
         "poles_title": "Les grands bassins d'activité de l'Île-de-France",
         "poles": [
             ("La Défense et les sièges sociaux", "Un quartier d'affaires qui concentre sièges sociaux et filiales. Les PME qui y gravitent (prestataires, cabinets, sous-traitants de services) jonglent avec des référencements fournisseurs, des demandes de devis et de longs cycles de validation."),
-            ("Station F et l'écosystème startup", "Autour de ce campus, des jeunes entreprises qui grandissent vite et mettent en place leurs processus au fil de l'eau : facturation, accueil des clients, suivi. Automatiser tôt leur évite de recruter pour de l'administratif."),
+            ("Station F et l'écosystème startup", "Autour de ce campus, des jeunes entreprises qui grandissent vite et mettent en place leurs processus au fil de l'eau : facturation, accueil des clients, suivi. En automatisant tôt, elles évitent de recruter pour de l'administratif."),
             ("Paris-Saclay et la recherche", "Sur le plateau de Saclay, des laboratoires, des écoles et des entreprises techniques. Les besoins : gestion de documents, comptes rendus et suivi de projets de recherche et développement."),
-            ("Le centre et le Sentier", "Agences, cabinets de conseil, juristes, recruteurs : de petites structures très sollicitées, dont la valeur tient à la réactivité, à la précision et au suivi de chaque contact."),
+            ("Le centre et le Sentier", "Agences, cabinets de conseil, juristes, recruteurs : de petites structures très sollicitées qui doivent répondre vite et suivre chaque contact."),
         ],
         "scenario_title": "Exemple : un cabinet de conseil submergé de demandes",
         "scenario": "Exemple type. Un cabinet de conseil parisien de douze personnes reçoit des demandes par son site, par email et par LinkedIn. Chaque demande est lue, classée et répartie à la main, parfois avec un jour de retard.\n\n"
@@ -69,8 +69,8 @@ EXTRA = {
                     "- toutes les demandes arrivent dans un seul CRM, sans doublon ;\n- l'agent pose les questions habituelles (besoin, calendrier, budget) et résume la demande ;\n"
                     "- la fiche est attribuée au bon associé, avec un accusé de réception envoyé immédiatement ;\n- les demandes sans suite sont relancées automatiquement.",
         "sectors": {
-            "recrutement": "Paris concentre un grand nombre de cabinets de recrutement. Entre la double saisie dans l'ATS, les relances candidats et la prospection de clients, l'automatisation rend du temps de conversation avec les candidats.",
-            "auto": "Pour les concessions et les marchands d'Île-de-France, où le stock se renouvelle vite, la veille d'annonces, la qualification des leads et les relances après essai font la différence.",
+            "recrutement": "Paris concentre un grand nombre de cabinets de recrutement. Entre la double saisie dans l'ATS, les relances candidats et la prospection de clients, l'automatisation vous rend du temps à passer avec les candidats.",
+            "auto": "Pour les concessions et les marchands d'Île-de-France, où le stock se renouvelle vite, la veille d'annonces, la qualification des leads et les relances après essai vous évitent de perdre des clients.",
             "ind": "Ateliers et sous-traitants de l'Île-de-France : des commandes urgentes et des matières en retard au quotidien. Un planning qui se recalcule donne au commercial une date fiable.",
         },
         "faq": [
@@ -80,12 +80,12 @@ EXTRA = {
             ("Faut-il être à Paris intra-muros ?", "Non, l'Île-de-France entière est concernée, de La Défense à Saclay en passant par la Plaine Saint-Denis : le travail se fait à distance."),
         ],
         "cta_title": "Une demande à traiter plus vite à Paris ?",
-        "cta_text": "Dites-nous quelle tâche mange le temps de votre équipe en Île-de-France. L'audit dure 30 minutes, il est gratuit et sans engagement.",
+        "cta_text": "Dites-nous quelle tâche prend le temps de votre équipe en Île-de-France. L'audit dure 30 minutes, il est gratuit et sans engagement.",
     },
     "lyon": {
         "tagline": "Industrie, santé, numérique et logistique",
-        "lede": "Lyon et sa métropole réunissent industrie, santé, numérique et logistique, avec des entreprises qui n'utilisent presque jamais les mêmes outils. "
-                "Croisia, agence d'automatisation et d'IA, relie ces outils entre eux plutôt que de vous demander d'en changer.",
+        "lede": "Lyon et sa métropole réunissent industrie, santé, numérique et logistique, avec des entreprises aux outils très différents. "
+                "Croisia, agence d'automatisation et d'IA, relie ces outils entre eux et vous gardez les vôtres.",
         "desc": "Agence d'automatisation et d'IA pour PME à Lyon : industrie, santé, numérique, logistique. Relier vos outils sans les remplacer. Audit gratuit.",
         "h_auto": "Automatisation PME à Lyon : faire parler des outils très différents",
         "h_ia": "IA pour PME à Lyon : transformer des documents en données",
@@ -102,7 +102,7 @@ EXTRA = {
                     "Après automatisation :\n\n"
                     "1. le devis accepté crée automatiquement la commande dans l'outil de gestion ;\n2. le stock disponible est vérifié avant confirmation ;\n"
                     "3. le tableur de livraisons se met à jour tout seul ;\n4. le client reçoit un email de suivi aux étapes clés.\n\n"
-                    "Aucun logiciel n'est remplacé : c'est la liaison qui change.",
+                    "Vous gardez vos logiciels et nous les relions.",
         "sectors": {
             "recrutement": "Les cabinets lyonnais sont souvent spécialisés par filière (industrie, santé, tech). Une base de candidats interrogeable en langage naturel retrouve les bons profils parmi les anciens contacts.",
             "auto": "Pour les concessions de la métropole, un agent IA qualifie les demandes reçues par le site et les plateformes, et les relances après essai partent au bon moment.",
@@ -120,15 +120,15 @@ EXTRA = {
     "marseille": {
         "tagline": "Port, logistique, commerce et tourisme",
         "lede": "À Marseille, entre le port, la logistique, le commerce et le tourisme, beaucoup de petites structures sont débordées par l'administratif. Croisia, agence "
-                "d'automatisation et d'IA, prend en charge les tâches répétitives pour redonner du temps à ceux qui travaillent sur le terrain.",
+                "d'automatisation et d'IA, prend en charge les tâches répétitives de ceux qui travaillent sur le terrain.",
         "desc": "Agence d'automatisation et d'IA pour PME à Marseille : port, logistique, commerce, tourisme. Devis, relances, suivi de dossiers. Audit gratuit.",
         "h_auto": "Automatisation PME à Marseille : moins d'administratif, plus de terrain",
         "h_ia": "IA pour PME à Marseille : un usage à la fois, sans projet lourd",
-        "h_agents": "Agent IA à Marseille : le standard numérique qui ne dort pas",
+        "h_agents": "Agent IA à Marseille : répondre à toute heure",
         "poles_title": "Les zones d'activité de Marseille et de sa région",
         "poles": [
             ("Euroméditerranée et les services", "Un grand quartier de bureaux et de projets urbains, près du port. Sociétés de services, cabinets et prestataires y ont besoin de devis rapides, de suivi client et d'une facturation fluide."),
-            ("Le port et la logistique", "Transporteurs, transitaires, manutention et sous-traitants du port : des dossiers, des documents d'expédition et des relances à suivre en continu."),
+            ("Le port et la logistique", "Transporteurs, transitaires, manutention et sous-traitants du port : des dossiers, des documents d'expédition et des relances à suivre chaque jour."),
             ("Château-Gombert et la technologie", "Un technopôle d'entreprises et de laboratoires au nord-est de la ville. Les besoins y sont proches de ceux d'une PME technique : suivi de projets, documentation et reporting."),
             ("Le Vieux-Port, le commerce et le tourisme", "Restaurants, hébergeurs, commerces, activités de loisirs en saison : des demandes de réservation et d'information à toute heure, souvent traitées au téléphone ou sur les messageries."),
         ],
@@ -144,11 +144,11 @@ EXTRA = {
         },
         "faq": [
             ("Un consultant en automatisation accompagne-t-il les petites structures à Marseille ?", "Oui. Une seule automatisation bien choisie suffit souvent pour démarrer, et on la chiffre avant tout engagement."),
-            ("Peut-on automatiser des tâches très terrain ?", "On n'automatise pas le terrain, mais ce qui l'entoure : devis, planning, relances, suivi de dossiers, documents. C'est ce qui libère du temps pour y être."),
+            ("Peut-on automatiser des tâches très terrain ?", "On automatise ce qui entoure le terrain : devis, planning, relances, suivi de dossiers, documents. Vous avez plus de temps pour y être."),
             ("Comment gérer les demandes qui arrivent au téléphone et sur messagerie ?", "Un agent IA peut tenir le premier niveau sur les messageries et le site : renseigner, prendre les coordonnées, proposer un créneau. Les appels importants vous sont signalés."),
             ("L'audit est-il gratuit pour une entreprise marseillaise ?", "Oui, partout en France : 30 minutes en visio, sans engagement, avec une liste priorisée à la clé."),
         ],
-        "cta_title": "Moins d'administratif à Marseille ?",
+        "cta_title": "Trop d'administratif à Marseille ?",
         "cta_text": "Parlez-nous de ce qui prend le plus de temps dans votre entreprise marseillaise. L'audit est gratuit, en visio, sans engagement.",
     },
     "bordeaux": {
@@ -180,15 +180,15 @@ EXTRA = {
             ("Pouvez-vous intervenir pour une entreprise de négoce ou de services à Bordeaux ?", "Oui. Devis, relances, suivi de commandes et reporting se retrouvent dans la plupart des secteurs ; l'audit gratuit sert à repérer les tâches les plus rentables."),
             ("L'IA peut-elle aider à gérer des clients à l'international ?", "Elle prépare des premières réponses dans plusieurs langues, résume les échanges et classe les demandes. Votre équipe relit ce qui engage l'entreprise avant l'envoi."),
             ("Un consultant en automatisation intervient-il sur place à Bordeaux ?", "L'audit et le suivi se font en visio. Un rendez-vous sur place dans la métropole peut être étudié selon le projet, notamment pour un atelier avec votre équipe."),
-            ("L'automatisation change-t-elle la relation client dans le négoce ?", "Non, elle la protège : les tâches répétitives sont prises en charge, ce qui laisse du temps pour les échanges qui comptent, comme ceux avec vos clients historiques."),
+            ("L'automatisation change-t-elle la relation client dans le négoce ?", "Les tâches répétitives sont prises en charge et vous gardez du temps pour échanger avec vos clients historiques."),
         ],
-        "cta_title": "Un flux de commandes à fluidifier à Bordeaux ?",
+        "cta_title": "Des commandes qui traînent à Bordeaux ?",
         "cta_text": "Racontez-nous comment une commande circule dans votre entreprise. En 30 minutes d'audit gratuit, on repère où elle ralentit.",
     },
     "nantes": {
         "tagline": "Numérique, industrie et services",
         "lede": "À Nantes, l'écosystème numérique, l'industrie et les services forment un tissu d'entreprises déjà à l'aise avec les outils en ligne. Croisia, agence "
-                "d'automatisation et d'IA, relie ces outils entre eux pour que l'information circule sans ressaisie.",
+                "d'automatisation et d'IA, relie ces outils entre eux pour que vous n'ayez plus à ressaisir.",
         "desc": "Agence d'automatisation et d'IA pour PME à Nantes : numérique, industrie, services. Relier vos outils en ligne, agents IA. Audit gratuit en visio.",
         "h_auto": "Automatisation PME à Nantes : relier une pile d'outils en ligne",
         "h_ia": "IA pour PME à Nantes : brancher l'IA sur ce qui existe",
@@ -211,9 +211,9 @@ EXTRA = {
             "ind": "Dans l'agglomération nantaise, les ateliers et les sous-traitants gagnent à voir un planning recalculé après chaque panne, avec une liste de travail claire machine par machine.",
         },
         "faq": [
-            ("Notre équipe utilise déjà beaucoup d'outils en ligne : est-ce un avantage ?", "Oui. Plus vos outils proposent d'API et d'intégrations, plus on peut les relier simplement avec Make ou n8n, sans développement lourd."),
-            ("Une agence créative peut-elle vraiment automatiser son suivi de projets ?", "Oui : la création de projets, le suivi des temps, la facturation par jalons et les récapitulatifs sont des flux très réguliers, donc bien adaptés."),
-            ("Faut-il quitter nos outils pour que ça marche ?", "Non, on les garde. L'objectif est de faire circuler l'information entre eux, pas de tout migrer."),
+            ("Notre équipe utilise déjà beaucoup d'outils en ligne : est-ce un avantage ?", "Oui. Plus vos outils proposent d'API et d'intégrations, plus on peut les relier avec Make ou n8n, sans développement lourd."),
+            ("Une agence créative peut-elle automatiser son suivi de projets ?", "Oui : la création de projets, le suivi des temps, la facturation par jalons et les récapitulatifs sont des flux très réguliers, donc bien adaptés."),
+            ("Faut-il quitter nos outils pour que ça marche ?", "Non, on les garde. L'objectif est de faire circuler l'information entre eux."),
             ("Un consultant en automatisation peut-il venir à Nantes ?", "L'audit et la mise en place se font en visio. Un atelier sur place dans la métropole peut être étudié selon le projet."),
         ],
         "cta_title": "Une pile d'outils à relier à Nantes ?",
@@ -245,9 +245,9 @@ EXTRA = {
             "ind": "Ateliers et sous-traitants du Nord : un planning qui s'adapte aux pannes, aux absences et aux arrivées de matière, et que le planificateur valide avant publication.",
         },
         "faq": [
-            ("Pouvez-vous gérer un gros volume de demandes ou de commandes ?", "Oui, c'est là que l'automatisation rapporte le plus. On dimensionne les scénarios selon le volume et on prévoit des alertes en cas d'anomalie."),
-            ("Un agent IA peut-il répondre sur l'état d'une commande ?", "Oui, s'il peut consulter votre outil de gestion. Il répond aux questions de suivi et transmet à un humain ce qu'il ne peut pas traiter."),
-            ("Notre activité est saisonnière, est-ce un obstacle ?", "Au contraire : l'automatisation absorbe les pics (soldes, fêtes) sans recrutement temporaire pour les tâches répétitives."),
+            ("Pouvez-vous gérer un gros volume de demandes ou de commandes ?", "Oui. Nous dimensionnons les scénarios selon le volume et prévoyons des alertes en cas d'anomalie."),
+            ("Un agent IA peut-il répondre sur l'état d'une commande ?", "Oui, s'il a accès à votre outil de gestion. Il répond aux questions de suivi et transmet à un humain ce qu'il ne peut pas traiter."),
+            ("Notre activité est saisonnière, est-ce un obstacle ?", "Non. L'automatisation absorbe les pics (soldes, fêtes) sans recrutement temporaire pour les tâches répétitives."),
             ("Un consultant en automatisation se déplace-t-il à Lille ?", "L'audit se fait en visio. Un rendez-vous dans la métropole peut être étudié selon le projet."),
         ],
         "cta_title": "Un pic de commandes à absorber à Lille ?",
@@ -280,7 +280,7 @@ EXTRA = {
         },
         "faq": [
             ("L'IA peut-elle répondre à des clients étrangers ?", "Elle prépare des premières réponses dans plusieurs langues. Votre équipe relit ce qui engage l'entreprise avant l'envoi, notamment pour les tarifs et les conditions."),
-            ("Comment gérer la haute saison sans embaucher ?", "En automatisant les demandes répétitives : disponibilités, informations pratiques, confirmation de réservation, relances. Les pics ne saturent plus l'équipe."),
+            ("Comment gérer la haute saison sans embaucher ?", "En automatisant les demandes répétitives : disponibilités, informations pratiques, confirmation de réservation, relances. Votre équipe tient mieux les pics."),
             ("Pouvez-vous nous aider si notre activité est à Sophia Antipolis ?", "Oui, le travail se fait à distance et couvre l'ensemble de la Côte d'Azur, de Nice à Sophia Antipolis."),
             ("Un consultant en automatisation peut-il venir à Nice ?", "L'audit et le suivi se font en visio. Un rendez-vous sur place sur la Côte d'Azur peut être étudié selon le projet."),
         ],
@@ -290,7 +290,7 @@ EXTRA = {
     "montpellier": {
         "tagline": "Numérique, santé, recherche et croissance",
         "lede": "Montpellier est une métropole jeune et en croissance, portée par le numérique, la santé, la recherche et l'agronomie. Croisia, agence d'automatisation et d'IA, aide "
-                "les PME en développement à structurer leurs processus avant que l'administratif ne freine leur croissance.",
+                "les PME en développement à structurer leurs processus avant que l'administratif les freine.",
         "desc": "Agence d'automatisation et d'IA pour PME à Montpellier : numérique, santé, recherche, croissance rapide. Processus, facturation. Audit gratuit en visio.",
         "h_auto": "Automatisation PME à Montpellier : structurer avant de grossir",
         "h_ia": "IA pour PME à Montpellier : éviter d'embaucher pour de l'administratif",
@@ -313,7 +313,7 @@ EXTRA = {
             "ind": "Ateliers et sous-traitants de l'agglomération montpelliéraine : un planning réaliste, des délais suivis pour la direction, et une liste de travail par machine.",
         },
         "faq": [
-            ("À partir de quand automatiser, pour une entreprise qui grandit vite ?", "Dès que les mêmes tâches reviennent chaque semaine. Automatiser tôt évite de recruter pour de l'administratif et garde vos processus propres."),
+            ("À partir de quand automatiser, pour une entreprise qui grandit vite ?", "Dès que les mêmes tâches reviennent chaque semaine. En automatisant tôt, vous évitez de recruter pour de l'administratif et vos processus restent clairs."),
             ("Pouvez-vous nous accompagner si nous sommes dans la santé ou la recherche ?", "Oui, avec des précautions adaptées : accès limités, hébergement défini avec vous et durées de conservation maîtrisées, surtout lorsque des données personnelles sont concernées."),
             ("Un petit budget suffit-il pour commencer ?", "On commence par un seul chantier court et visible, chiffré avant tout engagement. Le gain de temps estimé figure en face de chaque ligne du devis."),
             ("Un consultant en automatisation peut-il venir à Montpellier ?", "L'audit se fait en visio. Un rendez-vous dans la métropole peut être étudié selon le projet."),

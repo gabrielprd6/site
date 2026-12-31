@@ -1,15 +1,18 @@
 ---
-title: Prix d'une automatisation en entreprise
-description: Combien coûte l'automatisation d'une entreprise ? Les facteurs qui font varier le prix, un calcul simple de retour sur investissement et les questions à poser.
+title: Prix d'une automatisation en entreprise : comment l'estimer
+description: Les quatre postes qui fixent le prix d'une automatisation, un calcul de retour sur investissement à faire vous-même et les questions à poser avant de signer.
 segment: pme
 related: comment-automatiser-une-pme, outils-automatisation-pme, exemples-automatisation-pme
+summary: Le prix dépend du nombre d'outils à relier, de la complexité des règles et de la qualité des données. Comparez-le au temps gagné : heures par semaine × coût horaire chargé × 47 semaines.
+sources: Zapier, tarifs | https://zapier.com/pricing ;; Make, tarifs | https://www.make.com/en/pricing ;; n8n, tarifs | https://n8n.io/pricing/ ;; n8n, hébergement | https://docs.n8n.io/deploy/host-n8n
+sources_date: 2026-12-29
 ---
-Le **prix d'une automatisation en entreprise** n'a pas de tarif unique : il dépend de ce qu'on automatise. Plutôt que d'annoncer des chiffres sans contexte, voici ce qui le fait varier, et comment décider si l'investissement se justifie.
+Le **prix d'une automatisation en entreprise** dépend de ce que vous automatisez. Vous trouverez ci-dessous les postes qui le font varier et un calcul pour décider si l'investissement se justifie.
 
 ## Les quatre postes de coût
 
 1. **La conception et la mise en place.** C'est le travail de cadrage, de construction, de test et de formation. Il varie avec le nombre d'outils reliés et la complexité des règles.
-2. **Les abonnements aux outils.** Plateformes d'automatisation, services d'IA, hébergement. Ils sont mensuels, généralement proportionnels au volume. Leurs grilles évoluent : vérifiez-les chez chaque éditeur.
+2. **Les abonnements aux outils.** Plateformes d'automatisation, services d'IA, hébergement. Ils sont mensuels et suivent le volume. Pour un premier essai, les offres gratuites suffisent souvent : 100 tâches par mois chez [Zapier](https://zapier.com/pricing), 1 000 crédits chez [Make](https://www.make.com/en/pricing), édition Community à héberger soi-même pour [n8n](https://docs.n8n.io/deploy/host-n8n) (relevé en décembre 2026). Notre [comparatif](/blog/make-vs-n8n-vs-zapier/) montre comment chacun compte.
 3. **La maintenance.** Un outil change, une règle évolue, un scénario nécessite un ajustement. Prévoyez un suivi, même léger.
 4. **Le temps interne.** Vos équipes doivent expliquer leurs processus et valider les résultats.
 

@@ -5,6 +5,7 @@ segment: yachting
 hub: /yachting/
 related: gerer-demandes-charter, liste-du-jour-broker, crm-courtier-yachting
 date: 2026-12-20
+summary: Notez chaque demande selon la précision des dates, la cohérence du budget et l'historique du client, et affichez la raison à côté de la note. Le broker garde le dernier mot.
 ---
 Quand dix demandes arrivent le même jour, laquelle appeler en premier ? Le **scoring de priorité** répond à cette question avec des critères explicites, au lieu de se fier à l'ordre d'arrivée ou à l'intuition du moment.
 
@@ -14,7 +15,7 @@ Un score est une note, par exemple de 0 à 100, qui estime **l'urgence et le pot
 
 ## Des critères adaptés au yachting
 
-Il n'existe pas de grille universelle : les critères se définissent avec vous, selon votre activité. Voici ceux qui reviennent souvent :
+Il n'existe pas de grille universelle : les critères se définissent avec vous, selon votre activité. Ceux-ci reviennent souvent :
 
 - **Précision des dates** : une semaine précise pèse plus qu'« un jour cet été ».
 - **Cohérence du budget** avec les bateaux demandés.
@@ -25,7 +26,7 @@ Il n'existe pas de grille universelle : les critères se définissent avec vous,
 
 ## La raison avant le chiffre
 
-Un score sans explication ne sert à rien : le broker ne s'y fie pas. Chaque note doit s'accompagner de sa raison en clair, par exemple : « dates précises, budget cohérent, client déjà venu ». Le broker comprend, valide ou conteste.
+Vos brokers ne se fieront pas à un score sans explication. Chaque note doit s'accompagner de sa raison en clair, par exemple : « dates précises, budget cohérent, client déjà venu ». Le broker comprend, valide ou conteste.
 
 ## Que faire de chaque niveau ?
 
@@ -35,12 +36,12 @@ Un score sans explication ne sert à rien : le broker ne s'y fie pas. Chaque not
 
 ## Quand le score est incertain
 
-Si les informations sont contradictoires ou trop pauvres, le système ne doit pas deviner. Il **passe la demande en revue humaine**. Un score faux et affiché avec aplomb est pire que pas de score.
+Si les informations sont contradictoires ou trop pauvres, le système ne doit pas deviner. Il **passe la demande en revue humaine**. Un score faux affiché avec aplomb fait plus de dégâts qu'une case vide.
 
 ## Ajuster dans le temps
 
-Les critères évoluent avec la saison, les marchés et vos retours. Si les demandes jugées moyennes se transforment souvent en réservations, la grille se corrige. Le scoring est un outil vivant, pas une règle gravée.
+Les critères évoluent avec la saison, les marchés et vos retours. Si les demandes jugées moyennes se transforment souvent en réservations, la grille se corrige. Vous ajustez le scoring au fil des saisons.
 
 ## À retenir
 
-Le scoring ne vise pas à traiter moins de clients. Il vise à **consacrer le bon temps à chacun** : plus d'attention aux demandes qui le méritent, et un traitement correct, plus léger, pour les autres. Une liste claire chaque matin, c'est la forme la plus simple de cet outil : voir [la liste du jour d'un broker](/blog/liste-du-jour-broker/).
+Vous traitez toujours tous vos clients, en donnant **plus de temps aux demandes urgentes** et un suivi plus léger aux autres. La forme la plus simple de cet outil est une liste chaque matin : voir [la liste du jour d'un broker](/blog/liste-du-jour-broker/).
